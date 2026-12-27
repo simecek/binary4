@@ -1,0 +1,194 @@
+\section{Basic facts}\label{s:basics}
+
+The main text tests a statement with $2\times2$ tables. In a proof it is
+often easier to speak about conditional probabilities. This section
+connects the two languages and collects a few facts that are used again and
+again.
+
+\subsection{Independence of groups of variables}
+
+Let $X_I$ denote the group of the variables $X_i$ with $i\in I$, and
+$x_I$ a combination of their values. We write $p(x_I)$ for the probability
+that $X_I=x_I$, and $p(x_I\mid x_K)$ for the probability of $X_I=x_I$ among
+the cases with $X_K=x_K$. The latter is only used when $p(x_K)>0$.
+
+Let $I,J,K$ be sets of indices without common elements. The statement
+\[
+ X_I\CI X_J\mid X_K,\qquad\text{abbreviated } I\CI J\mid K,
+\]
+can be written in two ways, which say the same thing. Both are required
+for all values with $p(x_K)>0$.
+\begin{align}
+ p(x_I,x_J\mid x_K)&=p(x_I\mid x_K)\,p(x_J\mid x_K);\label{s:def}\\
+ p(x_I\mid x_J,x_K)&=p(x_I\mid x_K)
+ \qquad\text{whenever }p(x_J,x_K)>0.\label{s:def2}
+\end{align}
+The first is the product rule. The second says: once $X_K$ is known,
+learning $X_J$ does not change the probabilities for $X_I$. Dividing the
+first equation by $p(x_J\mid x_K)$ gives the second.
+
+We omit braces and commas, as in $a\CI bc\mid d$. For single variables,
+$i\CI j\mid K$ is the statement $\ci{ij}{K}$ of the main text.
+
+\begin{lemma}[Four basic rules]\label{s:semigraphoid}
+Let $I,J,J',K$ be sets of indices without common elements.
+\begin{enumerate}
+\item[] \emph{Symmetry:} if $I\CI J\mid K$, then $J\CI I\mid K$.
+\item[] \emph{Dropping:} if $I\CI JJ'\mid K$, then $I\CI J\mid K$.
+\item[] \emph{Moving:} if $I\CI JJ'\mid K$, then $I\CI J\mid J'K$.
+\item[] \emph{Combining:} if $I\CI J\mid K$ and $I\CI J'\mid JK$, then
+$I\CI JJ'\mid K$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+\emph{Symmetry.} The product rule \eqref{s:def} is symmetric in $I$ and
+$J$.
+
+\emph{Dropping.} The premise says that the probabilities for $X_I$ are the
+same for all values of $(X_J,X_{J'})$. So they are the same for all values
+of $X_J$ alone.
+
+\emph{Moving.} The premise says that
+$p(x_I\mid x_J,x_{J'},x_K)=p(x_I\mid x_K)$. By dropping, also
+$p(x_I\mid x_{J'},x_K)=p(x_I\mid x_K)$. So the two left sides are equal,
+which is $I\CI J\mid J'K$.
+
+\emph{Combining.} The second premise gives
+$p(x_I\mid x_J,x_{J'},x_K)=p(x_I\mid x_J,x_K)$, and the first gives
+$p(x_I\mid x_J,x_K)=p(x_I\mid x_K)$.
+\end{proof}
+
+These rules hold for all random variables, not only for discrete ones, if
+conditional probabilities are replaced by conditional distributions
+\citep{dawid1979}. The next two lemmas use nothing else. So they hold for
+Gaussian variables as well.
+
+\begin{lemma}[Exchange; Lemma 1]\label{s:exchange}
+Let $a,b,c$ be three indices and $L$ a set of other indices. The following
+three conditions are equivalent:
+\[
+ \ci{ab}{L}\text{ and }\ci{ac}{bL};
+ \qquad a\CI bc\mid L;
+ \qquad \ci{ac}{L}\text{ and }\ci{ab}{cL}.
+\]
+\end{lemma}
+\begin{proof}
+From the middle condition, dropping gives $\ci{ab}{L}$ and moving gives
+$\ci{ac}{bL}$. From these two, combining gives the middle condition back.
+So the first two conditions are equivalent. Exchanging the names $b$ and
+$c$ shows the same for the last two.
+\end{proof}
+
+We often use this lemma in the following way: if $\ci{ab}{\0}$ and
+$\ci{ac}{b}$ hold, then $a\CI bc$, and so $\ci{ac}{\0}$ and $\ci{ab}{c}$
+hold as well.
+
+\begin{lemma}[Pairs determine groups]\label{s:pairs}
+Every statement $I\CI J\mid K$ about groups is equivalent to a list of
+statements about pairs, one for each $i\in I$ and $j\in J$. To write the
+list down, order the elements of $I$ and those of $J$. The statement for
+$i$ and $j$ is
+\[
+ \ci{ij}{K\cup\{\text{elements of $I$ before }i\}
+ \cup\{\text{elements of $J$ before }j\}}.
+\]
+In particular, the CI structure of a distribution determines which
+statements about groups hold.
+\end{lemma}
+
+For example, $12\CI34\mid5$ is equivalent to the four statements
+$\ci{13}{5}$, $\ci{14}{35}$, $\ci{23}{15}$ and $\ci{24}{135}$. This is the
+case that we need in Section~\ref{s:higher}.
+
+\begin{proof}
+If $I\CI J\mid K$ holds, moving and dropping, used on both sides, give each
+statement of the list.
+
+Conversely, suppose that the list holds. Take the first element $i$ of $I$.
+Its statements are $\ci{ij_1}{K}$, $\ci{ij_2}{Kj_1}$,
+$\ci{ij_3}{Kj_1j_2}$ and so on. Combining them one after another gives
+$i\CI J\mid K$. For the second element $i'$ of $I$ we get in the same way
+$i'\CI J\mid iK$, then $i''\CI J\mid ii'K$ for the third, and so on.
+Combining these, with the roles of the two sides exchanged, gives
+$J\CI I\mid K$.
+\end{proof}
+
+\begin{lemma}[Intersection; Lemma 2]\label{s:intersection}
+Let the distribution be discrete and positive. If $I\CI J\mid J'K$ and
+$I\CI J'\mid JK$, then $I\CI JJ'\mid K$.
+\end{lemma}
+\begin{proof}
+Fix $x_I$ and $x_K$, and look at the number
+$f(x_J,x_{J'})=p(x_I\mid x_J,x_{J'},x_K)$. Because the distribution is
+positive, it is defined for all $x_J$ and $x_{J'}$. The first premise says
+that it does not change with $x_J$, and the second that it does not change
+with $x_{J'}$. So it is constant. This is \eqref{s:def2} for
+$I\CI JJ'\mid K$.
+\end{proof}
+
+Lemma 2 of the main text is the case of single variables, with
+$K=\emptyset$ or $K=\{d\}$: the conclusion $a\CI bc\mid K$ contains
+$\ci{ab}{K}$ and $\ci{ac}{K}$.
+
+\subsection{Binary variables}
+
+The distribution of a binary variable $X_a$ is given by one number, the
+probability that $X_a=1$. So
+\begin{equation}\label{s:onenumber}
+ a\CI J\mid K\iff P(X_a=1\mid x_J,x_K)\text{ does not depend on }x_J .
+\end{equation}
+If there are zeros, only values with $p(x_J,x_K)>0$ are compared.
+This number is also the mean of $X_a$. For two binary variables,
+\begin{equation}\label{s:cov}
+ \ci{ab}{\0}\iff\operatorname{Cov}(X_a,X_b)=0 .
+\end{equation}
+Indeed, the covariance is
+$p_{11}-(p_{10}+p_{11})(p_{01}+p_{11})=p_{00}p_{11}-p_{01}p_{10}$, where
+$p_{xy}$ is the probability that $X_a=x$ and $X_b=y$, and
+$p_{00}+p_{01}+p_{10}+p_{11}=1$.
+
+The next lemma is the test of the main text, with zeros allowed.
+
+\begin{lemma}[The test with zeros]\label{s:test}
+Let $q$ be the $2\times2$ table of weights for $X_i$ and $X_j$ in the case
+$X_K=x_K$. The product rule \eqref{s:def} holds in this case, or the case
+never occurs, exactly when
+\begin{equation}\label{s:det}
+ q_{00}\,q_{11}-q_{01}\,q_{10}=0 .
+\end{equation}
+Moreover:
+\begin{enumerate}
+\item[(i)] if all positive entries of $q$ lie in one row or in one column,
+or if there are none, then \eqref{s:det} holds;
+\item[(ii)] if the positive entries are exactly two opposite corners, or
+exactly three entries, then \eqref{s:det} fails;
+\item[(iii)] if all four entries are positive, their values decide.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+If all entries are zero, the case never occurs and \eqref{s:det} holds.
+Otherwise the product rule says that $q$ is a column times a row, that is,
+that $q$ has rank one. A $2\times2$ matrix that is not zero has rank one
+exactly when its determinant is zero.
+
+In (i) both products in \eqref{s:det} contain a factor zero. In (ii)
+exactly one of the two products is positive.
+\end{proof}
+
+We call the left side of \eqref{s:det} the \emph{determinant} of the
+statement $\ci{ij}{K}$ in the case $X_K=x_K$. A statement has one
+determinant if $K$ is empty, two if $K$ is a single variable, and four if
+$K$ consists of two variables. With four variables this gives
+$6\cdot(1+2+2+4)=54$ determinants. A statement holds when all its
+determinants are zero.
+
+The last fact was used for weak transitivity in the main text. For any two
+variables $U,V$ with numerical values and a discrete variable $W$, the
+covariance splits into a part inside the groups given by $W$ and a part
+between them:
+\begin{equation}\label{s:totalcov}
+ \operatorname{Cov}(U,V)
+ =\underbrace{\E\bigl[\operatorname{Cov}(U,V\mid W)\bigr]}_{\text{inside}}
+ +\underbrace{\operatorname{Cov}\bigl(\E[U\mid W],\,\E[V\mid W]\bigr)}_{\text{between}}.
+\end{equation}
+Here $W$ may also stand for a group of variables.

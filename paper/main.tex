@@ -1,0 +1,1644 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=31mm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,array,longtable,graphicx}
+\usepackage{float}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{decorations.pathreplacing}
+\usepackage[round]{natbib}
+\usepackage{xcolor}
+\definecolor{linkblue}{RGB}{25,61,93}
+\definecolor{forced}{RGB}{178,34,34}
+\usepackage[colorlinks=true,allcolors=linkblue,breaklinks=true]{hyperref}
+\linespread{1.08}
+\widowpenalty=10000
+\clubpenalty=10000
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{example}{Example}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+
+\newcommand{\CI}{\mathrel{\perp\!\!\!\perp}}
+% An elementary statement: X_i independent of X_j given X_K.
+\newcommand{\ci}[2]{(#1\,|\,#2)}
+\newcommand{\0}{\emptyset}
+
+\title{Conditional-independence structures of four binary variables}
+\author{Petr \v{S}ime\v{c}ek}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Which patterns of conditional independence can occur among four random
+variables? The answer is known for discrete variables and for Gaussian
+variables with an invertible covariance matrix. We give it here for four
+binary variables. Up to renaming the variables, exactly 275 patterns occur, and
+exactly 155 of them occur without zero probabilities. For each pattern we
+print a diagram and a table of whole-number weights that represents it.
+The 155 patterns are singled out among the discrete ones by twelve rules
+with written proofs; when zeros are allowed, the last step of the proof
+uses the solver Z3. Every pattern of four Gaussian variables with an
+invertible covariance matrix also occurs for four binary variables without
+zero probabilities. For more variables this fails, which answers one form
+of a question of Studen\'y: we give a Gaussian example with five variables
+that needs zero probabilities in every binary representation, and one with
+seven variables that has no binary representation at all.
+\end{abstract}
+
+\noindent\textit{Keywords:} conditional independence, binary variables,
+Gaussian distribution, graphical models, algebraic statistics,
+computer-assisted proof
+
+\smallskip
+\noindent\textit{MSC 2020:} 62H22 (primary); 62R01, 60E05, 68V05
+(secondary)
+
+\section{Introduction}
+
+Among children, shoe size and reading skill are related: children with
+larger shoes read better. The reason is age. If we compare only children
+of the same age, the relation disappears. We say that shoe size and
+reading skill are \emph{conditionally independent} given age. In general,
+two variables are conditionally independent given a third if, once the
+third is known, learning one of them tells us nothing more about the
+other.
+
+\paragraph{Why conditional independence matters.}
+\citet{dawid1979} showed that many concepts of statistics can be
+expressed in the language of conditional independence (CI). \citet{pearl1988} used it to describe which pieces of information are
+relevant to each other, and made it a foundation of probabilistic
+reasoning in artificial intelligence. Graphical models
+\citep{lauritzen1996} encode CI statements by missing edges of a graph;
+this makes it possible to work with distributions of many variables.
+Methods of causal discovery go in the opposite direction. They look for
+patterns of conditional independence in data and infer from them which
+causal graphs are possible \citep{spirtes2000,lam2022}. 
+
+\paragraph{Which patterns are possible?}
+CI statements about the same variables are not free of each other. Some
+combinations force further statements, and some cannot occur at all. So
+there is a basic question: given a set of CI statements, is there a
+distribution for which exactly these statements hold and all others fail?
+A few general rules have been known since the work of
+\citet{dawid1979} and \citet{spohn1980}, and Pearl conjectured that
+they are all one needs. \citet{studeny1992} proved that this is
+not so: no finite list of rules is enough for all numbers of variables.
+What one can do is to fix the number of variables and to look for a
+complete answer.
+
+\paragraph{Why four variables.}
+Four is the first number for which the question is hard. There are $24$
+elementary CI statements about four variables, and hence $2^{24}$, almost
+$17$ million, sets of statements to decide. For discrete variables, with
+any number of values, the answer was found in the 1990s in a series of
+three papers
+\citep{matusStudeny1995,matus1995,matus1999}. According to
+\citet{studeny2021}, the final solution took Mat\'u\v{s} more than five
+years. For Gaussian variables with an invertible covariance matrix the
+answer is due to
+\citet{lnenicka2004} and \citet{lnenickaMatus2007}. Their work led to the theory of
+gaussoids \citep{boegeDali2019,boege2022,boegeThesis2022}, in which already
+the case of five variables is not finished
+\citep[Section~7.4]{boegeThesis2022}. Small complete lists are also useful
+as test cases: the lists of
+\citet{simecekCompstat2006,simecekPgm2006} have been used to test
+algorithms for causal discovery \citep{lam2022}.
+
+\paragraph{Binary variables.}
+Variables with two values are the simplest discrete variables, and yet
+for them the answer has been missing. They obey rules that other discrete
+variables do not, as \citet{sullivant2009} also points out. \citet{matus2018} still listed the case of four binary
+variables as open. \citet*{boegeBacherHollering2023} have worked on the same classification
+and presented partial results.
+
+\paragraph{A personal note.}
+This paper returns to a question from my doctoral thesis
+\citep{simecek2007}. The thesis left about a hundred types for which I
+could not decide whether they are positive binary, and that has bothered
+me ever since. Twenty years ago my work was mostly manual: I wrote a
+script to search for a representation of one CI structure, or tried to
+solve one system of equations in Maple, and then moved on to the next.
+
+Recently I got into the habit of testing new language models on questions
+from my old papers. In September 2026 one of them (Astra 6.0), to my
+shock, came close to closing the gap and gave me a list of the binary CI
+structures. Its argument was very hard for a mortal like me to read. It
+took another two months, and another model (Fable 5.2), to turn it into a
+form that I was able to check. This paper is the result.
+
+\paragraph{This paper.}
+We give the complete list for four binary variables, both with and without
+zero probabilities. We then compare it with the list for four Gaussian
+variables. Every CI structure of four Gaussian variables with an
+invertible covariance matrix is also the CI structure of four binary
+variables whose joint distribution has no zeros. With five variables this
+is no longer true. This answers one form of a question of
+\citet[Question~3]{studeny2005}, which
+\citet[Section~7.5]{boegeThesis2022} called fundamental for the theory of
+Gaussian conditional independence. Some of our steps were also found by
+Boege and his coauthors (see Section~\ref{sec:related}).
+
+The complete list, with a probability table for every type, is printed in
+Appendices~\ref{app:catalogue} and~\ref{app:tables}. The repository
+\url{https://github.com/simecek/binary4} contains it as a data file,
+together with the programs that check it.
+
+\paragraph{Plan of the paper.}
+Section~\ref{sec:objects} introduces everything needed to read the results,
+using one small example. Section~\ref{sec:results} states the results.
+Section~\ref{sec:rules} lists the rules that conditional independence
+obeys for positive binary variables, and Section~\ref{sec:zeros} explains
+what changes when zero probabilities are allowed.
+Sections~\ref{sec:gaussian} and~\ref{sec:higher} treat Gaussian variables,
+first four of them and then more. Section~\ref{sec:further} contains two
+further results and Section~\ref{sec:open} lists open problems.
+
+\section{Conditional independence by example}\label{sec:objects}
+
+\subsection{Four binary variables}
+
+Throughout, $X_1,X_2,X_3,X_4$ are random variables that take the values
+$0$ and $1$. Their joint distribution is a table of sixteen probabilities
+$p(x_1x_2x_3x_4)$, one for each combination of values. We call the sixteen
+combinations \emph{cells}. The probabilities are nonnegative and sum to one.
+The distribution is \emph{positive} if none of the sixteen probabilities is
+zero.
+
+Multiplying the whole table by a constant does not affect any question of
+independence. We therefore usually display whole-number \emph{weights}
+$w(x_1x_2x_3x_4)$ instead of probabilities. The probabilities are the
+weights divided by their sum.
+
+\begin{example}[A chain]\label{ex:chain}
+Let $X_1$ be a fair coin. Let $X_2$ repeat the value of $X_1$ with
+probability $2/3$ and take the opposite value with probability $1/3$. Let
+$X_3$ repeat $X_2$ in the same unreliable way, and let $X_4$ repeat $X_3$.
+One may think of a message passed along a line of three unreliable
+messengers.
+
+A cell in which $m$ of the three hand-overs are faithful has probability
+$\tfrac12(\tfrac23)^m(\tfrac13)^{3-m}=2^m/54$. So the weights are $2^m$,
+and they sum to $54$:
+\begin{center}
+\input{figures/chain_table}
+\end{center}
+For instance, in the cell $0010$ only the first hand-over is faithful
+($x_1=x_2$, but $x_2\ne x_3$ and $x_3\ne x_4$), so its weight is $2^1=2$.
+\end{example}
+
+\subsection{Independence of two variables}
+
+To study two of the variables, add up the table over the other two. For
+$X_1$ and $X_3$ in Example~\ref{ex:chain} this gives the $2\times2$ table
+\begin{equation}\label{eq:chain-13}
+\begin{array}{c|cc}
+ & x_3=0 & x_3=1\\ \hline
+x_1=0 & 15 & 12\\
+x_1=1 & 12 & 15
+\end{array}
+\end{equation}
+Two variables are independent when knowing one of them does not change the
+probabilities for the other. For a $2\times2$ table with entries
+$q_{00},q_{01},q_{10},q_{11}$ this means that the two rows are proportional,
+or in one formula
+\begin{equation}\label{eq:product}
+ q_{00}\,q_{11}=q_{01}\,q_{10}.
+\end{equation}
+Table~\eqref{eq:chain-13} fails this test, because $15\cdot15\ne12\cdot12$.
+So $X_1$ and $X_3$ are dependent: a message that starts as $0$ is more
+likely to be $0$ than $1$ two steps later.
+
+\subsection{Conditional independence}
+
+Now suppose that the value of $X_2$ is known. Split
+table~\eqref{eq:chain-13} into the part where $X_2=0$ and the part where
+$X_2=1$:
+\[
+X_2=0:\quad
+\begin{array}{c|cc}
+ & x_3=0 & x_3=1\\ \hline
+x_1=0 & 12 & 6\\
+x_1=1 & 6 & 3
+\end{array}
+\qquad\qquad
+X_2=1:\quad
+\begin{array}{c|cc}
+ & x_3=0 & x_3=1\\ \hline
+x_1=0 & 3 & 6\\
+x_1=1 & 6 & 12
+\end{array}
+\]
+The two parts add up to table~\eqref{eq:chain-13}. Each part passes the
+test~\eqref{eq:product}, since $12\cdot3=6\cdot6$. So among the cases with
+$X_2=0$ the variables $X_1$ and $X_3$ are independent, and the same is true
+among the cases with $X_2=1$. We say that $X_1$ and $X_3$ are
+\emph{conditionally independent given $X_2$}. This is what one expects:
+$X_3$ was produced from $X_2$ alone, so once $X_2$ is known, $X_1$ has
+nothing more to say about $X_3$.
+
+The general definition follows the same recipe.
+
+\begin{definition}\label{def:ci}
+Let $i$ and $j$ be two of the variables and let $K$ be a set of other
+variables, possibly empty. Fix values for the variables in $K$, keep only
+the cells with these values, and add up over the variables that are neither
+$i$, $j$ nor in $K$. This gives a $2\times2$ table for $X_i$ and $X_j$. The
+statement
+\[
+ X_i\CI X_j\mid X_K,\qquad\text{abbreviated }\ci{ij}{K},
+\]
+\emph{holds} if this $2\times2$ table passes the test~\eqref{eq:product}
+for every choice of values of the variables in $K$.
+\end{definition}
+
+So there is one table to test when $K$ is empty, two tables when $K$ is a
+single variable, and four tables when $K$ consists of two variables. All of
+them must pass. A table that consists of four zeros passes automatically;
+this happens when the chosen values of $X_K$ have probability zero.
+
+In this notation, the two findings above read: $\ci{13}{\0}$ fails and
+$\ci{13}{2}$ holds.
+
+\subsection{The CI structure of a distribution}
+
+With four variables there are six pairs $ij$. For each pair, the set $K$
+can be empty, one of the two remaining variables, or both of them. This
+gives $6\cdot4=24$ statements:
+\begin{center}
+\small
+\begin{tabular}{cccc}
+$\ci{12}{\0}$ & $\ci{12}{3}$ & $\ci{12}{4}$ & $\ci{12}{34}$\\
+$\ci{13}{\0}$ & $\ci{13}{2}$ & $\ci{13}{4}$ & $\ci{13}{24}$\\
+$\ci{14}{\0}$ & $\ci{14}{2}$ & $\ci{14}{3}$ & $\ci{14}{23}$\\
+$\ci{23}{\0}$ & $\ci{23}{1}$ & $\ci{23}{4}$ & $\ci{23}{14}$\\
+$\ci{24}{\0}$ & $\ci{24}{1}$ & $\ci{24}{3}$ & $\ci{24}{13}$\\
+$\ci{34}{\0}$ & $\ci{34}{1}$ & $\ci{34}{2}$ & $\ci{34}{12}$
+\end{tabular}
+\end{center}
+In a given distribution each of the 24 statements either holds or fails.
+
+\begin{definition}
+The \emph{CI structure} of a distribution is the set of those of the 24
+statements that hold.
+\end{definition}
+
+\begin{example}[The chain, continued]\label{ex:chain-structure}
+Testing all 24 statements on the table of Example~\ref{ex:chain} shows that
+exactly seven hold. The CI structure of the chain is
+\[
+ \{\input{figures/chain_statements}\}.
+\]
+In words: two variables that are not neighbours in the chain become
+independent as soon as a variable between them is known. The other
+seventeen statements fail. For instance $\ci{12}{\0}$ fails because
+neighbours are dependent, and $\ci{13}{4}$ fails because knowing $X_4$ does
+not tell us the value of $X_2$.
+\end{example}
+
+\begin{remark}
+One can also ask about groups of variables, for example whether $X_1$ is
+independent of the pair $(X_3,X_4)$ given $X_2$. The answers to all such
+questions are determined by the 24 statements above. In this example,
+$X_1\CI(X_3,X_4)\mid X_2$ holds exactly when both $\ci{13}{2}$ and
+$\ci{14}{23}$ hold. So nothing is lost by recording statements about pairs
+only.
+\end{remark}
+
+\subsection{Drawing a CI structure}
+
+A list of statements is hard to take in. We therefore draw CI structures.
+The four variables are four dots at the corners of a square, numbered
+clockwise from the top left. Every statement that holds is drawn between
+the two dots of its pair, according to the size of $K$
+(Figure~\ref{fig:legend}):
+\begin{itemize}
+\item $\ci{ij}{\0}$ is a plain line between $i$ and $j$;
+\item $\ci{ij}{k}$ is a line between $i$ and $j$ with a small tick in the
+middle that points towards dot $k$;
+\item if $\ci{ij}{k}$ and $\ci{ij}{l}$ both hold, they share one line
+with two ticks;
+\item $\ci{ij}{kl}$ is a brace between $i$ and $j$.
+\end{itemize}
+If several of these hold for the same pair, they are drawn side by side.
+On a diagonal, the ticks sit below the centre of the square and the point
+of the brace above it. This keeps the two diagonals out of each other's
+way.
+
+\begin{figure}[H]
+\centering
+\input{figures/legend}
+\caption{How statements are drawn. Each picture shows the CI structure
+that consists of the statements written below it. Top row: the pair $12$,
+a side of the square. Bottom row: a side that carries two statements, and
+the pair $13$, a diagonal.}
+\label{fig:legend}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\input{figures/chain_diagram}
+\caption{The CI structure of the chain $X_1\to X_2\to X_3\to X_4$ of
+Example~\ref{ex:chain}. The side $14$ carries $\ci{14}{2}$, $\ci{14}{3}$
+(two ticks) and $\ci{14}{23}$ (brace). Each diagonal carries one tick and
+one brace.}
+\label{fig:chain}
+\end{figure}
+
+\emph{A line means independence.} Readers who know graphical models should
+note that this is the opposite of the convention used there, where an edge
+between two variables indicates dependence. In Figure~\ref{fig:chain} the
+sides $12$, $23$ and $34$ are empty precisely because neighbours in the
+chain are never independent. An empty picture belongs to a distribution with no
+conditional independence at all, and the picture fills up as the variables
+become more independent.
+
+Diagrams of this kind were proposed by
+\citet{lnenicka2004} and were used in the earlier catalogues
+\citep{simecekCompstat2006,simecekPgm2006}. The later paper of
+\citet{lnenickaMatus2007} draws the same
+structures in a different way, with labelled lines.
+
+\subsection{The question}
+
+There are $2^{24}$, almost 17 million, sets of statements. Most of them are
+not the CI structure of any distribution, because the statements are not
+logically independent of each other. For example, whenever $\ci{13}{2}$ and
+$\ci{14}{23}$ hold, the statements $\ci{14}{2}$ and $\ci{13}{24}$ hold as
+well. So the set $\{\ci{13}{2},\ci{14}{23}\}$ is not a CI structure.
+
+\begin{definition}\label{def:representation}
+Let $S$ be a set of statements. A distribution \emph{represents} $S$ if its
+CI structure is exactly $S$: every statement in $S$ holds, and every
+statement outside $S$ fails.
+\end{definition}
+
+The second requirement is the demanding one. If the four variables are
+independent fair coins, all 24 statements hold. Making the statements in
+$S$ hold is therefore never a problem. The difficulty is to make them hold
+without making anything else hold.
+
+The question of this paper is: \emph{which sets of statements can be
+represented by four binary variables?}
+
+\paragraph{Types.}
+Renaming the variables turns one CI structure into another in a way that
+is of no real interest (Figure~\ref{fig:types}). We say that two CI
+structures have the same \emph{type} if one arises from the other by
+renaming the variables. The chain has $12$ structures in its type: there
+are $24$ ways to arrange four variables in a line, and reversing the line
+gives the same structure. We report counts both ways, as numbers of
+structures and as numbers of types.
+
+\begin{figure}[H]
+\centering
+\input{figures/chain_types}
+\caption{Three CI structures of the same type. They belong to the chains
+$1\to2\to3\to4$, $1\to2\to4\to3$ and $2\to1\to3\to4$.}
+\label{fig:types}
+\end{figure}
+
+\subsection{Other kinds of variables}\label{sec:kinds}
+
+Nothing in the idea of conditional independence is special to variables
+with two values. The same 24 statements make sense for any four random
+variables, and the CI structure is again the set of statements that hold.
+It is drawn by the same kind of diagram. This is what makes it possible to
+compare different kinds of variables. We will meet two other kinds.
+
+\paragraph{Discrete variables.}
+A variable is \emph{discrete} if it takes finitely many values, not
+necessarily two. The joint distribution is still a table, with one cell
+for each combination of values. Definition~\ref{def:ci} stays the same,
+except that the tables for $X_i$ and $X_j$ can have more than two rows and
+columns. The test is then that all rows of the table are proportional. As
+before, the distribution is \emph{positive} if no cell has probability
+zero. Binary variables are the special case of two values.
+
+\paragraph{Gaussian variables.}
+Four variables are \emph{jointly Gaussian} if every combination
+$t_1X_1+\dots+t_4X_4$ has a normal distribution, possibly with variance
+zero. All their dependence is
+described by the covariance matrix $\Sigma$. We call the distribution
+\emph{regular Gaussian} if $\Sigma$ is invertible. If it is not, one of
+the variables is, up to a constant, an exact linear combination of the
+others; this is the Gaussian counterpart of zero probabilities.
+
+For regular Gaussian variables, conditional independence can be read off
+the covariance matrix: $\ci{ij}{K}$ holds exactly when
+\[
+ \Sigma_{ij}-\Sigma_{iK}\,\Sigma_{KK}^{-1}\,\Sigma_{Kj}=0 ,
+\]
+that is, when the partial correlation of $X_i$ and $X_j$ given $X_K$ is
+zero. For empty $K$ this says that $X_i$ and $X_j$ are uncorrelated. When
+$K$ consists of both remaining variables it says that the entry $ij$ of
+$\Sigma^{-1}$ is zero.
+
+\section{Main results}\label{sec:results}
+
+Section~\ref{sec:objects} introduced six kinds of distributions of four
+variables. We call a CI structure \emph{discrete}, \emph{positive
+discrete}, \emph{binary}, \emph{positive binary}, \emph{Gaussian} or
+\emph{regular Gaussian} if it is represented by a distribution of that
+kind. Table~\ref{tab:classes} shows how many CI structures of each kind
+there are. The two rows for binary variables are the first result of this
+paper.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Kind & The distribution is \dots & Structures & Types\\
+\midrule
+discrete & any table & $18\,478$ & $1098$\\
+positive discrete & a table without zeros & $4901$--$5547$ & $315$--$356$\\
+binary & a $2\times2\times2\times2$ table & $3883$ & $275$\\
+positive binary & the same, without zeros & $2045$ & $155$\\
+Gaussian & jointly Gaussian & $877$ & $80$\\
+regular Gaussian & the same, $\Sigma$ invertible & $629$ & $53$\\
+\bottomrule
+\end{tabular}
+\caption{CI structures on four variables by the kind of distribution that
+represents them. For positive discrete variables only bounds are known.
+Sources: discrete \citep{matusStudeny1995,matus1995,matus1999,simecekPgm2006};
+positive discrete, lower bounds Theorem~\ref{thm:posdiscrete}, upper bounds
+\citep{simecekPgm2006}; binary and positive binary
+Theorem~\ref{thm:binary}; Gaussian \citep{simecekCompstat2006}, where the
+number $877$ is computed from the list of types given there; regular
+Gaussian \citep{lnenickaMatus2007,simecekCompstat2006}.}
+\label{tab:classes}
+\end{table}
+
+\begin{theorem}[Four binary variables]\label{thm:binary}
+Among the $2^{24}$ sets of statements about four variables:
+\begin{enumerate}
+\item[(a)] exactly $3883$ are CI structures of binary distributions; they
+form $275$ types;
+\item[(b)] exactly $2045$ of these, forming $155$ types, are CI structures
+of positive binary distributions;
+\item[(c)] consequently $1838$ CI structures, forming $120$ types, can only
+be represented by a table in which some of the sixteen probabilities are
+zero;
+\item[(d)] every one of the $275$ types is represented by a table in which
+all probabilities are rational numbers; for the $155$ positive types there
+is such a table without zeros.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Four regular Gaussian variables]\label{thm:gaussian}
+Every CI structure of a regular Gaussian distribution of four variables is
+also the CI structure of a positive distribution of four binary variables.
+The binary distribution can be chosen with rational probabilities.
+\end{theorem}
+
+The regular Gaussian CI structures on four variables were determined by
+\citet{lnenickaMatus2007}.
+Theorem~\ref{thm:gaussian} says that all $629$ of them are among the
+$2045$ positive binary structures. The converse is false: $102$ of the
+$155$ positive binary types are not Gaussian.
+Figure~\ref{fig:gaussian-types} shows the $53$ regular Gaussian types.
+
+\citet[Question~3, p.~191]{studeny2005} asked whether every
+regular Gaussian CI structure, on any number of variables, can be
+represented by discrete variables, or even by positive binary ones. For
+four variables Theorem~\ref{thm:gaussian} answers the stronger form of the
+question with yes. Theorem~\ref{thm:higher} below shows that for more
+variables the answer to the stronger form is no: positive binary
+representations stop being available at five variables, and binary
+representations of any kind at seven variables at the latest. The weaker
+form remains open. In particular, we do not know whether our example with
+seven variables has a representation by discrete variables with more than
+two values.
+
+The word ``regular'' cannot be dropped from Theorem~\ref{thm:gaussian}.
+There are $27$ Gaussian types that need a singular covariance matrix
+\citep{simecekCompstat2006}. Comparing them with the lists of binary and
+of discrete types shows that none is positive binary, $24$ are binary, two
+are discrete but not binary, and one is not even discrete. Figure~\ref{fig:nested} shows
+how the kinds of CI structures lie inside each other.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[font=\small,
+  box/.style={draw,rounded corners=4pt,line width=0.5pt}]
+ % Gaussian band first, so that the boxes are drawn over its shading
+ \fill[black!9,rounded corners=4pt] (3.1,1.55) rectangle (13.9,2.75);
+ \draw[box] (0,0) rectangle (14.3,6.6);
+ \node[anchor=north west] at (0.15,6.5) {all sets of statements};
+ \draw[box] (0.4,0.4) rectangle (12.3,5.7);
+ \node[anchor=north west] at (0.55,5.6) {discrete: $1098$ types};
+ \draw[box] (0.8,0.8) rectangle (11.3,4.8);
+ \node[anchor=north west] at (0.95,4.7) {binary: $275$ types};
+ \draw[box] (1.2,1.2) rectangle (9.2,3.9);
+ \node[anchor=north west] at (1.35,3.8) {positive binary: $155$ types};
+ \draw[box,dashed] (3.1,1.55) rectangle (13.9,2.75);
+ \node[anchor=west,align=left] at (3.25,2.15) {$53$ (the regular Gaussian types)};
+ \node[align=center] at (13.3,3.25) {Gaussian:\\$80$ types};
+ \node at (10.25,2.15) {$24$};
+ \node at (11.8,2.15) {$2$};
+ \node at (13.1,2.15) {$1$};
+\end{tikzpicture}
+\caption{Kinds of CI structures on four variables, counted by types. The
+solid boxes lie inside each other. The shaded band is the Gaussian types;
+the numbers in it count the types in each part of the band. The part
+inside the innermost box is exactly the regular Gaussian types
+(Theorem~\ref{thm:gaussian}). Positive discrete types are not drawn: they
+contain the positive binary types and are contained in the discrete types,
+but they neither contain nor are contained in the binary types.}
+\label{fig:nested}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\input{figures/catalogue_gaussian}
+\caption{The $53$ types of regular Gaussian CI structures on four variables
+(types 1--53 of the catalogue), one structure of each type. By
+Theorem~\ref{thm:gaussian} each of them is also positive binary. The first
+picture is empty: no statement holds. In the last one all $24$ hold. The
+chain of Example~\ref{ex:chain} is type~47.}
+\label{fig:gaussian-types}
+\end{figure}
+
+\needspace{11\baselineskip}
+\begin{theorem}[More than four variables]\label{thm:higher}
+The analogue of Theorem~\ref{thm:gaussian} fails for more variables.
+\begin{enumerate}
+\item[(a)] There is a regular Gaussian distribution of five variables whose
+CI structure is not the CI structure of any positive distribution of five
+binary variables. It is the CI structure of a distribution of five binary
+variables that has some zero probabilities.
+\item[(b)] There is a regular Gaussian distribution of seven variables whose
+CI structure is not the CI structure of any distribution of seven binary
+variables, with or without zero probabilities.
+\end{enumerate}
+\end{theorem}
+
+\subsection{Reading the theorems}
+
+\paragraph{Zero probabilities matter.}
+Part (c) of Theorem~\ref{thm:binary} says that allowing zero probabilities
+gives genuinely new CI structures. The simplest reason is that a variable
+may be an exact copy of another one.
+
+\begin{example}[A copy]\label{ex:copy}
+Take the weights
+\begin{center}
+\input{figures/copies_table}
+\end{center}
+Only the eight cells with $x_2=x_3$ have positive weight, so $X_3$ is an
+exact copy of $X_2$. The CI structure consists of eight statements
+(Figure~\ref{fig:copy}):
+\[
+ \{\input{figures/copies_statements}\}.
+\]
+All eight have the same explanation. Once $X_3$ is known, $X_2$ is known
+too, and a known quantity is independent of everything. So $X_2$ is
+independent of $X_1$ and of $X_4$ given $X_3$, and the same holds with
+$X_2$ and $X_3$ exchanged.
+
+No positive distribution has this CI structure. In a positive
+distribution, $\ci{12}{3}$ and $\ci{13}{2}$ together force $\ci{12}{\0}$
+and $\ci{13}{\0}$ (Lemma~\ref{lem:intersection}), and these two statements
+are not in the
+list. This CI structure is type~254, one of the $120$ types of part (c).
+\end{example}
+
+\begin{figure}[H]
+\centering
+\input{figures/copies_diagram}
+\caption{The CI structure of Example~\ref{ex:copy}, in which $X_3$ is an
+exact copy of $X_2$.}
+\label{fig:copy}
+\end{figure}
+
+\paragraph{How such a classification is proved.}
+Theorem~\ref{thm:binary} needs two arguments that point in opposite
+directions.
+
+\emph{There are no more structures.} Every binary distribution obeys
+certain rules of the form ``if these statements hold, then that statement
+holds as well''. Section~\ref{sec:rules} lists the rules we use. A set of
+statements that breaks a rule cannot be a CI structure. We do not have to
+start from all $2^{24}$ sets: the $1098$ discrete types are known, and
+every binary CI structure is among them. For positive distributions, the
+rules remove all but $155$ of the $1098$ types. When zero
+probabilities are allowed, the elimination by rules in
+Section~\ref{sec:zeros} leaves $337$ types. Of these, $62$ are not binary
+CI structures; they are excluded by exact computer algebra.
+
+\emph{There are no fewer structures.} For each of the $275$ types we give
+an explicit table of whole-number weights (Appendix~\ref{app:tables}); for
+the $155$ positive types all sixteen weights are positive.
+Checking such a table needs nothing beyond the arithmetic of this section: form the $2\times2$ tables
+and apply the test~\eqref{eq:product}.
+
+Theorem~\ref{thm:gaussian} is proved in the second way, with one positive
+table for each of the $53$ regular Gaussian types. Theorem~\ref{thm:higher} is
+proved by pencil-and-paper arguments about two specific covariance
+matrices (Section~\ref{sec:higher}).
+
+\subsection{Related work}\label{sec:related}
+
+\paragraph{Four discrete variables.}
+The CI structures of four discrete variables were determined by
+\citet{matusStudeny1995} and \citet{matus1995,matus1999}. Their number,
+$18\,478$, was corrected in \citet{simecekPgm2006}.
+\citet{studeny2021} revisited the classification and described it by
+conditional information inequalities. The paper of \citet{simecekPgm2006} also
+contains the first bounds for positive discrete variables.
+
+\paragraph{Gaussian variables.}
+\citet{lnenicka2004} and \citet{lnenickaMatus2007}
+found all CI structures of four regular Gaussian variables, and introduced
+\emph{gaussoids}, the sets of statements that obey four basic rules of
+regular Gaussian distributions. A computer search in
+\citet{simecekCompstat2006} led to the same $53$ types and extended the
+list to singular covariance matrices. \citet{drtonXiao2010} studied the geometry of the Gaussian models on four
+variables. The theory of gaussoids was developed further by
+\citet*{boegeDali2019} and by
+\citet{boege2022,boegeThesis2022}. Two results of Boege answer
+a question from \citet{simecekCompstat2006}, whether Gaussian CI
+structures always have a rational covariance matrix. For four variables
+they do, but in general they do not
+\citep[Chapter~5]{boegeThesis2022}.
+
+\paragraph{Binary variables.}
+Much less was known here. The author's thesis \citep{simecek2007} showed
+that the number of positive binary types is between $139$ and $240$;
+Theorem~\ref{thm:binary} gives the exact number, $155$. The thesis also
+contains three of the rules of Section~\ref{sec:rules} and the observation
+behind one of the two constructions of Section~\ref{sec:gaussian}, as we
+point out there. \citet{matus2018} considered any number of
+binary variables, but only sets made of the statements $\ci{ij}{\0}$ and
+$\ci{ij}{k}$. He characterized those that are CI structures, together with
+the possible signs of the covariances, by the solvability of a system of
+linear equations and inequalities; see also the survey of
+\citet[Section~7.2]{studeny2020}. Structures with a statement
+$\ci{ij}{kl}$, which cause most of the work in the present paper, are
+outside that result. For four binary variables, with or without zero
+probabilities, he described the classification as open
+\citep[Section~5]{matus2018}. Boege, Bacher and Hollering set out to
+classify the CI structures of four binary variables as well. A talk from
+2023 \citep{boegeBacherHollering2023} reports partial results, which
+combine the theorem of Mat\'u\v{s}, the rules from the author's thesis,
+Gaussian distributions and random sampling, and leave some types undecided.
+We do not know of a published version.
+
+\paragraph{Gaussian and binary variables compared.}
+For four variables it follows from the classifications above that every
+regular Gaussian CI structure is discrete
+\citep[Section~7.5]{boegeThesis2022}. That it is even binary is stated,
+without a proof, in the talk \citep{boegeBacherHollering2023}.
+Theorem~\ref{thm:gaussian} gives a proof, with positive tables. For any
+number of variables, Studen\'y's question was described as open by
+\citet{boegeThesis2022} and again by \citet{boegeMaxoids2025}. We are not
+aware of an earlier example that answers its binary form, as
+Theorem~\ref{thm:higher} does.
+
+\paragraph{Any number of variables.}
+There is no finite list of rules that describes the CI structures for all
+numbers of variables at once. This was proved by
+\citet{studeny1992} for discrete variables, by
+\citet{sullivant2009} for regular Gaussian ones, and by
+\citet{simecekPrague2006} for Gaussian, discrete and binary ones. A
+complete list for a fixed number of variables, as in this paper, is
+therefore the most one can hope for along these lines.
+
+\section{Rules}\label{sec:rules}
+
+A \emph{rule} says: if certain statements hold, then certain other
+statements hold as well. Rules are the tool for showing that a set of
+statements is \emph{not} a CI structure. This section lists the rules
+behind part (b) of Theorem~\ref{thm:binary}.
+
+In this section $a,b,c,d$ stand for the four variables in any order. So
+each rule is really $24$ rules, one for each way of assigning the
+variables $1,2,3,4$ to the letters. The pictures show the rules for
+$a,b,c,d=1,2,3,4$. Statements that a rule forces are drawn in red.
+
+The first three rules are short enough to explain on the spot. The proofs
+of all rules are in the Supplement.
+
+\subsection{A rule for all distributions}
+
+\begin{lemma}[Exchange]\label{lem:exchange}
+For every distribution of four variables, discrete or Gaussian:
+\[
+ \ci{ab}{\0}\text{ and }\ci{ac}{b}\text{ both hold}
+ \quad\Longleftrightarrow\quad
+ \ci{ac}{\0}\text{ and }\ci{ab}{c}\text{ both hold.}
+\]
+The same is true when $d$ is added to all four conditioning sets.
+\end{lemma}
+
+\begin{figure}[H]
+\centering
+\input{figures/rule_exchange}
+\caption{The exchange rule: a CI structure contains the two statements on
+the left exactly when it contains the two statements on the right.}
+\label{fig:exchange}
+\end{figure}
+
+\emph{Why it is true.} Both sides say the same thing in two different
+orders. On the left: $X_b$ tells us nothing about $X_a$, and once $X_b$ is
+known, $X_c$ tells us nothing either. So $X_b$ and $X_c$ together tell us
+nothing about $X_a$. On the right we learn $X_c$ first and $X_b$ second,
+with the same conclusion. Each side therefore means that $X_a$ is
+independent of the pair $(X_b,X_c)$. We write this as
+\[
+ a\CI bc .
+\]
+When $a\CI bc$ holds, all four statements $\ci{ab}{\0}$, $\ci{ac}{\0}$,
+$\ci{ab}{c}$, $\ci{ac}{b}$ hold. In the same way, $a\CI bcd$ means that
+$X_a$ is independent of the other three variables together. Then all
+twelve statements that involve $a$ hold.
+
+The exchange rule is far from the whole truth about discrete variables.
+Finding the $1098$ discrete types took a series of papers
+\citep{matusStudeny1995,matus1995,matus1999}. We take that list as our
+starting point. The rules below describe what is special about positive
+tables and about variables with two values.
+
+\subsection{A rule for positive distributions}
+
+\begin{lemma}[Intersection]\label{lem:intersection}
+For every positive discrete distribution:
+\[
+ \ci{ab}{c}\text{ and }\ci{ac}{b}
+ \quad\Longrightarrow\quad
+ \ci{ab}{\0}\text{ and }\ci{ac}{\0}.
+\]
+The same is true when $d$ is added to all four conditioning sets.
+\end{lemma}
+
+\begin{figure}[H]
+\centering
+\input{figures/rule_intersection}
+\caption{The intersection rule for positive distributions. The two
+statements on the left force the two red ones.}
+\label{fig:intersection}
+\end{figure}
+
+\emph{Why it is true.} Take binary variables and look at the probability
+that $X_a=1$ when the values of $X_b$ and $X_c$ are known. These are four
+numbers, one for each of the combinations $00$, $01$, $10$, $11$ of values
+of $(X_b,X_c)$. The statement $\ci{ab}{c}$ says that the number does not
+change when only the value of $X_b$ changes. The statement $\ci{ac}{b}$
+says that it does not change when only the value of $X_c$ changes. One can
+get from any combination to any other by changing one value at a time. So
+all four numbers are equal, which means $a\CI bc$.
+
+\emph{Why positivity is needed.} The argument walks through all four
+combinations of values of $(X_b,X_c)$. If some of them never occur, the
+walk is interrupted. This is what happens in Example~\ref{ex:copy}: there
+$X_3$ is a copy of $X_2$, only the combinations $00$ and $11$ occur, and
+one cannot get from one to the other by changing one value at a time.
+Indeed $\ci{12}{3}$ and $\ci{13}{2}$ hold in that example, but
+$\ci{12}{\0}$ does not.
+
+\citet{boegeIntersection2025} counted the discrete CI structures
+that obey the intersection rule. There are $5736$ of them, of $369$ types;
+our computation gives the same numbers (Table~\ref{tab:rules}).
+
+This one rule is responsible for most of the difference between the two
+counts in Theorem~\ref{thm:binary}: of the $120$ binary types that need
+zero probabilities, $104$ break the intersection rule.
+
+\subsection{A rule for binary variables}
+
+\begin{lemma}[Weak transitivity]\label{lem:wt}
+For every distribution of binary variables, with or without zero
+probabilities:
+\[
+ \ci{ab}{\0}\text{ and }\ci{ab}{c}
+ \quad\Longrightarrow\quad
+ \ci{ac}{\0}\text{ or }\ci{bc}{\0}.
+\]
+\end{lemma}
+
+\begin{figure}[H]
+\centering
+\input{figures/rule_weak_transitivity}
+\caption{Weak transitivity for binary variables. The two statements on the
+left force at least one of the two red ones.}
+\label{fig:wt}
+\end{figure}
+
+In words: if $X_a$ and $X_b$ are independent both before and after $X_c$
+becomes known, then $X_c$ is independent of at least one of them. This
+rule goes back to \citet{spohn1994}.
+
+\emph{Why it is true.} Write $q$ for the probability that $X_c=1$. Let
+$\alpha_0$ and $\alpha_1$ be the probabilities that $X_a=1$ when $X_c=0$
+and when $X_c=1$, and define $\beta_0,\beta_1$ in the same way for $X_b$.
+The covariance of $X_a$ and $X_b$ splits into a part inside the two groups
+$X_c=0$ and $X_c=1$, and a part between the groups:
+\[
+ \operatorname{Cov}(X_a,X_b)
+ =\underbrace{\text{average covariance inside the groups}}_{0\text{ by }\ci{ab}{c}}
+ \;+\;q(1-q)(\alpha_1-\alpha_0)(\beta_1-\beta_0).
+\]
+The left side is zero by $\ci{ab}{\0}$. So the last product is zero. Hence
+$\alpha_1=\alpha_0$, which is $\ci{ac}{\0}$, or $\beta_1=\beta_0$, which is
+$\ci{bc}{\0}$, or $X_c$ is constant, and then both hold.
+
+The argument uses that $X_c$ has only two values: there are just two
+groups, so the part between the groups is a single product. A variable
+with three values can break the rule. Gaussian variables, on the other
+hand, obey it.
+
+\paragraph{A trap.}
+It is tempting to add $d$ to all conditioning sets, as in the previous two
+lemmas, and to claim that $\ci{ab}{d}$ and $\ci{ab}{cd}$ force
+$\ci{ac}{d}$ or $\ci{bc}{d}$. This is false.
+
+\begin{example}[Switching]\label{ex:switching}
+Take the positive weights
+\begin{center}
+\input{figures/switching_table}
+\end{center}
+A cell has weight $3$ if $x_4=0$ and $x_2=x_3$, or if $x_4=1$ and
+$x_1=x_3$; otherwise it has weight $1$. So among the cases with $X_4=0$,
+the variable $X_3$ depends on $X_2$ and has nothing to do with $X_1$.
+Among the cases with $X_4=1$ the roles of $X_1$ and $X_2$ are exchanged.
+The CI structure is type~128:
+\[
+ \{\input{figures/switching_statements}\}.
+\]
+Both $\ci{12}{4}$ and $\ci{12}{34}$ hold. But $\ci{13}{4}$ fails, because
+$X_1$ and $X_3$ are dependent when $X_4=1$, and $\ci{23}{4}$ fails,
+because $X_2$ and $X_3$ are dependent when $X_4=0$.
+\end{example}
+
+Lemma~\ref{lem:wt} can be applied separately among the cases with $X_d=0$
+and among the cases with $X_d=1$. Each time it gives one of the two
+alternatives, but not necessarily the same one. In
+Example~\ref{ex:switching} the alternative switches. A statement such as
+$\ci{ac}{d}$ needs the same alternative for both values of $X_d$.
+
+\subsection{More rules for positive binary variables}
+
+The trap can be avoided when something prevents the switching.
+
+\begin{lemma}[Guarded weak transitivity]\label{lem:guarded}
+For every positive distribution of binary variables: if $\ci{ab}{d}$ and
+$\ci{ab}{cd}$ hold, and at least one of the following \emph{guards} holds,
+\[
+ \ci{ad}{c};\qquad \ci{cd}{a};\qquad
+ \ci{ac}{\0}\text{ and }\ci{ad}{\0};\qquad
+ \ci{ac}{\0}\text{ and }\ci{cd}{\0};
+\]
+or one of the same four with $a$ replaced by $b$, then $\ci{ac}{d}$ or
+$\ci{bc}{d}$ holds.
+\end{lemma}
+
+Each of the first four guards makes sure that $X_a$ and $X_c$ are either
+independent for both values of $X_d$ or dependent for both. The other four
+do the same for $X_b$ and $X_c$. Then the alternative cannot switch.
+
+Nine further rules are needed. They are listed in
+Table~\ref{tab:rules}, together with the three lemmas above that concern
+positive or binary variables. They are more special: each of them removes
+only a few types. Figures~\ref{fig:rules-a} and~\ref{fig:rules-b} show all
+twelve rules as pictures.
+Rules 7, 8 and 9 are from the author's thesis
+\citep[Lemma~20\,(ii)--(iv)]{simecek2007}, where they were proved by
+computations with moments. Part (iii) is misprinted there, as was noticed
+by \citet{boegeBacherHollering2023}; rule 8 is the corrected form.
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}r>{\raggedright\arraybackslash}p{0.36\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}r@{}}
+\toprule
+ & If these hold & then at least one of these holds & Types left\\
+\midrule
+ & \multicolumn{2}{@{}l}{\emph{the discrete types}} & $1098$\\
+1 & $\ci{ab}{c}$, $\ci{ac}{b}$ & $\ci{ab}{\0}$ and $\ci{ac}{\0}$ & \\
+  & $\ci{ab}{cd}$, $\ci{ac}{bd}$ & $\ci{ab}{d}$ and $\ci{ac}{d}$ & $369$\\
+2 & $\ci{ab}{\0}$, $\ci{ab}{c}$ & $\ci{ac}{\0}$; \ $\ci{bc}{\0}$ & $218$\\
+3 & $\ci{ab}{d}$, $\ci{ab}{cd}$ and a guard
+  & $\ci{ac}{d}$; \ $\ci{bc}{d}$ & $178$\\
+4 & $\ci{ab}{d}$, $\ci{ab}{cd}$ and one more statement of the form
+    $\ci{xy}{zw}$
+  & $\ci{ac}{d}$; \ $\ci{bc}{d}$ & $173$\\
+5 & $\ci{ab}{\0}$, $\ci{ab}{c}$, $\ci{ab}{d}$, $\ci{ab}{cd}$
+  & $\ci{ac}{bd}$; \ $\ci{ad}{bc}$; \ $\ci{bc}{ad}$; \ $\ci{bd}{ac}$ & $172$\\
+6 & $\ci{ab}{cd}$, $\ci{cd}{ab}$, $\ci{uv}{\0}$, $\ci{uw}{\0}$
+  & $u\CI vw$ & $166$\\
+7 & $\ci{ab}{cd}$, $\ci{ab}{c}$, $\ci{ad}{\0}$, $\ci{bd}{\0}$
+  & $d\CI ab$; \ $\ci{cd}{\0}$ & \\
+8 & $\ci{ab}{cd}$, $\ci{ab}{\0}$, $\ci{bc}{\0}$, $\ci{cd}{\0}$, $\ci{ad}{\0}$
+  & $d\CI ac$; \ $c\CI bd$ & \\
+9 & $\ci{ab}{cd}$, $\ci{ad}{b}$, $\ci{cd}{b}$
+  & $c\CI bd$; \ $\ci{ab}{c}$ & $159$\\
+10 & $\ci{ab}{cd}$, $\ci{ab}{\0}$, $\ci{ac}{\0}$, $\ci{ad}{\0}$,
+     $\ci{bc}{\0}$, $\ci{bd}{\0}$
+  & $a\CI bcd$; \ $b\CI acd$ & $158$\\
+11 & $\ci{ab}{d}$, $\ci{ab}{cd}$, $\ci{ac}{b}$
+  & $\ci{ac}{d}$; \ $\ci{bc}{d}$; \ $\ci{bc}{\0}$ & $156$\\
+12 & $\ci{ab}{c}$, $\ci{ab}{d}$, $\ci{ac}{d}$, $\ci{bc}{d}$
+  & $\ci{ad}{\0}$; \ $\ci{bd}{\0}$ & $155$\\
+\bottomrule
+\end{tabular}
+\caption{The rules for positive binary distributions. Rows 1--3 are
+Lemmas~\ref{lem:intersection}--\ref{lem:guarded}. Alternatives are
+separated by semicolons. In row 6, $u,v,w$ are any three of the four
+variables. The last
+column gives the number of discrete types that obey the rules down to
+that row.}
+\label{tab:rules}
+\end{table}
+
+\begin{figure}[!htb]
+\centering
+\input{figures/rules_a}
+\caption{Rules 1--6 of Table~\ref{tab:rules}, drawn for $a,b,c,d=1,2,3,4$.
+The statements on the left force the red statements in at least one of
+the pictures on the right. Rule 3 is shown with the guard $\ci{14}{3}$,
+rule 4 with the extra statement $\ci{34}{12}$, and rule 6 for
+$u,v,w=1,3,4$.}
+\label{fig:rules-a}
+\end{figure}
+
+\begin{figure}[!htb]
+\centering
+\input{figures/rules_b}
+\caption{Rules 7--12 of Table~\ref{tab:rules}, drawn in the same way.}
+\label{fig:rules-b}
+\end{figure}
+
+\paragraph{From the rules to Theorem~\ref{thm:binary}\,(b).}
+The last column of Table~\ref{tab:rules} is the first half of the proof.
+Every positive binary CI structure is one of the $1098$ discrete types and
+obeys all twelve rules. Only $155$ types do. Checking this is bookkeeping:
+each rule is tried on each type with each of the $24$ assignments of
+variables to letters. No equations have to be solved.
+
+The second half is the catalogue. Each of the $155$ remaining types has a
+positive table that represents it (Appendix~\ref{app:tables}). So the
+twelve rules are not only necessary. Among the discrete CI structures of
+four variables they single out exactly the positive binary ones.
+
+\section{Zero probabilities}\label{sec:zeros}
+
+This section explains part (a) of Theorem~\ref{thm:binary}: when zero
+probabilities are allowed, there are exactly $275$ types. As before, one
+half of the proof is the catalogue, which contains a table for each of the
+$275$ types. The other half, that there are no more, is harder than in
+Section~\ref{sec:rules}. Its last step relies on a computer algebra
+system, and we say exactly where.
+
+\subsection{What zeros change}
+
+The \emph{support} of a table is the set of cells with positive
+probability. We draw a table as a $4\times4$ grid, with rows for the
+values of $x_1x_2$ and columns for the values of $x_3x_4$, and shade the
+cells of the support. Figure~\ref{fig:supports} shows two examples.
+
+\begin{figure}[H]
+\centering
+\begin{tabular}{c@{\qquad\qquad}c@{\quad}c}
+\input{figures/copies_support} &
+\input{figures/five_support} &
+\raisebox{2mm}{\input{figures/five_diagram}}
+\end{tabular}
+\caption{Left: the table of Example~\ref{ex:copy}, in which $X_3$ is a
+copy of $X_2$. Middle and right: a table with five positive cells and its
+CI structure $\{\ci{12}{34},\ci{13}{24}\}$, which is type~156.}
+\label{fig:supports}
+\end{figure}
+
+Zeros have two effects.
+
+\paragraph{Some rules are lost.}
+The intersection rule (Lemma~\ref{lem:intersection}) needs a positive
+table, and so do rows 3, 4, 6, 9, 11 and 12 of Table~\ref{tab:rules}:
+each of them is broken by some table with zeros. The other five rows,
+2, 5, 7, 8 and 10, hold with or without zeros. Row 2 is weak transitivity
+(Lemma~\ref{lem:wt}); the other four are proved in the Supplement.
+
+\paragraph{The support alone decides some statements.}
+Take a $2\times2$ table in which some entries are zero and the others are
+positive. Whether it passes the test~\eqref{eq:product} can often be seen
+without knowing the positive entries:
+\begin{itemize}
+\item if the positive entries fill one row, one column or a single place,
+the table passes, whatever the positive entries are;
+\item if the positive entries are two opposite corners, or three of the
+four places, the table fails, whatever they are;
+\item only if all four entries are positive does the answer depend on
+their values.
+\end{itemize}
+The table in the middle of Figure~\ref{fig:supports} shows the first case
+at work. To test $\ci{12}{34}$, fix a column of the grid and look at the
+values of $x_1x_2$ in its shaded cells. In the column $01$ these are $00$
+and $01$, which is a single row of the $2\times2$ table for $X_1$ and
+$X_2$. Every other column has one shaded cell. So $\ci{12}{34}$ holds for
+every choice of the five positive weights. The same happens for
+$\ci{13}{24}$.
+
+This table also shows that zeros do more than create copies. No variable
+in it is a copy of another one, and still the intersection rule is broken:
+$\ci{12}{34}$ and $\ci{13}{24}$ hold, but $\ci{12}{4}$ does not.
+
+\subsection{Two rules for all tables}
+
+Weak transitivity removes $357$ of the $1098$ discrete types and leaves
+$741$. The intersection rule has a replacement that says precisely how it
+can fail.
+
+\begin{lemma}[Intersection or copy]\label{lem:copy}
+For every distribution of binary variables, with or without zero
+probabilities: if $\ci{ab}{c}$ and $\ci{ac}{b}$ hold, then
+\begin{itemize}
+\item either $\ci{ab}{\0}$ and $\ci{ac}{\0}$ hold, as in
+Lemma~\ref{lem:intersection},
+\item or $X_c$ is a copy of $X_b$: always equal to it, or always opposite
+to it.
+\end{itemize}
+In the second case the eight statements $\ci{xb}{c}$, $\ci{xb}{cy}$,
+$\ci{xc}{b}$, $\ci{xc}{by}$ hold, where $x$ is one of the two remaining
+variables and $y$ is the other one.
+\end{lemma}
+
+\emph{Why it is true.} Recall the argument for
+Lemma~\ref{lem:intersection}. It walks between the combinations of values
+of $(X_b,X_c)$ that occur, changing one value at a time. For two binary
+variables there are four combinations, at the corners of a square. The
+walk can be interrupted in only one way: exactly two opposite corners
+occur. Then either $X_c=X_b$ always or $X_c\ne X_b$ always. The eight
+statements are those of Example~\ref{ex:copy}: once $X_b$ is known, $X_c$
+is known too, so it is independent of everything.
+
+With this lemma, $512$ of the $741$ types remain.
+
+\subsection{One support at a time}
+
+From here on, rules about statements alone are not enough. We have to ask
+a finer question: can a given type be represented by a table with a given
+support?
+
+There are $2^{16}-2=65\,534$ supports that contain at least one cell and
+miss at least one cell. Exchanging the values $0$ and $1$ of a variable
+changes the support but not the CI structure. Up to such exchanges there
+are $4334$ supports. For each of them and each remaining type we check two
+things.
+\begin{itemize}
+\item \emph{The support test.} The statements that the support forces
+must belong to the type, and the statements that the support forbids must
+not.
+\item \emph{Rules that need only part of the table to be positive.} The
+arguments behind Table~\ref{tab:rules} do not use all sixteen cells. For
+example, the intersection rule for $\ci{ab}{c}$ and $\ci{ac}{b}$ only
+needs the four combinations of values of $(X_b,X_c)$ to occur. So a rule can still be used on the supports that leave its
+argument intact. The Supplement lists the rules that we use in this way.
+\end{itemize}
+A type survives if it passes both checks on at least one support, or if it
+is one of the $155$ positive binary types. This leaves $337$ types. The
+precise statements and their proofs are in the Supplement.
+
+\subsection{The last 62 types}
+
+Of the $337$ types, $275$ are in the catalogue. The other $62$ pass
+the checks that we made on some supports and are still not binary. For
+them we look at the actual numbers.
+
+Fix a type and a support. Give every cell of the support an unknown
+positive weight. Each statement of the type says that certain $2\times2$
+tables pass the test~\eqref{eq:product}; these are polynomial equations in
+the unknown weights. Each statement outside the type says that at least
+one of its $2\times2$ tables fails the test. The type is represented on
+this support exactly when all these conditions can be met at once.
+
+\begin{example}[A support with no room]\label{ex:hand}
+Consider tables with the following support, with unknown positive weights
+$p,q,r,s,t$:
+\begin{center}
+\input{figures/hand_support}
+\end{center}
+Adding up the weights gives the $2\times2$ tables for $(X_1,X_2)$ and for
+$(X_1,X_4)$:
+\[
+\begin{array}{c|cc}
+ & x_2=0 & x_2=1\\ \hline
+x_1=0 & p+q & r\\
+x_1=1 & s & t
+\end{array}
+\qquad\qquad
+\begin{array}{c|cc}
+ & x_4=0 & x_4=1\\ \hline
+x_1=0 & q+r & p\\
+x_1=1 & t & s
+\end{array}
+\]
+So $\ci{12}{\0}$ says $(p+q)\,t-rs=0$, and $\ci{14}{\0}$ says
+$(q+r)\,s-pt=0$. Adding the two equations gives $q\,(s+t)=0$. This is
+impossible for positive weights. Hence no type that contains both
+$\ci{12}{\0}$ and $\ci{14}{\0}$ can be represented on this support, even
+though the support test has no objection: all entries of both $2\times2$
+tables are positive.
+\end{example}
+
+For the $62$ types, $475$ pairs of a type and a support remain. In each of
+them the conditions have no solution. Four cases are done by hand in the
+Supplement, in the manner of Example~\ref{ex:hand}. All $475$ were decided
+by the program Z3, which works with exact arithmetic and does not round.
+A second program, cvc5, confirmed $362$ of the cases and ran out of time
+on the others.
+
+This is the only place in the paper where a result rests on trusting a
+program to do more than bookkeeping. Every other step is either a rule
+with a written proof or a table that can be checked by hand. Replacing
+these $475$ computations by proofs that a person can check is an open
+problem.
+
+\subsection{The 275 tables}
+
+Each of the $275$ types has a table of whole-number weights in the
+catalogue, and checking a table needs only the arithmetic of
+Section~\ref{sec:objects}. This completes part (a) of
+Theorem~\ref{thm:binary}. Since all the weights are whole numbers, and
+positive for the types 1--155, it also proves part (d).
+
+Of the $120$ types that need zeros, $104$ break the intersection rule. The
+other $16$ obey it and break one of the later rules of
+Table~\ref{tab:rules}. The supports can be small: the tables in the
+catalogue have between two and ten positive cells, most often five or six.
+
+\section{Gaussian structures on four variables}\label{sec:gaussian}
+
+\subsection{The proof of Theorem~\ref{thm:gaussian}}
+
+The proof is a list. There are $629$ regular Gaussian CI structures
+\citep{lnenickaMatus2007}. They form $53$ types
+\citep{simecekCompstat2006}, which are types 1--53 of the catalogue.
+Appendix~\ref{app:tables} gives a table of positive whole-number weights
+for each of them. Checking that a table represents its type is the
+arithmetic of Section~\ref{sec:objects}. Any other regular Gaussian CI
+structure arises from one of the $53$ by renaming the variables, and
+renaming the variables in the table gives its representation.
+
+\begin{example}[The chain once more]\label{ex:gauss-chain}
+The covariance matrix and its inverse
+\[
+ \Sigma=\begin{pmatrix}
+ 1&\frac12&\frac14&\frac18\\[2pt]
+ \frac12&1&\frac12&\frac14\\[2pt]
+ \frac14&\frac12&1&\frac12\\[2pt]
+ \frac18&\frac14&\frac12&1
+ \end{pmatrix},
+ \qquad
+ \Sigma^{-1}=\frac13\begin{pmatrix}
+ 4&-2&0&0\\-2&5&-2&0\\0&-2&5&-2\\0&0&-2&4
+ \end{pmatrix}
+\]
+belong to a Gaussian chain: each variable is half of the previous one
+plus independent noise. Its CI structure consists of the same seven
+statements as the binary chain of Example~\ref{ex:chain}. So the table of
+Example~\ref{ex:chain} is a binary representation of this Gaussian CI
+structure, which is type~47.
+\end{example}
+
+\subsection{Recipes instead of a list}
+
+A list proves the theorem but does not explain it. For many covariance
+matrices a binary representation can be written down directly. In this
+subsection it is convenient to let the binary variables take the values
+$-1$ and $+1$ instead of $0$ and $1$. We write $Q=\Sigma^{-1}$.
+
+\paragraph{Recipe 1: use the Gaussian formula on sixteen points.}
+The Gaussian density is proportional to $\exp(-\tfrac12x^{\top}Qx)$.
+Evaluate this formula only at the sixteen points with coordinates $\pm1$
+and use the values as weights:
+\begin{equation}\label{eq:recipe1}
+ w(x)=\exp\bigl(-\tfrac12\,x^{\top}Qx\bigr),\qquad x\in\{-1,+1\}^4 .
+\end{equation}
+The weights are positive. If the entries of $Q$ are rational and one
+prefers rational weights, one can use
+\begin{equation}\label{eq:recipe1r}
+ w(x)=\prod_{i<j}\Bigl(1-\frac{Q_{ij}}{Q_{ii}+Q_{jj}}\,x_ix_j\Bigr)
+\end{equation}
+instead.
+
+\begin{theorem}\label{thm:signed}
+Suppose that the signs of some of the variables can be changed so that
+afterwards all entries of $Q$ off the diagonal are negative or zero. Then
+the binary distributions with weights \eqref{eq:recipe1} and
+\eqref{eq:recipe1r} have the same CI structure as the Gaussian
+distribution.
+\end{theorem}
+
+The theorem holds for any number of variables. Its proof is in the
+Supplement; it rests on a theorem of
+\citet{fallat2017}. For the Gaussian distributions alone the statement is
+known: these are the signed positive gaussoids of
+\citet*[Theorem~5.6 and Remark~5.7]{boegeDali2019}, who showed
+that they correspond to undirected graphs. Under the assumption of the theorem, the CI structure
+can be read off from the positions of the zeros of $Q$, both for the
+Gaussian distribution and for the binary one. The chain of
+Example~\ref{ex:gauss-chain} satisfies the assumption without any change
+of sign.
+
+Theorem~\ref{thm:signed} covers $11$ of the $53$ types, one for each graph
+on four vertices. Sometimes the two formulas give the right CI structure
+although the assumption of the theorem fails; the Supplement shows this
+for type~37. But they do not always work, as Example~\ref{ex:corr} will
+show.
+
+\paragraph{Recipe 2: keep the correlations.}
+Scale the variables so that $\Sigma$ becomes a correlation matrix
+$R=(r_{ij})$, and put
+\begin{equation}\label{eq:recipe2}
+ w(x)=1+\sum_{i<j}r_{ij}\,x_ix_j+t\,x_1x_2x_3x_4,
+ \qquad x\in\{-1,+1\}^4 ,
+\end{equation}
+with a number $t$ still to be chosen. Whatever $t$ is, the binary
+variables have the same correlations $r_{ij}$ as the Gaussian ones. One
+can show that every statement $\ci{ij}{\0}$ and $\ci{ij}{k}$ then holds
+for the binary distribution exactly when it holds for the Gaussian one.
+Only the six statements of the form $\ci{ij}{kl}$ depend on $t$. If the Gaussian
+distribution satisfies $\ci{ij}{kl}$, the binary one does so exactly when
+\begin{equation}\label{eq:t}
+ t=r_{ik}r_{jl}+r_{il}r_{jk}-r_{ij}r_{kl}.
+\end{equation}
+This agreement between the binary and the Gaussian equations was observed
+in \citet[Section~1.2.3]{simecek2007}.
+
+\begin{theorem}\label{thm:symmetric}
+Suppose that all the statements $\ci{ij}{kl}$ of the Gaussian distribution
+give the same value of $t$ in \eqref{eq:t}, and that the sixteen weights
+\eqref{eq:recipe2} are positive for this $t$. Then the binary distribution
+with these weights has the same CI structure as the Gaussian
+distribution. If the Gaussian distribution satisfies no statement of the
+form $\ci{ij}{kl}$, any $t$ with positive weights will do.
+\end{theorem}
+
+\begin{example}\label{ex:corr}
+Let
+\[
+ R=\begin{pmatrix}
+ 1&\frac14&0&0\\[2pt]\frac14&1&\frac14&0\\[2pt]0&\frac14&1&0\\[2pt]0&0&0&1
+ \end{pmatrix},
+ \qquad
+ w(x)=1+\tfrac14x_1x_2+\tfrac14x_2x_3 .
+\]
+Here \eqref{eq:t} gives $t=0$ every time, and the smallest weight is
+$\tfrac12$. The Gaussian and the binary distribution have the same CI
+structure, which is type~49. It contains $\ci{13}{\0}$ although the entry
+$13$ of $R^{-1}$ is not zero. So this CI structure cannot be read off from
+the zeros of $Q$, and Theorem~\ref{thm:signed} does not apply. Both
+formulas of Recipe 1 give a different CI structure here.
+\end{example}
+
+Recipe 2 works for a suitable correlation matrix of $52$ of the $53$
+types. It cannot work for the remaining one.
+
+\begin{theorem}\label{thm:asymmetric}
+The weights \eqref{eq:recipe2} are symmetric: $w(-x)=w(x)$. No positive
+binary distribution with this symmetry has the CI structure
+\[
+ \{\ci{14}{\0},\ \ci{13}{2},\ \ci{12}{34}\},
+\]
+which is the regular Gaussian type~17.
+\end{theorem}
+
+Type~17 does have a positive binary representation, as
+Theorem~\ref{thm:gaussian} says. One is
+\begin{center}
+\input{figures/asym_table}
+\end{center}
+It is not symmetric, and by Theorem~\ref{thm:asymmetric} it cannot be.
+This is why the proof of Theorem~\ref{thm:gaussian} is a list and not a
+single formula.
+
+\section{More than four variables}\label{sec:higher}
+
+Everything so far concerned four variables. This section proves
+Theorem~\ref{thm:higher}. The statements $\ci{ij}{K}$ and the CI structure
+are defined for any number of variables exactly as in
+Section~\ref{sec:objects}; with five variables there are $80$ statements
+and with seven there are $672$.
+
+\subsection{What a binary variable cannot do}
+
+Suppose that the pair $(X_1,X_2)$ is independent of the pair $(X_3,X_4)$
+once a fifth variable $X_5$ is known. In this situation we say that $X_5$
+\emph{separates} the two pairs.
+
+Look at the table of $X_1,\dots,X_4$ as a $4\times4$ grid, as in
+Section~\ref{sec:zeros}, and read it as a matrix $M$. Among the cases with
+$X_5=0$ the two pairs are independent, so that part of the grid is a
+matrix of rank one: all its rows are proportional. The same is true for
+the part with $X_5=1$. The whole grid is the sum of the two parts. Hence
+\begin{equation}\label{eq:rank}
+ \text{if a binary variable separates $(X_1,X_2)$ from $(X_3,X_4)$, then
+ $M$ has rank at most $2$.}
+\end{equation}
+A Gaussian separator is under no such restriction. This is the difference
+that the counterexamples use.
+
+\begin{lemma}\label{lem:rank}
+Let $X_1,\dots,X_4$ be binary with a positive table in which $\ci{12}{34}$
+and $\ci{34}{12}$ hold. If the matrix $M$ has rank at most $2$, then one of
+the four variables is independent of the other three.
+\end{lemma}
+
+\subsection{Five variables}
+
+\begin{theorem}\label{thm:five}
+The regular Gaussian distribution with covariance matrix
+\[
+ \Sigma_5=\begin{pmatrix}
+ 7&1&2&2&2\\
+ 1&7&2&2&2\\
+ 2&2&7&1&2\\
+ 2&2&1&7&2\\
+ 2&2&2&2&2
+ \end{pmatrix}
+\]
+has a CI structure that is not the CI structure of any positive
+distribution of five binary variables. It is the CI structure of the
+binary distribution of Figure~\ref{fig:five}, which has eight positive
+cells.
+\end{theorem}
+
+\begin{figure}[H]
+\centering
+\begin{tabular}{c@{\qquad}c@{\qquad}c}
+\input{figures/five_slice0} & \input{figures/five_slice1} &
+\input{figures/five_margin}\\[2pt]
+\small $X_5=0$ & \small $X_5=1$ & \small sum
+\end{tabular}
+\caption{A binary distribution of five variables with the CI structure of
+$\Sigma_5$. Rows are the values of $x_1x_2$ and columns the values of
+$x_3x_4$. The weights sum to $14$. The two parts are a column and a row,
+so each has rank one; their sum is a cross of seven cells.}
+\label{fig:five}
+\end{figure}
+
+\emph{Why it is true.} The CI structure of $\Sigma_5$ consists of $18$ of
+the $80$ statements. Two of them are $\ci{12}{34}$ and $\ci{34}{12}$. The
+other sixteen say that $X_5$ separates $(X_1,X_2)$ from $(X_3,X_4)$. No
+two of the first four variables are independent, since all covariances
+are different from zero.
+
+Now take a binary distribution with this CI structure. By
+\eqref{eq:rank} its matrix $M$ has rank at most $2$. If the table of
+$X_1,\dots,X_4$ were positive, Lemma~\ref{lem:rank} would make one of
+these variables independent of the other three. Then two of the first
+four variables would be independent, but no statement $\ci{xy}{\0}$ with
+$x,y\le4$ is among the $18$ statements. So the table has zeros.
+
+That the distribution of Figure~\ref{fig:five} has exactly the $18$
+statements is again a matter of arithmetic. The figure also shows how it
+escapes the lemma: the rank is $2$, but the support is a cross and not the
+whole grid.
+
+\subsection{Seven variables}
+
+\begin{theorem}\label{thm:seven}
+The regular Gaussian distribution with covariance matrix
+\[
+ \Sigma_7=\begin{pmatrix}
+ 17&1&3&3&3&3&3\\
+ 1&17&3&3&3&3&3\\
+ 3&3&17&1&3&3&3\\
+ 3&3&1&17&3&3&3\\
+ 3&3&3&3&3&1&1\\
+ 3&3&3&3&1&3&1\\
+ 3&3&3&3&1&1&3
+ \end{pmatrix}
+\]
+has a CI structure that is not the CI structure of any distribution of
+seven binary variables.
+\end{theorem}
+
+\emph{Why it is true.} In the CI structure of $\Sigma_7$, which has $62$
+statements, the first four variables behave as in the previous example.
+But now there are three separators: each of $X_5$, $X_6$ and $X_7$
+separates $(X_1,X_2)$ from $(X_3,X_4)$. In addition, $X_5,X_6,X_7$ are
+independent of each other once $(X_1,X_2)$ is known, and also once
+$(X_3,X_4)$ is known. The proof has three steps. Each is a lemma in the
+Supplement.
+
+\emph{Step 1: the support is a cross.} Suppose seven binary variables have
+this CI structure. As before, $M$ has rank at most $2$, and the table of
+$X_1,\dots,X_4$ cannot be positive. A closer analysis shows more. After
+exchanging the values $0$ and $1$ of some variables, the support of this
+table is exactly the cross of Figure~\ref{fig:five}: one full row and one
+full column of the grid.
+
+\emph{Step 2: each separator is forced.} A separator splits the cross into
+two parts of rank one. The only way to do this is to give one value to
+the column and the other value to the row. So $X_5$ is determined
+everywhere on the cross except in the cell where the row and the column
+meet, and likewise $X_6$ and $X_7$. After exchanging values if necessary,
+all three are $0$ on the column and $1$ on the row.
+
+\emph{Step 3: three separators are too many.} Among the cases in the row,
+the triple $(X_5,X_6,X_7)$ equals $111$ except in the meeting cell, where
+it has some distribution $H$. Among the cases in the column it equals
+$000$ except in the meeting cell, with the same $H$. In both situations
+the three variables must be independent of each other. A short
+calculation shows that no $H$ makes both true. This is the contradiction.
+
+\begin{remark}
+With only two separators, Step 3 does not give a contradiction. So this
+argument says nothing about six variables. Whether every regular Gaussian
+CI structure on five or on six variables is binary remains open.
+\end{remark}
+
+\section{Two further results}\label{sec:further}
+
+\subsection{Positive discrete variables}
+
+How many types are positive discrete, when the variables may take any
+finite number of values? This is not known. It was shown in
+\citet{simecekPgm2006} that the number lies between $299$ and $356$.
+Theorem~\ref{thm:binary} improves the lower bound.
+
+\begin{theorem}\label{thm:posdiscrete}
+At least $315$ and at most $356$ of the $1098$ discrete types are positive
+discrete.
+\end{theorem}
+
+\emph{Why it is true.} If two CI structures are positive discrete, so is
+the set of statements that they have in common
+\citep{simecekPgm2006}. To see this, take independent copies of the two
+distributions and let the new $i$-th variable be the pair formed by the
+$i$-th variables of both. A statement holds for the pairs exactly when it
+holds for both distributions. Every positive binary CI structure is
+positive discrete. Forming all possible intersections of the $2045$
+positive binary CI structures gives $4901$ CI structures of $315$ types.
+The upper bound is from \citet{simecekPgm2006}.
+
+Intersections of binary structures are in general not binary, because
+a pair of binary variables has four values. This is how one gets from
+$155$ to $315$.
+
+\subsection{Larger examples from smaller ones}
+
+Theorem~\ref{thm:gaussian} is about four variables, and
+Theorem~\ref{thm:higher} shows that it does not extend to all regular
+Gaussian CI structures on more variables. It does extend to many of
+them. Structures that have binary representations can be joined, and the
+result again has one.
+
+Take two groups of variables, with a regular Gaussian distribution on
+each, and choose one variable in each group; call them $s$ and $t$. The
+\emph{bridge} of the two Gaussian distributions is the Gaussian
+distribution on all the variables in which the two groups keep their
+covariance matrices $A$ and $B$, and the covariance of a variable $i$ of
+the first group and a variable $j$ of the second is
+$\lambda\,A_{is}B_{tj}$. So the two groups are connected only through $s$
+and $t$, with a strength $\lambda\neq0$ that must be small enough for the
+matrix to stay positive definite.
+
+On the binary side, let $p$ and $q$ be positive binary distributions on
+the two groups, and let $\mu$ and $\nu$ be the probabilities that
+$x_s=1$ and that $y_t=1$. The bridge of $p$ and $q$ is
+\[
+ p(x)\,q(y)\,\bigl(1+\varepsilon\,(x_s-\mu)(y_t-\nu)\bigr),
+\]
+with a strength $\varepsilon\ne0$ between $-1$ and $1$. It is again a
+positive distribution, and the two groups keep their distributions $p$
+and $q$.
+
+\begin{theorem}[Bridges]\label{thm:bridge}
+Suppose that $p$ and $q$ have the same CI structures as the two Gaussian
+distributions. Then, except for finitely many values of $\lambda$ and of
+$\varepsilon$, the binary bridge has the same CI structure as the
+Gaussian bridge. If $p$ and $q$ have rational probabilities,
+$\varepsilon$ can be chosen so that the bridge has rational probabilities
+too.
+\end{theorem}
+
+Start from groups of four variables, where Theorem~\ref{thm:gaussian}
+applies, or of fewer, where it applies after adding independent
+variables. Joining them by bridges again and again gives regular Gaussian
+CI structures on any number of variables that are positive binary. The proof of Theorem~\ref{thm:bridge} is in the
+Supplement.
+
+\section{Open problems}\label{sec:open}
+
+\paragraph{Five and six variables.}
+Is there a regular Gaussian CI structure on five or six variables that is
+not binary? The example with seven variables shows that such structures
+exist, but seven need not be the smallest number. The example with five
+variables is not positive binary, but it is binary.
+
+\paragraph{Discrete instead of binary.}
+Does the CI structure of $\Sigma_7$ in Theorem~\ref{thm:seven} have a
+representation by discrete variables with more than two values? More
+generally, is every regular Gaussian CI structure discrete? This is the
+part of Studen\'y's question \citep[Question~3]{studeny2005} that remains
+open. The proof of
+Theorem~\ref{thm:seven} uses that a separator has only two values.
+
+\paragraph{Positive discrete types.}
+Close the gap between $315$ and $356$ in Theorem~\ref{thm:posdiscrete}.
+
+\paragraph{Proofs for the last 62 types.}
+The $475$ computations of Section~\ref{sec:zeros} were done by a program.
+Can they be replaced by arguments that a person can check, like
+Example~\ref{ex:hand}?
+
+\paragraph{Five binary variables.}
+With five variables there are $80$ statements instead of $24$. A complete
+list of the binary CI structures on five variables is a natural next
+goal. The number of candidates is far larger, and it is not clear whether
+the methods of this paper are enough. Even for regular Gaussian
+distributions the case of five variables is not finished; the best
+results so far are due to \citet[Section~7.4]{boegeThesis2022}.
+
+\section*{Acknowledgements}
+
+This work was done with substantial help from large language models, in the
+mathematics as well as in the writing. The classification was first
+obtained with OpenAI's Astra 6.0 in September 2026. Anthropic's Fable 5.2 helped me rewrite the argument in readable form
+in November. Opus 5.6 helped with the final text, the related work and the
+checking programs, and Astra 6.3 reviewed the manuscript and found the
+positive rational tables for the last seven types. I have checked the
+proofs and take full responsibility for the paper and any remaining
+errors.
+
+\appendix
+\section{Catalogue of the binary types}\label{app:catalogue}
+
+The types are numbered $1$ to $275$. Types 1--53 are the regular Gaussian types
+(Figure~\ref{fig:gaussian-types}). Types 54--155 are the other positive
+binary types (Figure~\ref{fig:positive-types} and the one after it). Types
+156--275 need zero probabilities (Figure~\ref{fig:zero-types} and the one
+after it). Within each group the types
+are ordered by the number of statements that hold.
+
+The same list can be downloaded from \url{https://github.com/simecek/binary4}.
+The file \texttt{paper/data/type\_tables.csv} has one row for each type,
+with its number, its statements and the sixteen weights of
+Appendix~\ref{app:tables}.
+
+\begin{figure}[p]
+\centering
+\input{figures/catalogue_positive_a}
+\caption{Positive binary types that are not Gaussian, part 1 (types
+54--109).}
+\label{fig:positive-types}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\input{figures/catalogue_positive_b}
+\caption{Positive binary types that are not Gaussian, part 2 (types
+110--155).}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\input{figures/catalogue_zero_a}
+\caption{Binary types that can only be represented with zero
+probabilities, part 1 (types 156--219).}
+\label{fig:zero-types}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\input{figures/catalogue_zero_b}
+\caption{Binary types that can only be represented with zero
+probabilities, part 2 (types 220--275).}
+\end{figure}
+
+\clearpage
+\section{Tables for all types}\label{app:tables}
+
+The following table gives, for each of the $275$ types, whole-number
+weights of a binary distribution that represents it. The columns are the
+sixteen cells $x_1x_2x_3x_4$. A dot stands for the weight zero. A few
+tables with large numbers are printed as a list, in the same order of
+cells. The
+represented CI structure is the one drawn under the same number in
+Appendix~\ref{app:catalogue}.
+
+For types 1--155 all weights are positive. For types 156--275 every table
+must contain zeros.
+
+All the weights are also in the file \texttt{paper/data/type\_tables.csv}
+at \url{https://github.com/simecek/binary4}.
+
+{\scriptsize\setlength{\tabcolsep}{3.2pt}
+\input{figures/appendix_tables}
+}
+
+\clearpage
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

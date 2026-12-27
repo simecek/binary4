@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+
+# Written by archived/paper/reproduce.py
+/archived/paper/build/
+/archived/paper/audit/20*/
+/archived/paper/audit/*.json
+/archived/paper/audit/human_exclusions/verified.json
+
+.DS_Store

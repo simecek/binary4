@@ -1,0 +1,367 @@
+\section{Gaussian structures on four variables}\label{s:gaussian}
+
+This section contains the proofs for Section 6 of the main text. The binary
+variables take the values $-1$ and $+1$. Changing the sign of a variable
+only exchanges its two values. So it does not change a binary CI structure. For Gaussian variables it only
+changes the signs of some of the numbers in \eqref{s:gausstest} below, not
+which of them are zero.
+
+For a regular Gaussian distribution with covariance matrix $\Sigma$, the
+statement $\ci{ij}{K}$ holds exactly when
+\begin{equation}\label{s:gausstest}
+ \Sigma_{ij}-\Sigma_{iK}\Sigma_{KK}^{-1}\Sigma_{Kj}=0 .
+\end{equation}
+The left side is the covariance of $X_i$ and $X_j$ when $X_K$ is known, and
+jointly Gaussian variables are independent exactly when their covariance is
+zero.
+
+\subsection{Proof of Theorem 2: a list}\label{s:thmtwo}
+
+\begin{proof}
+\citet[Corollary~5]{lnenickaMatus2007} proved that the CI structures of
+regular Gaussian distributions of four variables are the sets of statements
+that obey a finite list of rules given there. Listing these sets by program
+gives $629$ CI structures of $53$ types. They are the types 1--53 of the
+catalogue. For each of them, Appendix B of the main text contains a table
+of positive whole numbers. That the table represents the type is checked
+by evaluating its $54$ determinants. For another CI structure of the same
+type, rename the variables in the table.
+\end{proof}
+
+The programs are listed in Section~\ref{s:computations}. The list of $53$
+types also agrees with the data file of \citet{simecekCompstat2006}.
+
+\subsection{Proof of Theorem 4: Recipe 1}
+
+Let $Q=\Sigma^{-1}$. Draw a graph $G$ whose vertices are the indices of the
+variables, and join $i$ and $j$ when $Q_{ij}\ne0$. We say that a set $C$ of
+vertices \emph{separates} $i$ and $j$ if every path from $i$ to $j$ passes
+through $C$.
+
+\begin{theorem}[Theorem 4]\label{s:signed}
+Let $\Sigma$ be a positive definite matrix with any number $n$ of rows, and
+$Q=\Sigma^{-1}$. Suppose that, after changing the signs of some variables,
+all entries of $Q$ off the diagonal are negative or zero. Then the binary
+distributions on $\{-1,+1\}^n$ with the weights
+\[
+ w(x)=\exp\bigl(-\tfrac12x^{\top}Qx\bigr)
+ \qquad\text{and}\qquad
+ w'(x)=\prod_{i<j}\Bigl(1-\frac{Q_{ij}}{Q_{ii}+Q_{jj}}\,x_ix_j\Bigr)
+\]
+are positive and have the same CI structure as the Gaussian distribution.
+In all three distributions, $\ci{ij}{C}$ holds exactly when $C$ separates
+$i$ and $j$ in $G$.
+\end{theorem}
+\idea The three distributions have the same graph, and in all of them
+neighbours in the graph are positively related. Positive relations along
+different paths cannot cancel each other. So two variables that are
+connected by a path outside $C$ are dependent given $X_C$. For the Gaussian
+distribution we show this directly. For the binary distributions it is a
+theorem of \citet{fallat2017}.
+
+\begin{proof}
+Changing signs changes no CI structure, so we may assume that $Q_{ij}\le0$
+for all $i\ne j$.
+
+\emph{The Gaussian distribution.} Fix $C$, and let $T$ be the set of the
+other indices. The covariance matrix of $X_T$ when $X_C$ is known is the
+inverse of $Q_{TT}$, the part of $Q$ with rows and columns in $T$. Let
+$\lambda$ be the largest eigenvalue of $Q_{TT}$ or a larger number, large
+enough that $B=\lambda I-Q_{TT}$ has no negative entries. Its entries off
+the diagonal are $-Q_{ij}\ge0$. Its eigenvalues are at least $0$ and
+smaller than $\lambda$. So we can use the geometric series:
+\[
+ (Q_{TT})^{-1}=(\lambda I-B)^{-1}
+ =\frac1\lambda\Bigl(I+\frac{B}{\lambda}+\frac{B^2}{\lambda^2}+\cdots\Bigr).
+\]
+The entry $ij$ of $B^m$ is a sum over all walks of $m$ steps from $i$ to
+$j$ inside $T$. Each step goes along an edge of $G$ or stays where it is.
+No term is negative, and a path of $m$ steps from $i$ to $j$ contributes a
+product of numbers $-Q_{kl}>0$. So the entry $ij$ of $(Q_{TT})^{-1}$ is positive if
+there is a path from $i$ to $j$ inside $T$, and zero if there is none. By
+\eqref{s:gausstest}, $\ci{ij}{C}$ holds exactly when $C$ separates $i$ and
+$j$.
+
+\emph{The theorem that we use.} A positive distribution $p$ on
+$\{-1,+1\}^n$ is called MTP$_2$ (multivariate totally positive of order
+two) if
+\[
+ p(x\wedge y)\,p(x\vee y)\ge p(x)\,p(y)\qquad\text{for all }x,y ,
+\]
+where $x\wedge y$ takes the smaller and $x\vee y$ the larger value in each
+coordinate. In words, all variables are positively related, and contributions
+along different paths cannot cancel. \citet[Theorem~6.1]{fallat2017} proved: for such a
+distribution, $\ci{ij}{C}$ holds exactly when $C$ separates $i$ and $j$ in
+the graph in which $i$ and $j$ are joined unless
+$\ci{ij}{\text{all other variables}}$ holds. (They assume the intersection
+rule, which holds for positive distributions by
+Lemma~\ref{s:intersection}.)
+
+\emph{The first binary distribution.} Since $x_i^2=1$, the diagonal of $Q$
+contributes only a constant factor, and
+\begin{equation}\label{s:ising}
+ w(x)=\text{const}\cdot\exp\Bigl(\sum_{i<j}J_{ij}\,x_ix_j\Bigr),
+ \qquad J_{ij}=-Q_{ij}\ge0 .
+\end{equation}
+This is MTP$_2$. Indeed, after taking logarithms it is enough to check each
+term, that is, to check that the function $f(x)=x_ix_j$ satisfies
+$f(x\wedge y)+f(x\vee y)\ge f(x)+f(y)$. If one of the points $(x_i,x_j)$
+and $(y_i,y_j)$ is at least as large as the other in both coordinates, the
+two sides are equal. Otherwise the points are $(-1,1)$ and $(1,-1)$, and
+the inequality reads $2\ge-2$.
+
+It remains to find the graph. Fix all variables except $x_i,x_j$. In the
+$2\times2$ table for $x_i,x_j$ we have
+$\log\frac{w_{++}w_{--}}{w_{+-}w_{-+}}=4J_{ij}$, because all other terms
+cancel. So the table passes the test exactly when $J_{ij}=0$, which means
+$Q_{ij}=0$. The graph is $G$, and the quoted theorem gives the claim.
+
+\emph{The second binary distribution.} Put
+$\theta_{ij}=-Q_{ij}/(Q_{ii}+Q_{jj})\ge0$, so that $w'$ is the product of
+the factors $1+\theta_{ij}x_ix_j$. Because $Q$ is positive definite,
+$|Q_{ij}|<\sqrt{Q_{ii}Q_{jj}}\le\frac12(Q_{ii}+Q_{jj})$. So
+$\theta_{ij}<\frac12$, and all factors are positive. The product $x_ix_j$
+has only the values $1$ and $-1$. So each factor can be written as
+$\text{const}\cdot\exp(J_{ij}x_ix_j)$, with
+$J_{ij}=\frac12\log\frac{1+\theta_{ij}}{1-\theta_{ij}}\ge0$, and
+$J_{ij}=0$ exactly when $Q_{ij}=0$. So $w'$ has the form \eqref{s:ising},
+and the previous paragraph applies.
+\end{proof}
+
+\subsection{Proof of Theorem 5: Recipe 2}
+
+We need the test for a $2\times2$ table whose rows and columns belong to
+the values $-1$ and $+1$.
+
+\begin{lemma}\label{s:signtest}
+The table with the entries $A+Bx+Cy+Dxy$ for $x,y\in\{-1,+1\}$ passes the
+test exactly when $AD=BC$.
+\end{lemma}
+\begin{proof}
+The determinant is
+\[
+ (A+B+C+D)(A-B-C+D)-(A+B-C-D)(A-B+C-D)=4(AD-BC).\qedhere
+\]
+\end{proof}
+
+\begin{theorem}[Theorem 5]\label{s:symmetric}
+Let $R=(r_{ij})$ be a positive definite correlation matrix with four rows,
+and suppose that
+\[
+ w(x)=1+\sum_{i<j}r_{ij}x_ix_j+t\,x_1x_2x_3x_4,\qquad x\in\{-1,+1\}^4 ,
+\]
+is positive for all $x$. Compare the binary distribution with these weights
+with the Gaussian distribution with covariance matrix $R$.
+\begin{enumerate}
+\item[(i)] A statement $\ci{ij}{\0}$ or $\ci{ij}{k}$ holds for one of
+them exactly when it holds for the other.
+\item[(ii)] If $\ci{ij}{kl}$ fails for the Gaussian distribution, it
+fails for the binary one.
+\item[(iii)] If $\ci{ij}{kl}$ holds for the Gaussian distribution, it
+holds for the binary one exactly when
+$t=r_{ik}r_{jl}+r_{il}r_{jk}-r_{ij}r_{kl}$.
+\end{enumerate}
+So the two CI structures are equal exactly when the equation in (iii)
+holds for every Gaussian statement of the form $\ci{ij}{kl}$.
+\end{theorem}
+\begin{proof}
+When we add up the weights over a variable $x_i\in\{-1,+1\}$, all terms
+that contain $x_i$ cancel, and the others are doubled.
+
+(i) Adding up over the two variables other than $x_i,x_j$ gives
+\[
+ 4\,(1+r_{ij}x_ix_j).
+\]
+By Lemma~\ref{s:signtest} with $A=1$, $B=C=0$, $D=r_{ij}$, the table passes
+the test exactly when $r_{ij}=0$. This is also the Gaussian condition.
+
+Adding up over the one variable other than $x_i,x_j,x_k$ gives
+\[
+ 2\,(1+r_{ij}x_ix_j+r_{ik}x_ix_k+r_{jk}x_jx_k).
+\]
+Fix $x_k$. Lemma~\ref{s:signtest} with $A=1$, $B=r_{ik}x_k$,
+$C=r_{jk}x_k$, $D=r_{ij}$ gives the condition $r_{ij}=r_{ik}r_{jk}$,
+because $x_k^2=1$. This is again the Gaussian condition
+\eqref{s:gausstest}.
+
+(ii) and (iii) We shall see that the binary statement means two equations,
+$U=0$ and $V=0$, and the Gaussian one a single equation, $U=r_{kl}V$. Fix
+$x_k$ and $x_l$, and put $e=x_kx_l$, which is $1$ or
+$-1$. As a function of $x_i$ and $x_j$, the weight has the form of
+Lemma~\ref{s:signtest} with
+\begin{align*}
+ A&=1+r_{kl}e,& B&=r_{ik}x_k+r_{il}x_l,\\
+ D&=r_{ij}+te,& C&=r_{jk}x_k+r_{jl}x_l .
+\end{align*}
+Multiplying out, and using $x_k^2=x_l^2=e^2=1$, we get $AD-BC=U+Ve$ with
+\begin{align*}
+ U&=r_{ij}+t\,r_{kl}-r_{ik}r_{jk}-r_{il}r_{jl},\\
+ V&=t+r_{ij}r_{kl}-r_{ik}r_{jl}-r_{il}r_{jk}.
+\end{align*}
+Both values $e=1$ and $e=-1$ occur. So the binary statement $\ci{ij}{kl}$
+holds exactly when $U=V=0$.
+
+On the Gaussian side, computing the inverse in \eqref{s:gausstest} for
+$K=\{k,l\}$ shows that the statement holds exactly when the number
+\[
+ W=(1-r_{kl}^2)\,r_{ij}-r_{ik}r_{jk}-r_{il}r_{jl}
+ +r_{kl}(r_{ik}r_{jl}+r_{il}r_{jk})
+\]
+is zero. Comparing the terms, one sees that $W=U-r_{kl}V$.
+
+If the Gaussian statement fails, $W\ne0$. Then $U$ and $V$ are not both
+zero, and the binary statement fails. This is (ii). If the Gaussian
+statement holds, then $U=r_{kl}V$. So $U=V=0$ exactly when $V=0$. This is
+the equation in (iii).
+\end{proof}
+
+If the Gaussian distribution has no statement of the form $\ci{ij}{kl}$,
+there is no condition on $t$, except that the weights have to be positive.
+
+\subsection{Proof of Theorem 6: no symmetric table for type 17}
+
+\begin{theorem}[Theorem 6]\label{s:asymmetric}
+No positive binary distribution with $w(-x)=w(x)$ for all $x$ has the CI
+structure $\{\ci{14}{\0},\ \ci{13}{2},\ \ci{12}{34}\}$.
+\end{theorem}
+\idea A symmetric table has the form of Recipe 2. So the three statements
+become three equations. Solving them, we find that $X_1$ and $X_2$ must be
+uncorrelated. Then $\ci{12}{\0}$ holds as well, although it is not in the
+list.
+
+\begin{proof}
+\emph{The form of the table.} Every function on $\{-1,+1\}^4$ is a sum of
+multiples of the sixteen products of some of the $x_i$. If $w(-x)=w(x)$,
+only products with an even number of factors appear. After multiplying by a
+constant,
+\[
+ w(x)=1+\sum_{i<j}r_{ij}x_ix_j+t\,x_1x_2x_3x_4 .
+\]
+As in the proof of Theorem~\ref{s:symmetric}, adding up shows that $X_i$
+has mean $0$ and that $r_{ij}$ is the mean of $X_iX_j$, which is the
+correlation of $X_i$ and $X_j$. The binary conditions in that proof were
+derived from the form of $w$ alone, and we use them here.
+
+\emph{The equations.} Put
+\[
+ a=r_{12},\qquad u=r_{23},\qquad v=r_{34},\qquad z=r_{24}.
+\]
+By $\ci{14}{\0}$, $r_{14}=0$. By $\ci{13}{2}$, $r_{13}=r_{12}r_{23}=au$.
+For $\ci{12}{34}$ the two conditions $U=0$ and $V=0$ are
+\[
+ a+tv-au^2=0,\qquad t+av-auz=0 .
+\]
+The second gives $t=auz-av$. Putting this into the first gives
+\begin{equation}\label{s:asym}
+ a\,(1-u^2-v^2+uvz)=0 .
+\end{equation}
+
+\emph{The bracket is positive.} Changing the sign of $X_2$ changes the
+signs of $u$ and $z$. Changing the sign of $X_4$ changes the signs of $v$
+and $z$. In both cases the bracket stays the same. So we may assume that
+$u\ge0$ and $v\ge0$. Because the distribution is positive, no variable is a
+copy of another one, so $u<1$ and $v<1$. Moreover, the product
+$(1-X_2X_3)(1-X_3X_4)$ is never negative and sometimes positive, so its
+mean is positive:
+\[
+ 0<\E\bigl[(1-X_2X_3)(1-X_3X_4)\bigr]=1-u-v+z .
+\]
+So $z>u+v-1$, and therefore
+\[
+ 1-u^2-v^2+uvz\ \ge\ 1-u^2-v^2+uv(u+v-1)=(1-u)(1-v)(1+u+v)>0 .
+\]
+
+\emph{The end.} By \eqref{s:asym}, $a=0$. So $\ci{12}{\0}$ holds. It is not
+one of the three statements.
+\end{proof}
+
+Type~17 does have a positive binary table. The main text shows one; here it
+is again, in the order $0000,0001,\dots,1111$ of the cells, together with a
+correlation matrix of a Gaussian distribution with the same CI structure:
+\[
+ (9,9,3,3,1,9,27,3,54,6,2,18,6,6,18,18),\qquad
+ \begin{pmatrix}
+ 1&\frac1{10}&\frac3{40}&0\\[2pt]
+ \frac1{10}&1&\frac34&\frac29\\[2pt]
+ \frac3{40}&\frac34&1&\frac34\\[2pt]
+ 0&\frac29&\frac34&1
+ \end{pmatrix}.
+\]
+
+\subsection{How many types the recipes reach}
+
+\paragraph{Recipe 1 under the assumption of Theorem 4: 11 types.}
+By Theorem~\ref{s:signed} the CI structure is determined by the graph $G$.
+Every graph on four vertices occurs: take $Q$ with $5$ on the diagonal,
+$-1$ for the joined pairs and $0$ for the others. Up to renaming there are
+$11$ graphs on four vertices. The CI structure determines the graph, because $i$ and $j$ are joined exactly
+when $\ci{ij}{kl}$ fails. So the graphs give $11$ different types, namely
+$1,4,16,35,44,47,48,50,51,52$ and $53$.
+
+\paragraph{Recipe 1 without this assumption.}
+The formulas can also work when the assumption fails.
+
+\begin{example}[Type 37]\label{s:type37}
+Let
+\[
+ Q=\begin{pmatrix}3&1&1&0\\1&3&0&1\\1&0&3&-1\\0&1&-1&3\end{pmatrix}.
+\]
+The entries $12$, $24$, $43$ and $31$ of $Q$ form a cycle, and their
+product is negative. Changing the sign of a variable changes two of them,
+so the product stays negative. Therefore the four entries cannot all be
+made negative, and Theorem~\ref{s:signed} does not apply.
+
+\emph{The binary weights.} Put $S=x_1x_2+x_1x_3+x_2x_4-x_3x_4$. The product
+of the four terms of $S$ is $-(x_1x_2x_3x_4)^2=-1$. So one or three of them
+are negative, and $S$ is $2$ or $-2$. The first formula of Recipe 1 gives a
+constant times $e^{-S}$. In the second formula each factor is
+$1-\frac16$ or $1+\frac16$, and the weight is again larger for $S=-2$ than
+for $S=2$. Because $S$ has only two values, every function of $S$ can be written as a
+constant plus a multiple of $S$.
+So, up to constants, both formulas have the form
+\[
+ w=1-cS\qquad\text{with }0<c<\tfrac12 .
+\]
+This is Recipe 2 with $t=0$ and the correlations
+\[
+ r_{12}=r_{13}=r_{24}=-c,\qquad r_{34}=c,\qquad r_{14}=r_{23}=0 .
+\]
+
+\emph{The Gaussian distribution.} Write $Q=3I+A$. Then $A^2=2I$, so
+$Q^{-1}=\frac17(3I-A)$. The correlation matrix is $I-\frac13A$. It has the
+form above with $c=\frac13$.
+
+\emph{All these CI structures are the same.} We show that for every $c$
+between $0$ and $\frac12$ both the Gaussian and the binary distribution
+with these correlations have the CI structure
+\[
+ \{\ci{14}{\0},\ \ci{14}{23},\ \ci{23}{\0},\ \ci{23}{14}\},
+\]
+which is type~37. The correlation matrix is $R=I-cA$. It is positive
+definite, since $A$ has the eigenvalues $\pm\sqrt2$. By
+Theorem~\ref{s:symmetric}\,(i), the first two of the following items need to be
+checked for the Gaussian distribution only.
+\begin{itemize}
+\item $\ci{ij}{\0}$ holds exactly for the pairs $14$ and $23$.
+\item $\ci{ij}{k}$ never holds: $r_{ij}-r_{ik}r_{jk}$ is $\pm c$ for the
+four pairs in the cycle and $\pm c^2$ for the pairs $14$ and $23$.
+\item $\ci{ij}{kl}$ holds for the Gaussian distribution exactly for the
+pairs $14$ and $23$, because $R^{-1}=(I+cA)/(1-2c^2)$. For these two pairs
+$r_{ik}r_{jl}+r_{il}r_{jk}-r_{ij}r_{kl}=c^2-c^2=0=t$. By
+Theorem~\ref{s:symmetric} the binary distribution has the same statements
+of this form.
+\end{itemize}
+\end{example}
+
+\paragraph{Recipe 2: 52 types.}
+The file
+\begin{center}
+\texttt{archived/paper/data/symmetric\_gaussian\_representatives.json}
+\end{center}
+contains, for each of $52$ types, a positive definite correlation matrix
+and a number $t$ that satisfy the conditions of
+Theorem~\ref{s:symmetric}. The remaining type is type~17, for which
+Theorem~\ref{s:asymmetric} shows that no choice works. The program
+\texttt{paper/representations.py} checks all statements of this subsection,
+and also that both formulas of Recipe 1 fail in Example 7 of the main
+text.

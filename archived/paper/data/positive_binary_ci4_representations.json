@@ -1,0 +1,6178 @@
+{
+  "format": "positive-binary-ci4-exact-representations",
+  "format_version": 1,
+  "date": "2026-09-07",
+  "number_of_types": 155,
+  "variables": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "states": [
+    "0000",
+    "0001",
+    "0010",
+    "0011",
+    "0100",
+    "0101",
+    "0110",
+    "0111",
+    "1000",
+    "1001",
+    "1010",
+    "1011",
+    "1100",
+    "1101",
+    "1110",
+    "1111"
+  ],
+  "normalization": "For every encoding, p(x)=w(x)/sum_y w(y).",
+  "polynomial_convention": "Coefficients are exact rational strings in ascending order: [c0,c1,...,cd] means c0+c1*t+...+cd*t^d.",
+  "algebraic_number_convention": "A polynomial and an open rational isolating interval specify exactly one real root. The optional root index counts distinct real roots in increasing order starting at 1.",
+  "ci_convention": "Every record specifies the entire elementary CI structure; every statement omitted from ci_labels is false. Labels ij|K mean Xi independent of Xj given X_K; an empty K is marginal independence.",
+  "statement_order": [
+    {
+      "bit": 0,
+      "i": 1,
+      "j": 2,
+      "conditioning": []
+    },
+    {
+      "bit": 1,
+      "i": 1,
+      "j": 2,
+      "conditioning": [
+        3
+      ]
+    },
+    {
+      "bit": 2,
+      "i": 1,
+      "j": 2,
+      "conditioning": [
+        4
+      ]
+    },
+    {
+      "bit": 3,
+      "i": 1,
+      "j": 2,
+      "conditioning": [
+        3,
+        4
+      ]
+    },
+    {
+      "bit": 4,
+      "i": 1,
+      "j": 3,
+      "conditioning": []
+    },
+    {
+      "bit": 5,
+      "i": 1,
+      "j": 3,
+      "conditioning": [
+        2
+      ]
+    },
+    {
+      "bit": 6,
+      "i": 1,
+      "j": 3,
+      "conditioning": [
+        4
+      ]
+    },
+    {
+      "bit": 7,
+      "i": 1,
+      "j": 3,
+      "conditioning": [
+        2,
+        4
+      ]
+    },
+    {
+      "bit": 8,
+      "i": 1,
+      "j": 4,
+      "conditioning": []
+    },
+    {
+      "bit": 9,
+      "i": 1,
+      "j": 4,
+      "conditioning": [
+        2
+      ]
+    },
+    {
+      "bit": 10,
+      "i": 1,
+      "j": 4,
+      "conditioning": [
+        3
+      ]
+    },
+    {
+      "bit": 11,
+      "i": 1,
+      "j": 4,
+      "conditioning": [
+        2,
+        3
+      ]
+    },
+    {
+      "bit": 12,
+      "i": 2,
+      "j": 3,
+      "conditioning": []
+    },
+    {
+      "bit": 13,
+      "i": 2,
+      "j": 3,
+      "conditioning": [
+        1
+      ]
+    },
+    {
+      "bit": 14,
+      "i": 2,
+      "j": 3,
+      "conditioning": [
+        4
+      ]
+    },
+    {
+      "bit": 15,
+      "i": 2,
+      "j": 3,
+      "conditioning": [
+        1,
+        4
+      ]
+    },
+    {
+      "bit": 16,
+      "i": 2,
+      "j": 4,
+      "conditioning": []
+    },
+    {
+      "bit": 17,
+      "i": 2,
+      "j": 4,
+      "conditioning": [
+        1
+      ]
+    },
+    {
+      "bit": 18,
+      "i": 2,
+      "j": 4,
+      "conditioning": [
+        3
+      ]
+    },
+    {
+      "bit": 19,
+      "i": 2,
+      "j": 4,
+      "conditioning": [
+        1,
+        3
+      ]
+    },
+    {
+      "bit": 20,
+      "i": 3,
+      "j": 4,
+      "conditioning": []
+    },
+    {
+      "bit": 21,
+      "i": 3,
+      "j": 4,
+      "conditioning": [
+        1
+      ]
+    },
+    {
+      "bit": 22,
+      "i": 3,
+      "j": 4,
+      "conditioning": [
+        2
+      ]
+    },
+    {
+      "bit": 23,
+      "i": 3,
+      "j": 4,
+      "conditioning": [
+        1,
+        2
+      ]
+    }
+  ],
+  "canonicalization": "The canonical mask is the smallest integer bit mask under the 24 permutations of the variable labels. All weight arrays have been relabeled to realize the canonical mask itself.",
+  "counts_by_encoding": {
+    "rational_weights": 148,
+    "real_algebraic_weights": 7
+  },
+  "types": [
+    {
+      "canonical_mask": 0,
+      "ci_labels": [],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "17"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00000000"
+    },
+    {
+      "canonical_mask": 1,
+      "ci_labels": [
+        "12|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1"
+        ],
+        "weight_sum": "20"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00000001"
+    },
+    {
+      "canonical_mask": 2,
+      "ci_labels": [
+        "12|3"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "2",
+          "1",
+          "1",
+          "3",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "22"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00000002"
+    },
+    {
+      "canonical_mask": 6,
+      "ci_labels": [
+        "12|3",
+        "12|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "3",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "22"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00000006"
+    },
+    {
+      "canonical_mask": 8,
+      "ci_labels": [
+        "12|34"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "4"
+        ],
+        "weight_sum": "21"
+      },
+      "discovery_family": "positive_monomial_factors",
+      "type_id": "PB4-00000008"
+    },
+    {
+      "canonical_mask": 9,
+      "ci_labels": [
+        "12|",
+        "12|34"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1"
+        ],
+        "weight_sum": "22"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00000009"
+    },
+    {
+      "canonical_mask": 10,
+      "ci_labels": [
+        "12|3",
+        "12|34"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "3",
+          "1",
+          "2",
+          "1",
+          "3",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "22"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00000010"
+    },
+    {
+      "canonical_mask": 14,
+      "ci_labels": [
+        "12|3",
+        "12|4",
+        "12|34"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "20"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00000014"
+    },
+    {
+      "canonical_mask": 17,
+      "ci_labels": [
+        "12|",
+        "13|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "2",
+          "2",
+          "3",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "20"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00000017"
+    },
+    {
+      "canonical_mask": 20,
+      "ci_labels": [
+        "12|4",
+        "13|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "3",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "22"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00000020"
+    },
+    {
+      "canonical_mask": 24,
+      "ci_labels": [
+        "12|34",
+        "13|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "3",
+          "1",
+          "3",
+          "2",
+          "3",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "3",
+          "1",
+          "2",
+          "1"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00000024"
+    },
+    {
+      "canonical_mask": 25,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "2",
+          "3",
+          "2",
+          "3",
+          "2",
+          "2",
+          "2",
+          "4",
+          "2",
+          "6",
+          "4",
+          "4",
+          "2",
+          "4"
+        ],
+        "weight_sum": "46"
+      },
+      "discovery_family": "unary_tilting",
+      "type_id": "PB4-00000025"
+    },
+    {
+      "canonical_mask": 28,
+      "ci_labels": [
+        "12|4",
+        "12|34",
+        "13|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "3",
+          "3",
+          "1",
+          "2",
+          "1",
+          "3",
+          "1"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00000028"
+    },
+    {
+      "canonical_mask": 36,
+      "ci_labels": [
+        "12|4",
+        "13|2"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "6",
+          "3",
+          "6",
+          "9",
+          "1",
+          "3",
+          "3",
+          "9",
+          "6",
+          "6",
+          "18",
+          "2",
+          "2",
+          "2",
+          "6",
+          "6"
+        ],
+        "weight_sum": "88"
+      },
+      "discovery_family": "unary_tilting",
+      "type_id": "PB4-00000036"
+    },
+    {
+      "canonical_mask": 40,
+      "ci_labels": [
+        "12|34",
+        "13|2"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "9",
+          "2",
+          "2",
+          "9",
+          "9",
+          "6",
+          "18",
+          "27",
+          "6",
+          "4",
+          "4",
+          "6",
+          "6",
+          "12",
+          "36",
+          "18"
+        ],
+        "weight_sum": "174"
+      },
+      "discovery_family": "unary_tilting",
+      "type_id": "PB4-00000040"
+    },
+    {
+      "canonical_mask": 51,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1"
+        ],
+        "weight_sum": "20"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00000051"
+    },
+    {
+      "canonical_mask": 59,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|34",
+        "13|",
+        "13|2"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "22"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00000059"
+    },
+    {
+      "canonical_mask": 68,
+      "ci_labels": [
+        "12|4",
+        "13|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "20"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00000068"
+    },
+    {
+      "canonical_mask": 70,
+      "ci_labels": [
+        "12|3",
+        "12|4",
+        "13|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "926562816",
+          "810742464",
+          "1274023872",
+          "638059653",
+          "1042383168",
+          "661056512",
+          "347461056",
+          "310376619",
+          "694922112",
+          "1389844224",
+          "1158203520",
+          "1042383168",
+          "963137664",
+          "1080989952",
+          "207257472",
+          "549837504"
+        ],
+        "weight_sum": "13097241776"
+      },
+      "discovery_family": "numerically_guided_exact",
+      "type_id": "PB4-00000070"
+    },
+    {
+      "canonical_mask": 204,
+      "ci_labels": [
+        "12|4",
+        "12|34",
+        "13|4",
+        "13|24"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "22"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00000204"
+    },
+    {
+      "canonical_mask": 273,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "18"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00000273"
+    },
+    {
+      "canonical_mask": 280,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "14|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "3",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "3",
+          "2",
+          "2",
+          "2",
+          "1",
+          "2"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00000280"
+    },
+    {
+      "canonical_mask": 281,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|",
+        "14|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "3",
+          "3",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "3",
+          "3",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00000281"
+    },
+    {
+      "canonical_mask": 296,
+      "ci_labels": [
+        "12|34",
+        "13|2",
+        "14|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "9",
+          "9",
+          "3",
+          "3",
+          "1",
+          "9",
+          "27",
+          "3",
+          "54",
+          "6",
+          "2",
+          "18",
+          "6",
+          "6",
+          "18",
+          "18"
+        ],
+        "weight_sum": "192"
+      },
+      "discovery_family": "unary_tilting",
+      "type_id": "PB4-00000296"
+    },
+    {
+      "canonical_mask": 307,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "14|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "22"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00000307"
+    },
+    {
+      "canonical_mask": 552,
+      "ci_labels": [
+        "12|34",
+        "13|2",
+        "14|2"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1004443628802045432",
+          "3682959972274166584",
+          "243972358337876168",
+          "1188198458298587736",
+          "3587298674293019400",
+          "1214162628222252720",
+          "240768478961610600",
+          "6905549948014062345",
+          "667353371047748112",
+          "4352589058142196872",
+          "669629085868030288",
+          "864144333308063808",
+          "2383404896599100400",
+          "1434919469717207760",
+          "660835422386739600",
+          "5022218144010227160"
+        ],
+        "weight_sum": "34122447928282934985"
+      },
+      "discovery_family": "numerically_guided_exact",
+      "type_id": "PB4-00000552"
+    },
+    {
+      "canonical_mask": 823,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "14|",
+        "14|2"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "22"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00000823"
+    },
+    {
+      "canonical_mask": 1911,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1"
+        ],
+        "weight_sum": "26"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00001911"
+    },
+    {
+      "canonical_mask": 4095,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|",
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|3",
+        "14|23"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "18"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00004095"
+    },
+    {
+      "canonical_mask": 4113,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "20"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00004113"
+    },
+    {
+      "canonical_mask": 4116,
+      "ci_labels": [
+        "12|4",
+        "13|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "3",
+          "3",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "3",
+          "1"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00004116"
+    },
+    {
+      "canonical_mask": 4120,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "27",
+          "3",
+          "6",
+          "3",
+          "9",
+          "9",
+          "6",
+          "1",
+          "27",
+          "3",
+          "2",
+          "9",
+          "9",
+          "9",
+          "2",
+          "3"
+        ],
+        "weight_sum": "128"
+      },
+      "discovery_family": "binary_Bayesian_network",
+      "type_id": "PB4-00004120"
+    },
+    {
+      "canonical_mask": 4121,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "6",
+          "2",
+          "9",
+          "2",
+          "2",
+          "6",
+          "3",
+          "2",
+          "27",
+          "3",
+          "9",
+          "18",
+          "9",
+          "9",
+          "3",
+          "18"
+        ],
+        "weight_sum": "128"
+      },
+      "discovery_family": "binary_Bayesian_network",
+      "type_id": "PB4-00004121"
+    },
+    {
+      "canonical_mask": 4164,
+      "ci_labels": [
+        "12|4",
+        "13|4",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "21",
+          "1",
+          "11",
+          "7",
+          "11",
+          "7",
+          "5",
+          "9",
+          "11",
+          "3",
+          "5",
+          "13",
+          "5",
+          "13",
+          "3",
+          "19"
+        ],
+        "weight_sum": "144"
+      },
+      "discovery_family": "fourier_positive",
+      "type_id": "PB4-00004164"
+    },
+    {
+      "canonical_mask": 4300,
+      "ci_labels": [
+        "12|4",
+        "12|34",
+        "13|4",
+        "13|24",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "3",
+          "9",
+          "1",
+          "15",
+          "5",
+          "3",
+          "3",
+          "9",
+          "9",
+          "3",
+          "3",
+          "5",
+          "15",
+          "1",
+          "9",
+          "3"
+        ],
+        "weight_sum": "96"
+      },
+      "discovery_family": "fourier_positive",
+      "type_id": "PB4-00004300"
+    },
+    {
+      "canonical_mask": 4352,
+      "ci_labels": [
+        "14|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "22"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00004352"
+    },
+    {
+      "canonical_mask": 4353,
+      "ci_labels": [
+        "12|",
+        "14|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1"
+        ],
+        "weight_sum": "22"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00004353"
+    },
+    {
+      "canonical_mask": 4360,
+      "ci_labels": [
+        "12|34",
+        "14|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "9",
+          "6",
+          "4",
+          "18",
+          "3",
+          "18",
+          "4",
+          "18",
+          "18",
+          "3",
+          "2",
+          "36",
+          "6",
+          "9",
+          "2",
+          "36"
+        ],
+        "weight_sum": "192"
+      },
+      "discovery_family": "independent_binary_channel",
+      "type_id": "PB4-00004360"
+    },
+    {
+      "canonical_mask": 4361,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "14|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2516",
+          "5698",
+          "8241",
+          "15225",
+          "1924",
+          "3542",
+          "6519",
+          "9135",
+          "1564",
+          "3182",
+          "3819",
+          "7275",
+          "1196",
+          "1978",
+          "3021",
+          "4365"
+        ],
+        "weight_sum": "79200"
+      },
+      "discovery_family": "numerically_guided_exact",
+      "type_id": "PB4-00004361"
+    },
+    {
+      "canonical_mask": 4369,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "2",
+          "1",
+          "1",
+          "2",
+          "3",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00004369"
+    },
+    {
+      "canonical_mask": 4376,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "14|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "10",
+          "3",
+          "4",
+          "11",
+          "2",
+          "15",
+          "4",
+          "11",
+          "15",
+          "2",
+          "1",
+          "14",
+          "3",
+          "10",
+          "1",
+          "14"
+        ],
+        "weight_sum": "120"
+      },
+      "discovery_family": "exact_affine_determinant_root",
+      "type_id": "PB4-00004376"
+    },
+    {
+      "canonical_mask": 4377,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|",
+        "14|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "3",
+          "5",
+          "3",
+          "9",
+          "9",
+          "3",
+          "5",
+          "3",
+          "1",
+          "15",
+          "9",
+          "3",
+          "3",
+          "9",
+          "15",
+          "1"
+        ],
+        "weight_sum": "96"
+      },
+      "discovery_family": "fourier_positive",
+      "type_id": "PB4-00004377"
+    },
+    {
+      "canonical_mask": 4608,
+      "ci_labels": [
+        "14|2",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "20"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00004608"
+    },
+    {
+      "canonical_mask": 4616,
+      "ci_labels": [
+        "12|34",
+        "14|2",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "9",
+          "2",
+          "2",
+          "9",
+          "9",
+          "18",
+          "6",
+          "27",
+          "3",
+          "2",
+          "2",
+          "3",
+          "3",
+          "18",
+          "6",
+          "9"
+        ],
+        "weight_sum": "128"
+      },
+      "discovery_family": "binary_Bayesian_network",
+      "type_id": "PB4-00004616"
+    },
+    {
+      "canonical_mask": 4624,
+      "ci_labels": [
+        "13|",
+        "14|2",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "3",
+          "2",
+          "3",
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "3",
+          "1"
+        ],
+        "weight_sum": "26"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00004624"
+    },
+    {
+      "canonical_mask": 4632,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "14|2",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "real_algebraic_weights",
+        "algebraic_numbers": {
+          "a0": {
+            "polynomial_coefficients_ascending": [
+              "65340454435607",
+              "-121165467728224",
+              "6565222589760"
+            ],
+            "real_root_index_one_based": 1,
+            "isolating_interval": [
+              "1513623808296722831599911847608128592523238216737837186394787797667727/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "1513623808296722831599911847613573110393973232153251180113696089051023/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a1": {
+            "polynomial_coefficients_ascending": [
+              "14344689835301",
+              "-43907490397194",
+              "1823678191440"
+            ],
+            "real_root_index_one_based": 1,
+            "isolating_interval": [
+              "901776297431758520336065899731425036400214055240706196366406450011477/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "901776297431758520336065899736869554270949070656120190085314741394773/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a2": {
+            "polynomial_coefficients_ascending": [
+              "589696907532329320997",
+              "-626990491699932812040",
+              "45850332826817683200"
+            ],
+            "real_root_index_one_based": 1,
+            "isolating_interval": [
+              "2765834707192112673174248072633325957702764924960762849389172563292727/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "2765834707192112673174248072638770475573499940376176843108080854676023/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a3": {
+            "polynomial_coefficients_ascending": [
+              "18494381922794420153",
+              "-31654922933307534480",
+              "1819462889563214400"
+            ],
+            "real_root_index_one_based": 1,
+            "isolating_interval": [
+              "1647809824269765012640293708358506092802515350100204935608960160948977/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "1647809824269765012640293708363950610673250365515618929327868452332273/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          }
+        },
+        "weights": [
+          "1",
+          {
+            "root": "a0"
+          },
+          "1",
+          "17/8",
+          "9/4",
+          {
+            "root": "a1"
+          },
+          "18/7",
+          "7/6",
+          "10/27",
+          {
+            "root": "a2"
+          },
+          "35/36",
+          "14596183/18623520",
+          "5/6",
+          {
+            "root": "a3"
+          },
+          "5/2",
+          "6010193/13967640"
+        ]
+      },
+      "discovery_family": "numerically_guided_exact",
+      "type_id": "PB4-00004632"
+    },
+    {
+      "canonical_mask": 4672,
+      "ci_labels": [
+        "13|4",
+        "14|2",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "7",
+          "7",
+          "1",
+          "17",
+          "23",
+          "23",
+          "49",
+          "1",
+          "1",
+          "49",
+          "23",
+          "23",
+          "17",
+          "1",
+          "7",
+          "7"
+        ],
+        "weight_sum": "256"
+      },
+      "discovery_family": "numerically_guided_exact",
+      "type_id": "PB4-00004672"
+    },
+    {
+      "canonical_mask": 4869,
+      "ci_labels": [
+        "12|",
+        "12|4",
+        "14|",
+        "14|2",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "22"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00004869"
+    },
+    {
+      "canonical_mask": 4877,
+      "ci_labels": [
+        "12|",
+        "12|4",
+        "12|34",
+        "14|",
+        "14|2",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "3",
+          "2",
+          "1",
+          "2",
+          "3",
+          "1",
+          "2",
+          "3",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "1"
+        ],
+        "weight_sum": "32"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00004877"
+    },
+    {
+      "canonical_mask": 4885,
+      "ci_labels": [
+        "12|",
+        "12|4",
+        "13|",
+        "14|",
+        "14|2",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00004885"
+    },
+    {
+      "canonical_mask": 5632,
+      "ci_labels": [
+        "14|2",
+        "14|3",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "20"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00005632"
+    },
+    {
+      "canonical_mask": 5973,
+      "ci_labels": [
+        "12|",
+        "12|4",
+        "13|",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "3",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00005973"
+    },
+    {
+      "canonical_mask": 6144,
+      "ci_labels": [
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00006144"
+    },
+    {
+      "canonical_mask": 6145,
+      "ci_labels": [
+        "12|",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "3",
+          "3",
+          "2",
+          "2",
+          "3",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "3",
+          "1"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00006145"
+    },
+    {
+      "canonical_mask": 6148,
+      "ci_labels": [
+        "12|4",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "9",
+          "1",
+          "9",
+          "9",
+          "6",
+          "54",
+          "6",
+          "6",
+          "27",
+          "3",
+          "3",
+          "3",
+          "2",
+          "18",
+          "18",
+          "18"
+        ],
+        "weight_sum": "192"
+      },
+      "discovery_family": "unary_tilting",
+      "type_id": "PB4-00006148"
+    },
+    {
+      "canonical_mask": 6161,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "3",
+          "3",
+          "3",
+          "3",
+          "2",
+          "2",
+          "1",
+          "3",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "2"
+        ],
+        "weight_sum": "32"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00006161"
+    },
+    {
+      "canonical_mask": 6164,
+      "ci_labels": [
+        "12|4",
+        "13|",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "real_algebraic_weights",
+        "algebraic_numbers": {
+          "a0": {
+            "polynomial_coefficients_ascending": [
+              "-16653377",
+              "44644043",
+              "2702812"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "496760258965090878301307202349030168824573925011601592569876198638551/1361129467683753853853498429727072845824000000000000000000000000000000",
+              "496760258965090878301307202351752427759941432719308589429330344330199/1361129467683753853853498429727072845824000000000000000000000000000000"
+            ]
+          },
+          "a1": {
+            "polynomial_coefficients_ascending": [
+              "-44414326944",
+              "337567974030",
+              "123928204225"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "342364442483518204434654904947209844616565399919257154999829301573977/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "342364442483518204434654904952654362487300415334671148718737592957273/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a2": {
+            "polynomial_coefficients_ascending": [
+              "-1598915769984",
+              "2835570981852",
+              "242899280281"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "366819045518055219037130255302818117643229095529670042529368641311463/680564733841876926926749214863536422912000000000000000000000000000000",
+              "366819045518055219037130255304179247110912849383523540959095714157287/680564733841876926926749214863536422912000000000000000000000000000000"
+            ]
+          },
+          "a3": {
+            "polynomial_coefficients_ascending": [
+              "-15300691450812209",
+              "23491029503604816",
+              "64339920509602304"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "230135244288700094067054521386685487270920871717760486140513660842713/680564733841876926926749214863536422912000000000000000000000000000000",
+              "230135244288700094067054521388046616738604625571613984570240733688537/680564733841876926926749214863536422912000000000000000000000000000000"
+            ]
+          },
+          "a4": {
+            "polynomial_coefficients_ascending": [
+              "254808183091052672679793",
+              "-1825371695189219847705126",
+              "133141199256055654710368"
+            ],
+            "real_root_index_one_based": 1,
+            "isolating_interval": [
+              "383956903906591887858002674612487448878490505194843402443982133605227/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "383956903906591887858002674617931966749225520610257396162890424988523/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a5": {
+            "polynomial_coefficients_ascending": [
+              "123182148805287",
+              "-323478906112208",
+              "191569308195328"
+            ],
+            "real_root_index_one_based": 1,
+            "isolating_interval": [
+              "394783329262789487161869555082276215163185585964376253619456531936463/680564733841876926926749214863536422912000000000000000000000000000000",
+              "394783329262789487161869555083637344630869339818229752049183604782287/680564733841876926926749214863536422912000000000000000000000000000000"
+            ]
+          },
+          "a6": {
+            "polynomial_coefficients_ascending": [
+              "172047794612343",
+              "-334506596093306",
+              "146670251587048"
+            ],
+            "real_root_index_one_based": 1,
+            "isolating_interval": [
+              "2132855389263901644926464089796109175313508135963783255158520707823977/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "2132855389263901644926464089801553693184243151379197248877428999207273/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          }
+        },
+        "weights": [
+          "1",
+          "30/7",
+          "28",
+          "30/7",
+          "7/8",
+          {
+            "root": "a0"
+          },
+          "33/8",
+          "39/7",
+          {
+            "root": "a1"
+          },
+          {
+            "root": "a2"
+          },
+          "26/5",
+          "39/49",
+          {
+            "root": "a3"
+          },
+          {
+            "root": "a4"
+          },
+          {
+            "root": "a5"
+          },
+          {
+            "root": "a6"
+          }
+        ]
+      },
+      "discovery_family": "numerically_guided_exact",
+      "type_id": "PB4-00006164"
+    },
+    {
+      "canonical_mask": 6212,
+      "ci_labels": [
+        "12|4",
+        "13|4",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "real_algebraic_weights",
+        "algebraic_numbers": {
+          "a0": {
+            "polynomial_coefficients_ascending": [
+              "1152005824733",
+              "-3408366552840",
+              "292825172992"
+            ],
+            "real_root_index_one_based": 1,
+            "isolating_interval": [
+              "948498548944767701740447645831756255369858135589019051133252153136477/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "948498548944767701740447645837200773240593151004433044852160444519773/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a1": {
+            "polynomial_coefficients_ascending": [
+              "-64512326185048",
+              "185548552312849",
+              "18916804107872"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "915123610651511177831880298388724713675449099729389539300061235167727/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "915123610651511177831880298394169231546184115144803533018969526551023/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a2": {
+            "polynomial_coefficients_ascending": [
+              "3091329773711871",
+              "-3356797371979667",
+              "217020056333696"
+            ],
+            "real_root_index_one_based": 1,
+            "isolating_interval": [
+              "1338595125128525634456839399274667565113435961167138363390493874419801/1361129467683753853853498429727072845824000000000000000000000000000000",
+              "1338595125128525634456839399277389824048803468874845360249948020111449/1361129467683753853853498429727072845824000000000000000000000000000000"
+            ]
+          },
+          "a3": {
+            "polynomial_coefficients_ascending": [
+              "-24730638189694968",
+              "24163729749303815",
+              "2002816634920948"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "80718363082299503764892730928732715720250803081888956667813688806511/85070591730234615865843651857942052864000000000000000000000000000000",
+              "80718363082299503764892730928902856903711272313620643971529572912239/85070591730234615865843651857942052864000000000000000000000000000000"
+            ]
+          }
+        },
+        "weights": [
+          "1",
+          "448/583",
+          {
+            "root": "a0"
+          },
+          {
+            "root": "a1"
+          },
+          "33/40",
+          "7/8",
+          "11/8",
+          "1",
+          "419/616",
+          "3352/6413",
+          {
+            "root": "a2"
+          },
+          {
+            "root": "a3"
+          },
+          "11/7",
+          "5/3",
+          "8/7",
+          "64/77"
+        ]
+      },
+      "discovery_family": "numerically_guided_exact",
+      "type_id": "PB4-00006212"
+    },
+    {
+      "canonical_mask": 6400,
+      "ci_labels": [
+        "14|",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "3",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "3",
+          "3",
+          "3",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00006400"
+    },
+    {
+      "canonical_mask": 6401,
+      "ci_labels": [
+        "12|",
+        "14|",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "3",
+          "3",
+          "2",
+          "2",
+          "3",
+          "2",
+          "1",
+          "2",
+          "2",
+          "2",
+          "1",
+          "1",
+          "3",
+          "2"
+        ],
+        "weight_sum": "32"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00006401"
+    },
+    {
+      "canonical_mask": 6417,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00006417"
+    },
+    {
+      "canonical_mask": 6656,
+      "ci_labels": [
+        "14|2",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "20"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00006656"
+    },
+    {
+      "canonical_mask": 6917,
+      "ci_labels": [
+        "12|",
+        "12|4",
+        "14|",
+        "14|2",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "3",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "3",
+          "1"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00006917"
+    },
+    {
+      "canonical_mask": 7680,
+      "ci_labels": [
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "3",
+          "3",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "3",
+          "3",
+          "3",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "30"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00007680"
+    },
+    {
+      "canonical_mask": 8260,
+      "ci_labels": [
+        "12|4",
+        "13|4",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "real_algebraic_weights",
+        "algebraic_numbers": {
+          "a0": {
+            "polynomial_coefficients_ascending": [
+              "-1",
+              "0",
+              "6",
+              "2"
+            ],
+            "real_root_index_one_based": 3,
+            "isolating_interval": [
+              "1046346915730947599135826063994999439612821119826838961182690629698977/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "1046346915730947599135826064000443957483556135242252954901598921082273/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a1": {
+            "polynomial_coefficients_ascending": [
+              "1",
+              "-3",
+              "-3",
+              "3"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "377915249483115711287206096918665657395148851954188491373587136138551/1361129467683753853853498429727072845824000000000000000000000000000000",
+              "377915249483115711287206096921387916330516359661895488233041281830199/1361129467683753853853498429727072845824000000000000000000000000000000"
+            ]
+          }
+        },
+        "weights": [
+          "1",
+          {
+            "root": "a0"
+          },
+          "1",
+          "1/2",
+          {
+            "root": "a1"
+          },
+          "1",
+          "1",
+          {
+            "root": "a0"
+          },
+          {
+            "root": "a0"
+          },
+          "1",
+          "1",
+          {
+            "root": "a1"
+          },
+          "1/2",
+          "1",
+          {
+            "root": "a0"
+          },
+          "1"
+        ]
+      },
+      "discovery_family": "balanced",
+      "type_id": "PB4-00008260"
+    },
+    {
+      "canonical_mask": 8396,
+      "ci_labels": [
+        "12|4",
+        "12|34",
+        "13|4",
+        "13|24",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "3",
+          "33",
+          "45",
+          "15",
+          "45",
+          "15",
+          "99",
+          "1",
+          "1",
+          "99",
+          "15",
+          "45",
+          "15",
+          "45",
+          "33",
+          "3"
+        ],
+        "weight_sum": "512"
+      },
+      "discovery_family": "palindromic",
+      "type_id": "PB4-00008396"
+    },
+    {
+      "canonical_mask": 8704,
+      "ci_labels": [
+        "14|2",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "3",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "22"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00008704"
+    },
+    {
+      "canonical_mask": 8712,
+      "ci_labels": [
+        "12|34",
+        "14|2",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "353",
+          "573087",
+          "28767",
+          "315297",
+          "699999",
+          "37281",
+          "442209",
+          "159",
+          "159",
+          "442209",
+          "37281",
+          "699999",
+          "315297",
+          "28767",
+          "573087",
+          "353"
+        ],
+        "weight_sum": "4194304"
+      },
+      "discovery_family": "numerically_guided_exact",
+      "type_id": "PB4-00008712"
+    },
+    {
+      "canonical_mask": 8768,
+      "ci_labels": [
+        "13|4",
+        "14|2",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "53",
+          "23",
+          "19",
+          "11",
+          "7",
+          "13",
+          "1",
+          "1",
+          "13",
+          "7",
+          "11",
+          "19",
+          "23",
+          "53",
+          "1"
+        ],
+        "weight_sum": "256"
+      },
+      "discovery_family": "numerically_guided_exact",
+      "type_id": "PB4-00008768"
+    },
+    {
+      "canonical_mask": 9728,
+      "ci_labels": [
+        "14|2",
+        "14|3",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "3",
+          "1",
+          "2",
+          "3",
+          "2",
+          "2",
+          "6",
+          "4",
+          "4",
+          "2",
+          "2",
+          "2",
+          "2"
+        ],
+        "weight_sum": "40"
+      },
+      "discovery_family": "unary_tilting",
+      "type_id": "PB4-00009728"
+    },
+    {
+      "canonical_mask": 10240,
+      "ci_labels": [
+        "14|23",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "3",
+          "3",
+          "2",
+          "2",
+          "3",
+          "3",
+          "1",
+          "3",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "32"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00010240"
+    },
+    {
+      "canonical_mask": 10244,
+      "ci_labels": [
+        "12|4",
+        "14|23",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "333",
+          "297",
+          "3",
+          "39",
+          "975",
+          "75",
+          "33",
+          "37",
+          "37",
+          "33",
+          "75",
+          "975",
+          "39",
+          "3",
+          "297",
+          "333"
+        ],
+        "weight_sum": "3584"
+      },
+      "discovery_family": "balanced",
+      "type_id": "PB4-00010244"
+    },
+    {
+      "canonical_mask": 10496,
+      "ci_labels": [
+        "14|",
+        "14|23",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "3",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00010496"
+    },
+    {
+      "canonical_mask": 12339,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "20"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00012339"
+    },
+    {
+      "canonical_mask": 12340,
+      "ci_labels": [
+        "12|4",
+        "13|",
+        "13|2",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "3",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00012340"
+    },
+    {
+      "canonical_mask": 12344,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "6",
+          "2",
+          "2",
+          "3",
+          "6",
+          "4",
+          "1",
+          "1",
+          "2",
+          "2",
+          "2",
+          "1",
+          "2",
+          "4"
+        ],
+        "weight_sum": "42"
+      },
+      "discovery_family": "unary_tilting",
+      "type_id": "PB4-00012344"
+    },
+    {
+      "canonical_mask": 12347,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|34",
+        "13|",
+        "13|2",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "3",
+          "1",
+          "2",
+          "1",
+          "3",
+          "1"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00012347"
+    },
+    {
+      "canonical_mask": 12348,
+      "ci_labels": [
+        "12|4",
+        "12|34",
+        "13|",
+        "13|2",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "2",
+          "2",
+          "2",
+          "3",
+          "3",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "2",
+          "3",
+          "1"
+        ],
+        "weight_sum": "32"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00012348"
+    },
+    {
+      "canonical_mask": 12595,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "14|",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "2",
+          "2",
+          "2",
+          "2",
+          "3",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00012595"
+    },
+    {
+      "canonical_mask": 12600,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "14|",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1258",
+          "3071",
+          "5043",
+          "6501",
+          "962",
+          "1909",
+          "2337",
+          "5319",
+          "782",
+          "1369",
+          "2337",
+          "3399",
+          "598",
+          "851",
+          "1083",
+          "2781"
+        ],
+        "weight_sum": "39600"
+      },
+      "discovery_family": "numerically_guided_exact",
+      "type_id": "PB4-00012600"
+    },
+    {
+      "canonical_mask": 12848,
+      "ci_labels": [
+        "13|",
+        "13|2",
+        "14|2",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1"
+        ],
+        "weight_sum": "22"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00012848"
+    },
+    {
+      "canonical_mask": 12856,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "14|2",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "33360120",
+          "29190105",
+          "7433505",
+          "27398520",
+          "62550225",
+          "10811150",
+          "3819150",
+          "37033225",
+          "80064288",
+          "112590405",
+          "45580077",
+          "61702560",
+          "150120540",
+          "41700150",
+          "23417910",
+          "83400300"
+        ],
+        "weight_sum": "810172230"
+      },
+      "discovery_family": "numerically_guided_exact",
+      "type_id": "PB4-00012856"
+    },
+    {
+      "canonical_mask": 13063,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "14|",
+        "14|2",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "3",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00013063"
+    },
+    {
+      "canonical_mask": 13111,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "14|",
+        "14|2",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "3",
+          "1",
+          "2",
+          "1",
+          "3",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "2",
+          "1",
+          "3",
+          "1"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00013111"
+    },
+    {
+      "canonical_mask": 14199,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "3",
+          "1",
+          "3",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "3",
+          "1"
+        ],
+        "weight_sum": "32"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00014199"
+    },
+    {
+      "canonical_mask": 15024,
+      "ci_labels": [
+        "13|",
+        "13|2",
+        "13|24",
+        "14|2",
+        "14|23",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "1",
+          "3",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00015024"
+    },
+    {
+      "canonical_mask": 16383,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|",
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00016383"
+    },
+    {
+      "canonical_mask": 16452,
+      "ci_labels": [
+        "12|4",
+        "13|4",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "4",
+          "3",
+          "4",
+          "3",
+          "6",
+          "9",
+          "2",
+          "9",
+          "6",
+          "1",
+          "2",
+          "1",
+          "4",
+          "3",
+          "4",
+          "3"
+        ],
+        "weight_sum": "64"
+      },
+      "discovery_family": "binary_Bayesian_network",
+      "type_id": "PB4-00016452"
+    },
+    {
+      "canonical_mask": 16657,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "2",
+          "2",
+          "2",
+          "2",
+          "3",
+          "1",
+          "1",
+          "3",
+          "1",
+          "2",
+          "2",
+          "1",
+          "3",
+          "1"
+        ],
+        "weight_sum": "30"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00016657"
+    },
+    {
+      "canonical_mask": 16691,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "14|",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "3",
+          "7",
+          "5",
+          "1",
+          "5",
+          "9",
+          "7",
+          "3",
+          "3",
+          "7",
+          "1",
+          "5",
+          "9",
+          "5",
+          "7",
+          "3"
+        ],
+        "weight_sum": "80"
+      },
+      "discovery_family": "fourier_positive",
+      "type_id": "PB4-00016691"
+    },
+    {
+      "canonical_mask": 16912,
+      "ci_labels": [
+        "13|",
+        "14|2",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "3",
+          "3",
+          "1",
+          "9",
+          "15",
+          "3",
+          "9",
+          "5",
+          "5",
+          "9",
+          "3",
+          "15",
+          "9",
+          "1",
+          "3",
+          "3"
+        ],
+        "weight_sum": "96"
+      },
+      "discovery_family": "fourier_positive",
+      "type_id": "PB4-00016912"
+    },
+    {
+      "canonical_mask": 16928,
+      "ci_labels": [
+        "13|2",
+        "14|2",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "6",
+          "3",
+          "3",
+          "3",
+          "1",
+          "3",
+          "1",
+          "1",
+          "6",
+          "9",
+          "9",
+          "1",
+          "3",
+          "9",
+          "3",
+          "3"
+        ],
+        "weight_sum": "64"
+      },
+      "discovery_family": "binary_Bayesian_network",
+      "type_id": "PB4-00016928"
+    },
+    {
+      "canonical_mask": 16992,
+      "ci_labels": [
+        "13|2",
+        "13|4",
+        "14|2",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "16",
+          "16",
+          "4",
+          "32",
+          "16",
+          "11",
+          "20",
+          "4",
+          "4",
+          "20",
+          "11",
+          "16",
+          "32",
+          "4",
+          "16",
+          "16"
+        ],
+        "weight_sum": "238"
+      },
+      "discovery_family": "palindromic",
+      "type_id": "PB4-00016992"
+    },
+    {
+      "canonical_mask": 17173,
+      "ci_labels": [
+        "12|",
+        "12|4",
+        "13|",
+        "14|",
+        "14|2",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "3",
+          "1",
+          "1",
+          "1",
+          "3",
+          "1",
+          "2",
+          "1",
+          "2",
+          "3",
+          "2",
+          "1",
+          "2",
+          "1"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00017173"
+    },
+    {
+      "canonical_mask": 17207,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "14|",
+        "14|2",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "3",
+          "2",
+          "1",
+          "2",
+          "3",
+          "1",
+          "2",
+          "2",
+          "2",
+          "3",
+          "2",
+          "1",
+          "2",
+          "2"
+        ],
+        "weight_sum": "32"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00017207"
+    },
+    {
+      "canonical_mask": 18261,
+      "ci_labels": [
+        "12|",
+        "12|4",
+        "13|",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "3",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "1",
+          "1",
+          "3",
+          "1"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00018261"
+    },
+    {
+      "canonical_mask": 18295,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "3",
+          "2",
+          "2",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "3",
+          "1",
+          "2",
+          "3",
+          "1"
+        ],
+        "weight_sum": "32"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00018295"
+    },
+    {
+      "canonical_mask": 18433,
+      "ci_labels": [
+        "12|",
+        "14|23",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "9",
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "2",
+          "18",
+          "9",
+          "1",
+          "5",
+          "5",
+          "10",
+          "10",
+          "2",
+          "18"
+        ],
+        "weight_sum": "96"
+      },
+      "discovery_family": "unary_tilting",
+      "type_id": "PB4-00018433"
+    },
+    {
+      "canonical_mask": 18449,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|23",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "real_algebraic_weights",
+        "algebraic_numbers": {
+          "a0": {
+            "polynomial_coefficients_ascending": [
+              "-3401099514984149685",
+              "-25631591338648908621",
+              "15128004269255397544",
+              "41030965294901317120"
+            ],
+            "real_root_index_one_based": 3,
+            "isolating_interval": [
+              "1898573744858087583702154526377662066917804771621332159577466020323977/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "1898573744858087583702154526383106584788539787036746153296374311707273/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a1": {
+            "polynomial_coefficients_ascending": [
+              "15811088245521239846807977320498411",
+              "7376500917051376466163431130864060",
+              "-69789949671873685015976170667524000",
+              "12900397517879497590628925184000000"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "1539312295877870749886690677610351827316988993971229186593152055480227/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "1539312295877870749886690677615796345187724009386643180312060346863523/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a2": {
+            "polynomial_coefficients_ascending": [
+              "155302221097634746594156826751",
+              "-69464679023748748497012009060",
+              "-2738486462267223764677952000",
+              "2900772097803015921408000000"
+            ],
+            "real_root_index_one_based": 3,
+            "isolating_interval": [
+              "8671429647014338514201035419250879739830692176642448297082043657042727/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "8671429647014338514201035419256324257701427192057862290800951948426023/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a3": {
+            "polynomial_coefficients_ascending": [
+              "1798168545474414603902411648",
+              "-2777364091636030781330258776",
+              "312836471175052383583613715",
+              "660027700118712102805656000"
+            ],
+            "real_root_index_one_based": 3,
+            "isolating_interval": [
+              "2993621464910309734024691224338406737306732084902555337487317094542727/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "2993621464910309734024691224343851255177467100317969331206225385926023/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a4": {
+            "polynomial_coefficients_ascending": [
+              "376810533114902684682938943354",
+              "2413311926866817358603999418861",
+              "-5066967443986076939231522706840",
+              "1668580620082164029919210176000"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "260978623372349567666213535090563955877039873390876761443746210304169/340282366920938463463374607431768211456000000000000000000000000000000",
+              "260978623372349567666213535091244520610881750317803510658609746727081/340282366920938463463374607431768211456000000000000000000000000000000"
+            ]
+          },
+          "a5": {
+            "polynomial_coefficients_ascending": [
+              "-9512074921665223215",
+              "-6867317727490937043",
+              "22783636745465696552",
+              "5919823954511685120"
+            ],
+            "real_root_index_one_based": 3,
+            "isolating_interval": [
+              "1993376887341962142242399430858208318196758666635111561356640825011477/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "1993376887341962142242399430863652836067493682050525555075549116394773/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          }
+        },
+        "weights": [
+          "1",
+          {
+            "root": "a0"
+          },
+          {
+            "root": "a1"
+          },
+          {
+            "root": "a2"
+          },
+          "6",
+          "135/133",
+          "2093/550",
+          "26/5",
+          {
+            "root": "a3"
+          },
+          {
+            "root": "a4"
+          },
+          {
+            "root": "a5"
+          },
+          "33/8",
+          "38/5",
+          "9/7",
+          "23/5",
+          "44/7"
+        ]
+      },
+      "discovery_family": "numerically_guided_exact",
+      "type_id": "PB4-00018449"
+    },
+    {
+      "canonical_mask": 18689,
+      "ci_labels": [
+        "12|",
+        "14|",
+        "14|23",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "291000926062900872",
+          "909377893946565225",
+          "328640857313368600",
+          "628140628706841250",
+          "323225874144057984",
+          "1135785548482868712",
+          "357956057231833088",
+          "769316848808738048",
+          "136703921732487928",
+          "427199755414024775",
+          "149382207869713000",
+          "285518467594018750",
+          "147768938003090816",
+          "519246253855809688",
+          "168449909285568512",
+          "362031458262935552"
+        ],
+        "weight_sum": "6939745546714822800"
+      },
+      "discovery_family": "factorized_full_conditional",
+      "type_id": "PB4-00018689"
+    },
+    {
+      "canonical_mask": 18705,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|",
+        "14|23",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "9",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "9",
+          "9",
+          "1",
+          "5",
+          "5",
+          "5",
+          "5",
+          "1",
+          "9"
+        ],
+        "weight_sum": "64"
+      },
+      "discovery_family": "fourier_positive",
+      "type_id": "PB4-00018705"
+    },
+    {
+      "canonical_mask": 26112,
+      "ci_labels": [
+        "14|2",
+        "14|3",
+        "23|1",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "3",
+          "1",
+          "2",
+          "3",
+          "2",
+          "1",
+          "3",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00026112"
+    },
+    {
+      "canonical_mask": 26624,
+      "ci_labels": [
+        "14|23",
+        "23|1",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "6",
+          "6",
+          "9",
+          "3",
+          "1",
+          "3",
+          "2",
+          "2",
+          "6",
+          "6",
+          "3",
+          "1",
+          "3",
+          "9",
+          "2",
+          "2"
+        ],
+        "weight_sum": "64"
+      },
+      "discovery_family": "binary_Bayesian_network",
+      "type_id": "PB4-00026624"
+    },
+    {
+      "canonical_mask": 33041,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "3",
+          "5",
+          "15",
+          "1",
+          "1",
+          "15",
+          "5",
+          "3",
+          "11",
+          "5",
+          "11",
+          "5",
+          "5",
+          "11",
+          "5",
+          "11"
+        ],
+        "weight_sum": "112"
+      },
+      "discovery_family": "fourier_positive",
+      "type_id": "PB4-00033041"
+    },
+    {
+      "canonical_mask": 33075,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "14|",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "2",
+          "3",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "3",
+          "1",
+          "2",
+          "1",
+          "3"
+        ],
+        "weight_sum": "32"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00033075"
+    },
+    {
+      "canonical_mask": 34816,
+      "ci_labels": [
+        "14|23",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "4",
+          "1",
+          "1",
+          "2",
+          "4",
+          "2",
+          "4",
+          "4",
+          "16"
+        ],
+        "weight_sum": "47"
+      },
+      "discovery_family": "positive_monomial_factors",
+      "type_id": "PB4-00034816"
+    },
+    {
+      "canonical_mask": 34817,
+      "ci_labels": [
+        "12|",
+        "14|23",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "36",
+          "36",
+          "36",
+          "180",
+          "36",
+          "108",
+          "36",
+          "540",
+          "36",
+          "36",
+          "72",
+          "360",
+          "35",
+          "105",
+          "70",
+          "1050"
+        ],
+        "weight_sum": "2772"
+      },
+      "discovery_family": "tuned_pairwise_four_cycle",
+      "type_id": "PB4-00034817"
+    },
+    {
+      "canonical_mask": 35072,
+      "ci_labels": [
+        "14|",
+        "14|23",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "2",
+          "4",
+          "4",
+          "2",
+          "4",
+          "4",
+          "2",
+          "2",
+          "2"
+        ],
+        "weight_sum": "36"
+      },
+      "discovery_family": "unary_tilting",
+      "type_id": "PB4-00035072"
+    },
+    {
+      "canonical_mask": 37137,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|",
+        "23|",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "3",
+          "15",
+          "9",
+          "5",
+          "5",
+          "9",
+          "15",
+          "3",
+          "3",
+          "3",
+          "1",
+          "9",
+          "9",
+          "1",
+          "3",
+          "3"
+        ],
+        "weight_sum": "96"
+      },
+      "discovery_family": "fourier_positive",
+      "type_id": "PB4-00037137"
+    },
+    {
+      "canonical_mask": 39168,
+      "ci_labels": [
+        "14|",
+        "14|23",
+        "23|",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00039168"
+    },
+    {
+      "canonical_mask": 45363,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "14|",
+        "23|",
+        "23|1",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00045363"
+    },
+    {
+      "canonical_mask": 49356,
+      "ci_labels": [
+        "12|4",
+        "12|34",
+        "13|4",
+        "13|24",
+        "23|4",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "4",
+          "1",
+          "2",
+          "1",
+          "4",
+          "1",
+          "4",
+          "1",
+          "8"
+        ],
+        "weight_sum": "35"
+      },
+      "discovery_family": "positive_monomial_factors",
+      "type_id": "PB4-00049356"
+    },
+    {
+      "canonical_mask": 49949,
+      "ci_labels": [
+        "12|",
+        "12|4",
+        "12|34",
+        "13|",
+        "14|",
+        "14|2",
+        "23|4",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "5",
+          "3",
+          "1",
+          "15",
+          "15",
+          "1",
+          "3",
+          "5",
+          "3",
+          "9",
+          "3",
+          "9",
+          "9",
+          "3",
+          "9",
+          "3"
+        ],
+        "weight_sum": "96"
+      },
+      "discovery_family": "fourier_positive",
+      "type_id": "PB4-00049949"
+    },
+    {
+      "canonical_mask": 51936,
+      "ci_labels": [
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|2",
+        "14|23",
+        "23|4",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "4",
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "4",
+          "2",
+          "8"
+        ],
+        "weight_sum": "34"
+      },
+      "discovery_family": "positive_monomial_factors",
+      "type_id": "PB4-00051936"
+    },
+    {
+      "canonical_mask": 53247,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|",
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|4",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00053247"
+    },
+    {
+      "canonical_mask": 69904,
+      "ci_labels": [
+        "13|",
+        "14|",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "22"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00069904"
+    },
+    {
+      "canonical_mask": 69905,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00069905"
+    },
+    {
+      "canonical_mask": 69912,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "14|",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "6290",
+          "15355",
+          "22550",
+          "35066",
+          "4810",
+          "9545",
+          "14350",
+          "24034",
+          "3910",
+          "6845",
+          "10450",
+          "18334",
+          "2990",
+          "4255",
+          "6650",
+          "12566"
+        ],
+        "weight_sum": "198000"
+      },
+      "discovery_family": "numerically_guided_exact",
+      "type_id": "PB4-00069912"
+    },
+    {
+      "canonical_mask": 70016,
+      "ci_labels": [
+        "13|24",
+        "14|",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "4",
+          "2",
+          "4",
+          "3",
+          "6",
+          "9",
+          "2",
+          "6",
+          "4",
+          "6",
+          "4",
+          "1",
+          "6",
+          "3",
+          "2"
+        ],
+        "weight_sum": "64"
+      },
+      "discovery_family": "binary_Bayesian_network",
+      "type_id": "PB4-00070016"
+    },
+    {
+      "canonical_mask": 70017,
+      "ci_labels": [
+        "12|",
+        "13|24",
+        "14|",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "3",
+          "9",
+          "3",
+          "9",
+          "15",
+          "1",
+          "3",
+          "5",
+          "9",
+          "3",
+          "9",
+          "3",
+          "5",
+          "3",
+          "1",
+          "15"
+        ],
+        "weight_sum": "96"
+      },
+      "discovery_family": "fourier_positive",
+      "type_id": "PB4-00070017"
+    },
+    {
+      "canonical_mask": 70784,
+      "ci_labels": [
+        "13|24",
+        "14|3",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "real_algebraic_weights",
+        "algebraic_numbers": {
+          "a0": {
+            "polynomial_coefficients_ascending": [
+              "-763445962815",
+              "2070791656744",
+              "1946932958080"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "98594603529767191547712938603750782807893834709608069427144647804169/340282366920938463463374607431768211456000000000000000000000000000000",
+              "98594603529767191547712938604431347541735711636534818642008184227081/340282366920938463463374607431768211456000000000000000000000000000000"
+            ]
+          },
+          "a1": {
+            "polynomial_coefficients_ascending": [
+              "-30989915",
+              "75330709",
+              "67602000"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "870242255573292357382340096956242214434841494357765307961560258605227/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "870242255573292357382340096961686732305576509773179301680468549988523/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a2": {
+            "polynomial_coefficients_ascending": [
+              "-562564922031",
+              "13059729683955",
+              "15794016556000"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "27929999530332874977788401103940338840044237354675454631114246780213/680564733841876926926749214863536422912000000000000000000000000000000",
+              "27929999530332874977788401105301468307727991208528953060841319626037/680564733841876926926749214863536422912000000000000000000000000000000"
+            ]
+          },
+          "a3": {
+            "polynomial_coefficients_ascending": [
+              "-12367824597603",
+              "18637124910696",
+              "9734664790400"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "1419762290828647558287066315896189079581965225983963003693676957823977/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "1419762290828647558287066315901633597452700241399376997412585249207273/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a4": {
+            "polynomial_coefficients_ascending": [
+              "-99147699",
+              "511857545",
+              "225340000"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "244342851374843111880705543799740371812772997694831635027456765044801/1361129467683753853853498429727072845824000000000000000000000000000000",
+              "244342851374843111880705543802462630748140505402538631886910910736449/1361129467683753853853498429727072845824000000000000000000000000000000"
+            ]
+          },
+          "a5": {
+            "polynomial_coefficients_ascending": [
+              "3271874067",
+              "-5629642584",
+              "1803049600"
+            ],
+            "real_root_index_one_based": 1,
+            "isolating_interval": [
+              "525486550445631269345434296362593776601060597892755789294505360061463/680564733841876926926749214863536422912000000000000000000000000000000",
+              "525486550445631269345434296363954906068744351746609287724232432907287/680564733841876926926749214863536422912000000000000000000000000000000"
+            ]
+          },
+          "a6": {
+            "polynomial_coefficients_ascending": [
+              "-222247870432",
+              "1451081075995",
+              "493563017375"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "397226659986956444128546149040775036337679450961381784020520219542727/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "397226659986956444128546149046219554208414466376795777739428510926023/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          }
+        },
+        "weights": [
+          "1",
+          "23/8",
+          {
+            "root": "a0"
+          },
+          "7/5",
+          {
+            "root": "a1"
+          },
+          "9/8",
+          "11/8",
+          {
+            "root": "a2"
+          },
+          "9/5",
+          "2",
+          {
+            "root": "a3"
+          },
+          "112/115",
+          {
+            "root": "a4"
+          },
+          "4",
+          {
+            "root": "a5"
+          },
+          {
+            "root": "a6"
+          }
+        ]
+      },
+      "discovery_family": "numerically_guided_exact",
+      "type_id": "PB4-00070784"
+    },
+    {
+      "canonical_mask": 70785,
+      "ci_labels": [
+        "12|",
+        "13|24",
+        "14|3",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "9",
+          "3",
+          "1",
+          "27",
+          "9",
+          "3",
+          "9",
+          "3",
+          "27",
+          "1",
+          "3",
+          "9",
+          "3",
+          "9",
+          "3",
+          "9"
+        ],
+        "weight_sum": "128"
+      },
+      "discovery_family": "binary_Bayesian_network",
+      "type_id": "PB4-00070785"
+    },
+    {
+      "canonical_mask": 70992,
+      "ci_labels": [
+        "13|",
+        "13|4",
+        "14|",
+        "14|3",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "1",
+          "3",
+          "1",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2"
+        ],
+        "weight_sum": "26"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00070992"
+    },
+    {
+      "canonical_mask": 70993,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "13|4",
+        "14|",
+        "14|3",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "3",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00070993"
+    },
+    {
+      "canonical_mask": 74880,
+      "ci_labels": [
+        "13|24",
+        "14|3",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1953",
+          "247",
+          "147",
+          "1653",
+          "522",
+          "28",
+          "78",
+          "372",
+          "372",
+          "78",
+          "28",
+          "522",
+          "1653",
+          "147",
+          "247",
+          "1953"
+        ],
+        "weight_sum": "10000"
+      },
+      "discovery_family": "compatible_chain_margins",
+      "type_id": "PB4-00074880"
+    },
+    {
+      "canonical_mask": 78131,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "14|",
+        "23|",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "2",
+          "1",
+          "3",
+          "1",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "1",
+          "1",
+          "3",
+          "2",
+          "1"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00078131"
+    },
+    {
+      "canonical_mask": 78136,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "14|",
+        "23|",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1258",
+          "8829",
+          "3071",
+          "4134",
+          "962",
+          "5751",
+          "1909",
+          "2886",
+          "782",
+          "4251",
+          "1369",
+          "2226",
+          "598",
+          "2769",
+          "851",
+          "1554"
+        ],
+        "weight_sum": "43200"
+      },
+      "discovery_family": "numerically_guided_exact",
+      "type_id": "PB4-00078136"
+    },
+    {
+      "canonical_mask": 78211,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|24",
+        "14|",
+        "23|",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "real_algebraic_weights",
+        "algebraic_numbers": {
+          "a0": {
+            "polynomial_coefficients_ascending": [
+              "-53486983671681549",
+              "142908155102276135",
+              "25088902782044400"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "959501450711897433869196773520519602166829662323549976883984575011477/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "959501450711897433869196773525964120037564677738963970602892866394773/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a1": {
+            "polynomial_coefficients_ascending": [
+              "-19799352558",
+              "48111680305",
+              "28029021800"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "233428244460208497353697428103276644704866996303105873599314930373963/680564733841876926926749214863536422912000000000000000000000000000000",
+              "233428244460208497353697428104637774172550750156959372029042003219787/680564733841876926926749214863536422912000000000000000000000000000000"
+            ]
+          },
+          "a2": {
+            "polynomial_coefficients_ascending": [
+              "-22535066228440644",
+              "18981873200502940",
+              "15087780410474499"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "1014680678433236764552818285086968734059285365271192337542105202544801/1361129467683753853853498429727072845824000000000000000000000000000000",
+              "1014680678433236764552818285089690992994652872978899334401559348236449/1361129467683753853853498429727072845824000000000000000000000000000000"
+            ]
+          },
+          "a3": {
+            "polynomial_coefficients_ascending": [
+              "-5304494248431228",
+              "18188310649380599",
+              "4097854121067252"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "747663468087192805612361122223180489975435481926978221474743852355227/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "747663468087192805612361122228625007846170497342392215193652143738523/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a4": {
+            "polynomial_coefficients_ascending": [
+              "207765577466438078961",
+              "-757203298678225731878",
+              "22899928102788602320"
+            ],
+            "real_root_index_one_based": 1,
+            "isolating_interval": [
+              "753251641220684851692737758525312657931344926361546507416821489073977/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "753251641220684851692737758530757175802079941776960501135729780457273/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a5": {
+            "polynomial_coefficients_ascending": [
+              "-768908229565402758658175082",
+              "2101554433564034578606207549",
+              "58699207437459618311933560"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "986033334818386318761703770032797705163842034781903615532971391417727/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "986033334818386318761703770038242223034577050197317609251879682801023/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a6": {
+            "polynomial_coefficients_ascending": [
+              "-1699955766279",
+              "1111361395263",
+              "40850387620"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "3953016512786475202140691896971836734957279817380563011704541215636477/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "3953016512786475202140691896977281252828014832795977005423449507019773/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a7": {
+            "polynomial_coefficients_ascending": [
+              "7370032814748",
+              "-9086363513871",
+              "285952713340"
+            ],
+            "real_root_index_one_based": 1,
+            "isolating_interval": [
+              "1133743612997380967220610834908971577096660288852449800043631081451051/1361129467683753853853498429727072845824000000000000000000000000000000",
+              "1133743612997380967220610834911693836032027796560156796903085227142699/1361129467683753853853498429727072845824000000000000000000000000000000"
+            ]
+          }
+        },
+        "weights": [
+          "1",
+          {
+            "root": "a0"
+          },
+          "13/6",
+          "11/5",
+          {
+            "root": "a1"
+          },
+          {
+            "root": "a2"
+          },
+          "9/5",
+          "12/7",
+          "27/52",
+          {
+            "root": "a3"
+          },
+          "9/8",
+          "12/7",
+          {
+            "root": "a4"
+          },
+          {
+            "root": "a5"
+          },
+          {
+            "root": "a6"
+          },
+          {
+            "root": "a7"
+          }
+        ]
+      },
+      "discovery_family": "numerically_guided_exact",
+      "type_id": "PB4-00078211"
+    },
+    {
+      "canonical_mask": 78979,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|24",
+        "14|3",
+        "23|",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "132407275",
+          "29244600",
+          "135985850",
+          "153534150",
+          "37668972",
+          "187216078",
+          "251697222",
+          "151073978",
+          "99073975",
+          "40055400",
+          "101751650",
+          "210290850",
+          "47306028",
+          "146246422",
+          "316090278",
+          "118013522"
+        ],
+        "weight_sum": "2157656250"
+      },
+      "discovery_family": "two_component_binary_regression",
+      "type_id": "PB4-00078979"
+    },
+    {
+      "canonical_mask": 79216,
+      "ci_labels": [
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|3",
+        "23|",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "9",
+          "7",
+          "3",
+          "5",
+          "1",
+          "3",
+          "3",
+          "3",
+          "3",
+          "5",
+          "1",
+          "3",
+          "7",
+          "5",
+          "5"
+        ],
+        "weight_sum": "64"
+      },
+      "discovery_family": "fourier_positive",
+      "type_id": "PB4-00079216"
+    },
+    {
+      "canonical_mask": 79219,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|3",
+        "23|",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "2",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "3",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00079219"
+    },
+    {
+      "canonical_mask": 209712,
+      "ci_labels": [
+        "13|",
+        "13|2",
+        "14|",
+        "14|2",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "18"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00209712"
+    },
+    {
+      "canonical_mask": 209719,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "14|",
+        "14|2",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00209719"
+    },
+    {
+      "canonical_mask": 209720,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "14|",
+        "14|2",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "3",
+          "1",
+          "2",
+          "3",
+          "3",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00209720"
+    },
+    {
+      "canonical_mask": 210800,
+      "ci_labels": [
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "3",
+          "3",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00210800"
+    },
+    {
+      "canonical_mask": 210807,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "3",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00210807"
+    },
+    {
+      "canonical_mask": 211888,
+      "ci_labels": [
+        "13|",
+        "13|2",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|23",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00211888"
+    },
+    {
+      "canonical_mask": 212991,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|",
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "20"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00212991"
+    },
+    {
+      "canonical_mask": 349521,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "13|4",
+        "14|",
+        "14|3",
+        "23|",
+        "23|4",
+        "24|",
+        "24|3"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1"
+        ],
+        "weight_sum": "20"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00349521"
+    },
+    {
+      "canonical_mask": 357747,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|3",
+        "23|",
+        "23|1",
+        "23|4",
+        "24|",
+        "24|3"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00357747"
+    },
+    {
+      "canonical_mask": 382417,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|3",
+        "23|",
+        "23|4",
+        "23|14",
+        "24|",
+        "24|3"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "3",
+          "3",
+          "1",
+          "9",
+          "9",
+          "1",
+          "3",
+          "3",
+          "9",
+          "1",
+          "3",
+          "3",
+          "3",
+          "3",
+          "1",
+          "9"
+        ],
+        "weight_sum": "64"
+      },
+      "discovery_family": "fourier_positive",
+      "type_id": "PB4-00382417"
+    },
+    {
+      "canonical_mask": 489328,
+      "ci_labels": [
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|",
+        "23|1",
+        "23|4",
+        "24|",
+        "24|1",
+        "24|3"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "20"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-00489328"
+    },
+    {
+      "canonical_mask": 489335,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|",
+        "23|1",
+        "23|4",
+        "24|",
+        "24|1",
+        "24|3"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "3",
+          "2",
+          "1"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-00489335"
+    },
+    {
+      "canonical_mask": 1048560,
+      "ci_labels": [
+        "13|",
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|",
+        "23|1",
+        "23|4",
+        "23|14",
+        "24|",
+        "24|1",
+        "24|3",
+        "24|13"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "4"
+        ],
+        "weight_sum": "25"
+      },
+      "discovery_family": "positive_monomial_factors",
+      "type_id": "PB4-01048560"
+    },
+    {
+      "canonical_mask": 1048575,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|",
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|",
+        "23|1",
+        "23|4",
+        "23|14",
+        "24|",
+        "24|1",
+        "24|3",
+        "24|13"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "20"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-01048575"
+    },
+    {
+      "canonical_mask": 1118481,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|",
+        "23|",
+        "24|",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "3",
+          "2",
+          "1",
+          "1",
+          "1",
+          "3",
+          "1",
+          "1",
+          "1",
+          "3",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "25"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-01118481"
+    },
+    {
+      "canonical_mask": 1118488,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "14|",
+        "23|",
+        "24|",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "4561511340529920",
+          "8552833763493600",
+          "2167243629046573",
+          "10879398992752500",
+          "1804382368750080",
+          "7546618026612000",
+          "2772746578798427",
+          "6527639395651500",
+          "5213155817748480",
+          "12924282131501440",
+          "3785825579478152",
+          "14254722939156000",
+          "2062151278571520",
+          "11403778351324800",
+          "4843541714801848",
+          "8552833763493600"
+        ],
+        "weight_sum": "107852665671710440"
+      },
+      "discovery_family": "numerically_guided_exact",
+      "type_id": "PB4-01118488"
+    },
+    {
+      "canonical_mask": 1126707,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "14|",
+        "23|",
+        "23|1",
+        "24|",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-01126707"
+    },
+    {
+      "canonical_mask": 1126712,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "14|",
+        "23|",
+        "23|1",
+        "24|",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1258",
+          "3071",
+          "1634",
+          "2695",
+          "962",
+          "1909",
+          "946",
+          "1925",
+          "782",
+          "1369",
+          "646",
+          "1505",
+          "598",
+          "851",
+          "374",
+          "1075"
+        ],
+        "weight_sum": "21600"
+      },
+      "discovery_family": "numerically_guided_exact",
+      "type_id": "PB4-01126712"
+    },
+    {
+      "canonical_mask": 1258295,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "14|",
+        "14|2",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "3",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "2"
+        ],
+        "weight_sum": "28"
+      },
+      "discovery_family": "positive_ternary_1_at_0000",
+      "type_id": "PB4-01258295"
+    },
+    {
+      "canonical_mask": 1258296,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "14|",
+        "14|2",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-01258296"
+    },
+    {
+      "canonical_mask": 3356535,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1",
+        "34|",
+        "34|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "20"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-03356535"
+    },
+    {
+      "canonical_mask": 3358719,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|",
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1",
+        "34|",
+        "34|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-03358719"
+    },
+    {
+      "canonical_mask": 7829367,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|",
+        "23|1",
+        "23|4",
+        "24|",
+        "24|1",
+        "24|3",
+        "34|",
+        "34|1",
+        "34|2"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "discovery_family": "positive_1_2",
+      "type_id": "PB4-07829367"
+    },
+    {
+      "canonical_mask": 16777215,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|",
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|",
+        "23|1",
+        "23|4",
+        "23|14",
+        "24|",
+        "24|1",
+        "24|3",
+        "24|13",
+        "34|",
+        "34|1",
+        "34|2",
+        "34|12"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "weight_sum": "16"
+      },
+      "discovery_family": "uniform_support",
+      "type_id": "PB4-16777215"
+    }
+  ],
+  "revision_note": "148 exact positive rational representatives; seven original exact algebraic certificates retained."
+}

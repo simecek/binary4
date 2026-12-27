@@ -1,0 +1,3333 @@
+{
+  "cases": [
+    {
+      "mask": 187,
+      "support": 5437,
+      "method": "direct",
+      "query": "187_5437.smt2",
+      "query_sha256": "db8e8df952b95aa15dc66a7328891f50c234332084aa832a8ee872b60a06084e"
+    },
+    {
+      "mask": 187,
+      "support": 6457,
+      "method": "direct",
+      "query": "187_6457.smt2",
+      "query_sha256": "abcd48217c6ec385cd18f7c2ba8688cfe92fbb635a4437a862a17cec80f63b87"
+    },
+    {
+      "mask": 187,
+      "support": 6686,
+      "method": "direct",
+      "query": "187_6686.smt2",
+      "query_sha256": "539e213b8288dbe0520fda5fc6eac90ad3f53881c566bed0857c81a2cf1ac27d"
+    },
+    {
+      "mask": 187,
+      "support": 7477,
+      "method": "direct",
+      "query": "187_7477.smt2",
+      "query_sha256": "cd7c942b2064b206173cd8230fb4e3974983c9cf40f0520e75a39a65506be92b"
+    },
+    {
+      "mask": 187,
+      "support": 7485,
+      "method": "direct",
+      "query": "187_7485.smt2",
+      "query_sha256": "856525aac9581615cae673e2e5595aaead43390dc8267de8da9951d9a85da65f"
+    },
+    {
+      "mask": 187,
+      "support": 7710,
+      "method": "direct",
+      "query": "187_7710.smt2",
+      "query_sha256": "4e136a87a662545253a87ec030eeba145b971daa604210e08e6a991e67eb2543"
+    },
+    {
+      "mask": 187,
+      "support": 13629,
+      "method": "direct",
+      "query": "187_13629.smt2",
+      "query_sha256": "fd2f8e429ccfc4439156f5a6dd756199c85cb5111abfba112bab034ab4912d91"
+    },
+    {
+      "mask": 187,
+      "support": 13878,
+      "method": "direct",
+      "query": "187_13878.smt2",
+      "query_sha256": "d3bcaf336aef8c6e1a9e332485e39228811014bc0266c450cbb6834efdf73a94"
+    },
+    {
+      "mask": 187,
+      "support": 15677,
+      "method": "direct",
+      "query": "187_15677.smt2",
+      "query_sha256": "781c5217c49d40ef7936d87097c276921c0df66969c8a504e7901cef5bfb3734"
+    },
+    {
+      "mask": 187,
+      "support": 21885,
+      "method": "direct",
+      "query": "187_21885.smt2",
+      "query_sha256": "b288651fe93eb8e621a150753c5f8fb36d18a83e100162ba79351f01be4347a1"
+    },
+    {
+      "mask": 187,
+      "support": 22230,
+      "method": "direct",
+      "query": "187_22230.smt2",
+      "query_sha256": "0e1ff2e74d4c981b36c024396d67650299daf2b545242d77bcf3f786e6f48d96"
+    },
+    {
+      "mask": 187,
+      "support": 22485,
+      "method": "direct",
+      "query": "187_22485.smt2",
+      "query_sha256": "6d2c74f1129679c9004aed17027348d963abae098067941ed1f58eac79c04191"
+    },
+    {
+      "mask": 187,
+      "support": 22487,
+      "method": "direct",
+      "query": "187_22487.smt2",
+      "query_sha256": "f6cd6b4a7736ff64a036646e68707e585d718b280c82b1e51d4a90a36572c225"
+    },
+    {
+      "mask": 187,
+      "support": 27499,
+      "method": "direct",
+      "query": "187_27499.smt2",
+      "query_sha256": "71c6dab5d91f2c1496263430490ce8174fe25b26611a22c0d0002241a7d39b88"
+    },
+    {
+      "mask": 187,
+      "support": 32125,
+      "method": "direct",
+      "query": "187_32125.smt2",
+      "query_sha256": "ac61881fb72e1b5a38fb7eb272c5df39d14e027a897b7d71250a1492bb45a10c"
+    },
+    {
+      "mask": 206,
+      "support": 4409,
+      "method": "direct",
+      "query": "206_4409.smt2",
+      "query_sha256": "090325b539eea1b3598d825917edf68d44470f242f41c65d2d043e336b591045"
+    },
+    {
+      "mask": 206,
+      "support": 4411,
+      "method": "direct",
+      "query": "206_4411.smt2",
+      "query_sha256": "1a28aa2cc7e9785e856ac65281d604efa7f176f180d0b6a9ad9e0c698d19c5c1"
+    },
+    {
+      "mask": 206,
+      "support": 4507,
+      "method": "direct",
+      "query": "206_4507.smt2",
+      "query_sha256": "232cec20a91bdb14411892cad6e03dbafc76de593986806930ce3f79175985f8"
+    },
+    {
+      "mask": 206,
+      "support": 4539,
+      "method": "direct",
+      "query": "206_4539.smt2",
+      "query_sha256": "dc4bc138ff5a83f0b96e4b3d1451b5f903911a2c09d847589d241db8e5dd096e"
+    },
+    {
+      "mask": 206,
+      "support": 5399,
+      "method": "direct",
+      "query": "206_5399.smt2",
+      "query_sha256": "7b6178572001cd81151966dbbf120ee2c8b388c4230e4d1369fde10ec348be56"
+    },
+    {
+      "mask": 206,
+      "support": 5431,
+      "method": "direct",
+      "query": "206_5431.smt2",
+      "query_sha256": "43d8ac4d5c0c9e63e084c6f8e1640c65b0164298902040c4dcc475be51821862"
+    },
+    {
+      "mask": 206,
+      "support": 5911,
+      "method": "direct",
+      "query": "206_5911.smt2",
+      "query_sha256": "356851b4900d0c4471ca765442464fe413f4f723bac71f067dea21e9290c0917"
+    },
+    {
+      "mask": 206,
+      "support": 13878,
+      "method": "direct",
+      "query": "206_13878.smt2",
+      "query_sha256": "29e95badccaa91e3fcd12099f4c20c89ae12caf5169f032ac8f86420a2d8a081"
+    },
+    {
+      "mask": 206,
+      "support": 14135,
+      "method": "direct",
+      "query": "206_14135.smt2",
+      "query_sha256": "e7fb01d25c602aed7960c878f8cf31510f0920394a3e658e863dfe59905732d1"
+    },
+    {
+      "mask": 206,
+      "support": 21847,
+      "method": "direct",
+      "query": "206_21847.smt2",
+      "query_sha256": "d0ae9c3a4277a93fb89b24dc1c77cb2717f507df6f6d73502d77678ca152b2c6"
+    },
+    {
+      "mask": 206,
+      "support": 21879,
+      "method": "direct",
+      "query": "206_21879.smt2",
+      "query_sha256": "659bcd69f941a0dd5c77506f73e6e7f6b2f471251c9f9e109997ba9833b2d740"
+    },
+    {
+      "mask": 206,
+      "support": 22359,
+      "method": "direct",
+      "query": "206_22359.smt2",
+      "query_sha256": "df5f2afa763a23000b70246f82aeac73f98587c4420fbf03b02044813d4fd0a1"
+    },
+    {
+      "mask": 206,
+      "support": 26471,
+      "method": "direct",
+      "query": "206_26471.smt2",
+      "query_sha256": "ccdc1b6a30da7986edf7a22b15b994a25e974741b260233ec6f479ed92ab2dee"
+    },
+    {
+      "mask": 206,
+      "support": 30583,
+      "method": "direct",
+      "query": "206_30583.smt2",
+      "query_sha256": "133ed452ec947d27bb31f9c5023efbceb38d0dcf7f8b320ce085b0664721f44c"
+    },
+    {
+      "mask": 393,
+      "support": 5011,
+      "method": "direct",
+      "query": "393_5011.smt2",
+      "query_sha256": "dc56b1559b2f0afdd8ad5e106ebd318a9f5625e353e4bd9f41826c2a5c0d3b64"
+    },
+    {
+      "mask": 393,
+      "support": 6037,
+      "method": "direct",
+      "query": "393_6037.smt2",
+      "query_sha256": "2629b93c45a85c9bc7688e6f18617062ea0505312c62811e6accf833923b1ca3"
+    },
+    {
+      "mask": 393,
+      "support": 6039,
+      "method": "direct",
+      "query": "393_6039.smt2",
+      "query_sha256": "9766292ce1682011475325855230ff5c35956d87b2d845a9e1a80de21611c919"
+    },
+    {
+      "mask": 393,
+      "support": 6457,
+      "method": "direct",
+      "query": "393_6457.smt2",
+      "query_sha256": "32d70b1f6c65ea00c973eeb71fc641be111d8364223ad67274f70fa78279249e"
+    },
+    {
+      "mask": 393,
+      "support": 6686,
+      "method": "direct",
+      "query": "393_6686.smt2",
+      "query_sha256": "2008fe9eec8b64c3356d4f4548e4e758d9830596c1b5eceb079ed9b972bf0526"
+    },
+    {
+      "mask": 393,
+      "support": 7477,
+      "method": "direct",
+      "query": "393_7477.smt2",
+      "query_sha256": "4f8fa41807934d672f22cd77714ed1dec27beaa8133703f4d68e47080bd91d03"
+    },
+    {
+      "mask": 393,
+      "support": 7485,
+      "method": "direct",
+      "query": "393_7485.smt2",
+      "query_sha256": "0c9cb42834c4a9cf4e7df7f0eae6e2a063066673902eb3d75fca8d45ffe87c71"
+    },
+    {
+      "mask": 393,
+      "support": 7710,
+      "method": "direct",
+      "query": "393_7710.smt2",
+      "query_sha256": "bdd1dad790ef51fc21dc5c9fe794e081e0095df2a79051b3622b6991ec8a080d"
+    },
+    {
+      "mask": 393,
+      "support": 13629,
+      "method": "direct",
+      "query": "393_13629.smt2",
+      "query_sha256": "fe2491494d266ee0850f9120472af9aa163fc3a9a24f75f0b311ec7ed10826c9"
+    },
+    {
+      "mask": 393,
+      "support": 13878,
+      "method": "direct",
+      "query": "393_13878.smt2",
+      "query_sha256": "ecf3119e986ca929efaf9830fc2ced5f297b1c22fe154cf5a2ff0b1301124b3a"
+    },
+    {
+      "mask": 393,
+      "support": 15677,
+      "method": "direct",
+      "query": "393_15677.smt2",
+      "query_sha256": "793528a5c1f11df0dc5114679e3dfc5474d7a2d170b55a3f19b48174b815a7e7"
+    },
+    {
+      "mask": 393,
+      "support": 22230,
+      "method": "direct",
+      "query": "393_22230.smt2",
+      "query_sha256": "6fb835be3a8b8b5721d92b3b4bbb15b41fe74d29a2392af09405586237373cfe"
+    },
+    {
+      "mask": 393,
+      "support": 22485,
+      "method": "direct",
+      "query": "393_22485.smt2",
+      "query_sha256": "b36b59cd6a37775b348fe85db1efe2675f91307fdeca4af7fd203c21072323b9"
+    },
+    {
+      "mask": 393,
+      "support": 22487,
+      "method": "direct",
+      "query": "393_22487.smt2",
+      "query_sha256": "15ad106e1f1f74dc58e491b075733b71f2b2dd73bcea3d231558a928a3198e1f"
+    },
+    {
+      "mask": 393,
+      "support": 27499,
+      "method": "direct",
+      "query": "393_27499.smt2",
+      "query_sha256": "afdd5f355faaa8594b6b5b29eb3dcae7e33c30551ca997934c69ca16d09d98ac"
+    },
+    {
+      "mask": 393,
+      "support": 32125,
+      "method": "direct",
+      "query": "393_32125.smt2",
+      "query_sha256": "b6593a61a2e023529ec2f16b20c7e241f097ed83d18b552e352dcf03c2e3391c"
+    },
+    {
+      "mask": 394,
+      "support": 5011,
+      "method": "direct",
+      "query": "394_5011.smt2",
+      "query_sha256": "07de6afefd083d25664bc90aa72021b901d31d3f9e34c2257208b2fad5234f32"
+    },
+    {
+      "mask": 394,
+      "support": 6457,
+      "method": "direct",
+      "query": "394_6457.smt2",
+      "query_sha256": "135952080eee6ca81d4f1f74cfa66db4c9538c7767ac8f9f79cdd49b5d4dc1ae"
+    },
+    {
+      "mask": 394,
+      "support": 6686,
+      "method": "direct",
+      "query": "394_6686.smt2",
+      "query_sha256": "616abc62b359ca3077f9e8694d2387910fbc7503c6bf8580ad1300e7f5630348"
+    },
+    {
+      "mask": 394,
+      "support": 7477,
+      "method": "direct",
+      "query": "394_7477.smt2",
+      "query_sha256": "c08c5cf04cdee53bff3f58881e39dbbe0fc793d892b139e6df447d55122924a6"
+    },
+    {
+      "mask": 394,
+      "support": 7485,
+      "method": "direct",
+      "query": "394_7485.smt2",
+      "query_sha256": "c7d783ca41b96a2494ac6dd492066c7788857d31c76b388de5c1f2a10c7973e2"
+    },
+    {
+      "mask": 394,
+      "support": 7710,
+      "method": "direct",
+      "query": "394_7710.smt2",
+      "query_sha256": "3954a8312ef3a0cbdd45d857cbeef0a3a15bfe4fab3d65423a8a094ac247ac69"
+    },
+    {
+      "mask": 394,
+      "support": 13629,
+      "method": "direct",
+      "query": "394_13629.smt2",
+      "query_sha256": "38510dc8a1bfb5172c1861f1618a94bbca5f55eae6f830630e4dc654a92470d3"
+    },
+    {
+      "mask": 394,
+      "support": 13878,
+      "method": "direct",
+      "query": "394_13878.smt2",
+      "query_sha256": "e42eeb58d8109399baa0291c4c79b7370605db5bcd55f1ab14ef750ab224afe6"
+    },
+    {
+      "mask": 394,
+      "support": 15677,
+      "method": "direct",
+      "query": "394_15677.smt2",
+      "query_sha256": "b0e36cfee13d5a28c815064135d0630b5e33ed56f6d20a3b9e470b508a017539"
+    },
+    {
+      "mask": 394,
+      "support": 22230,
+      "method": "direct",
+      "query": "394_22230.smt2",
+      "query_sha256": "30c34d49cc8016c93de68fce05c7f36c4c9437c8d9836af39c90e642be38cc4a"
+    },
+    {
+      "mask": 394,
+      "support": 22485,
+      "method": "direct",
+      "query": "394_22485.smt2",
+      "query_sha256": "74e70af4e3ce5f689f21a19abb7ae6a470502ecbd2840a9d8862abe642d5b2cf"
+    },
+    {
+      "mask": 394,
+      "support": 22487,
+      "method": "direct",
+      "query": "394_22487.smt2",
+      "query_sha256": "2421230fa3fa03c10ddf405d86bcc29feae008db1334c5b8325366ce1b51cd62"
+    },
+    {
+      "mask": 394,
+      "support": 27499,
+      "method": "direct",
+      "query": "394_27499.smt2",
+      "query_sha256": "8101f59842f82010cf01e385863eb91d4ffd99008121511c723676f20194d21b"
+    },
+    {
+      "mask": 394,
+      "support": 32125,
+      "method": "direct",
+      "query": "394_32125.smt2",
+      "query_sha256": "30eb53e06cd88aa31bf76a42eddcdb98cdf5ecff89cbbb12ed4de15dcc87240a"
+    },
+    {
+      "mask": 409,
+      "support": 6037,
+      "method": "direct",
+      "query": "409_6037.smt2",
+      "query_sha256": "3468af3a68f15ed5df042f67a73e5ac2d9c5a2f81400174d3b1dd9365aa0575a"
+    },
+    {
+      "mask": 409,
+      "support": 6039,
+      "method": "direct",
+      "query": "409_6039.smt2",
+      "query_sha256": "17fa7c00ecfa7984d1463f3615480a9a4cd70e3cbb6f635333da8e564544bca4"
+    },
+    {
+      "mask": 409,
+      "support": 6457,
+      "method": "direct",
+      "query": "409_6457.smt2",
+      "query_sha256": "3acde1efa091fe87e8a487930737b7f37f3fef4e418ba133414bf4745da6d044"
+    },
+    {
+      "mask": 409,
+      "support": 6686,
+      "method": "direct",
+      "query": "409_6686.smt2",
+      "query_sha256": "2164d58520d81d288f0f9a9b90bc248ceaf0a598b6283e56e6454cf51f29e493"
+    },
+    {
+      "mask": 409,
+      "support": 7477,
+      "method": "direct",
+      "query": "409_7477.smt2",
+      "query_sha256": "c956b7ac2fc1481f43cd7ee7f1e1e672b3be3e32d1d9557e0d56911422ad07af"
+    },
+    {
+      "mask": 409,
+      "support": 7485,
+      "method": "direct",
+      "query": "409_7485.smt2",
+      "query_sha256": "795dee58ccb00acb8a76ecc961fb939787ca29f1bf1ee4b202cd6c694e26f160"
+    },
+    {
+      "mask": 409,
+      "support": 7710,
+      "method": "direct",
+      "query": "409_7710.smt2",
+      "query_sha256": "750aee2f92287bc367b8ffe7e694bc145df1911a5c740fb5b090c664fde43a92"
+    },
+    {
+      "mask": 409,
+      "support": 13629,
+      "method": "direct",
+      "query": "409_13629.smt2",
+      "query_sha256": "12386bdebe795441c101b617d25d3419bfd86284b817beddeba8bd5ed682534d"
+    },
+    {
+      "mask": 409,
+      "support": 13878,
+      "method": "direct",
+      "query": "409_13878.smt2",
+      "query_sha256": "ab8e9617179b611183332bc39ecbab33956b5f5f74965066db47ab5491db6ef7"
+    },
+    {
+      "mask": 409,
+      "support": 15677,
+      "method": "direct",
+      "query": "409_15677.smt2",
+      "query_sha256": "8b77c3528dbeefd2471a255c1019b772a30d1910064d4a98b26e42c295308487"
+    },
+    {
+      "mask": 409,
+      "support": 22230,
+      "method": "direct",
+      "query": "409_22230.smt2",
+      "query_sha256": "c69078368fe76801372269ebd745b1e33224721186e7f25aa481b65518db8ca5"
+    },
+    {
+      "mask": 409,
+      "support": 22485,
+      "method": "direct",
+      "query": "409_22485.smt2",
+      "query_sha256": "c5576bbdc1cd21138731977d99477906b3361139f54577431d821f3cf7df021a"
+    },
+    {
+      "mask": 409,
+      "support": 22487,
+      "method": "direct",
+      "query": "409_22487.smt2",
+      "query_sha256": "96918e702b642e51cd0d059851147672b6ee33f7068135377d6f22ebbfac3584"
+    },
+    {
+      "mask": 409,
+      "support": 27499,
+      "method": "direct",
+      "query": "409_27499.smt2",
+      "query_sha256": "2bc3d60c98c8cdee7e61de05fb90c9d86fb20185c5890f794008515b55d957ca"
+    },
+    {
+      "mask": 409,
+      "support": 32125,
+      "method": "direct",
+      "query": "409_32125.smt2",
+      "query_sha256": "6186e640700a04b0b6279fc7352e2e4b69c14404b712f513405d4aaa49e73def"
+    },
+    {
+      "mask": 2457,
+      "support": 5654,
+      "method": "direct",
+      "query": "2457_5654.smt2",
+      "query_sha256": "3bb1d618487232a93bbe66eb1765f82ae715279d6cb2b98680c63d1d51cb3193"
+    },
+    {
+      "mask": 2457,
+      "support": 5766,
+      "method": "direct",
+      "query": "2457_5766.smt2",
+      "query_sha256": "5dc89488de085e323439682b05fb7ebb91d17fb6e73b5633812c784b7d3211d6"
+    },
+    {
+      "mask": 2457,
+      "support": 5778,
+      "method": "direct",
+      "query": "2457_5778.smt2",
+      "query_sha256": "0aff0f479c94199aa8678f3a7a760f5238787e4910d2a4152f69704c0481b9f6"
+    },
+    {
+      "mask": 2457,
+      "support": 5780,
+      "method": "direct",
+      "query": "2457_5780.smt2",
+      "query_sha256": "e7d9e04c098383a08147850a4a09871e1b1c872743220986a109ef1be887030b"
+    },
+    {
+      "mask": 2457,
+      "support": 5782,
+      "method": "direct",
+      "query": "2457_5782.smt2",
+      "query_sha256": "f07b260ac0517b0f6847b7befa1a5e425bd2e1ed2d99146e48e57f40f42e5f1e"
+    },
+    {
+      "mask": 2457,
+      "support": 6039,
+      "method": "direct",
+      "query": "2457_6039.smt2",
+      "query_sha256": "48b1b9a1efc23f1a650908cb8dcedba27112c9ca3146d35650ee2b655c64fbed"
+    },
+    {
+      "mask": 2457,
+      "support": 26985,
+      "method": "direct",
+      "query": "2457_26985.smt2",
+      "query_sha256": "ad86526327975ed8f9eb871980d679f1d3eb611c9ec0555da957390f274d2223"
+    },
+    {
+      "mask": 2457,
+      "support": 27499,
+      "method": "direct",
+      "query": "2457_27499.smt2",
+      "query_sha256": "aa171bdd7f88e634a2807abc70e093c4fa22083a969ed8363013d2682a977641"
+    },
+    {
+      "mask": 4489,
+      "support": 6037,
+      "method": "direct",
+      "query": "4489_6037.smt2",
+      "query_sha256": "d1e976a8b71167ae089a19dc95707b2be5b6fe82df68d92551c64224313cccbc"
+    },
+    {
+      "mask": 4489,
+      "support": 6039,
+      "method": "direct",
+      "query": "4489_6039.smt2",
+      "query_sha256": "d90fd44dca6c10a34d8186423aad016abbc22ec6407b77c0fb4654b9e309f0dd"
+    },
+    {
+      "mask": 4489,
+      "support": 22230,
+      "method": "direct",
+      "query": "4489_22230.smt2",
+      "query_sha256": "60220e05d1ecbaa61a3d6f3b95db295114b8b256b23f3221b2477cca5d04a505"
+    },
+    {
+      "mask": 4489,
+      "support": 22485,
+      "method": "direct",
+      "query": "4489_22485.smt2",
+      "query_sha256": "5194bb6d4cee383b9bd59bacbcfa552aa331af1adc9da5cee4e58385734143a4"
+    },
+    {
+      "mask": 4489,
+      "support": 22487,
+      "method": "direct",
+      "query": "4489_22487.smt2",
+      "query_sha256": "63712bf1cee8e129c823fdd3252a1b20f293db3798524bdeb81f167f42d0d83c"
+    },
+    {
+      "mask": 4489,
+      "support": 27499,
+      "method": "direct",
+      "query": "4489_27499.smt2",
+      "query_sha256": "4aaac093b9a4598f4b99c5b053c729523c0a5a84ff459bf98309ab8d5340fe76"
+    },
+    {
+      "mask": 4489,
+      "support": 32125,
+      "method": "direct",
+      "query": "4489_32125.smt2",
+      "query_sha256": "08241d2a2f35ce6cc89d722f9802e88f8e93186113c3c916400d5ca6c5001083"
+    },
+    {
+      "mask": 4505,
+      "support": 6037,
+      "method": "direct",
+      "query": "4505_6037.smt2",
+      "query_sha256": "da3572b7eafe22c8457be7910998dfe136c10aa4f069bdf7e9c44f76ee868972"
+    },
+    {
+      "mask": 4505,
+      "support": 6039,
+      "method": "direct",
+      "query": "4505_6039.smt2",
+      "query_sha256": "ac390e88eded68377ac516087b8636af09c7633439f239b1c8783597922bf320"
+    },
+    {
+      "mask": 4505,
+      "support": 22230,
+      "method": "direct",
+      "query": "4505_22230.smt2",
+      "query_sha256": "56303801e45e9db83ea8fa84efa3997ddc0ab9f4d8957d2f3b70b2a63af85e9c"
+    },
+    {
+      "mask": 4505,
+      "support": 22485,
+      "method": "direct",
+      "query": "4505_22485.smt2",
+      "query_sha256": "7f47f72fe875faaef4a401cd9234dab2c02282932f2ee11309488315839aeb93"
+    },
+    {
+      "mask": 4505,
+      "support": 22487,
+      "method": "direct",
+      "query": "4505_22487.smt2",
+      "query_sha256": "4d980dcbb2a498808ace2acaf85a63b3820b8f467b52d47a44e5ebbc95c4e193"
+    },
+    {
+      "mask": 4505,
+      "support": 27499,
+      "method": "toric",
+      "query": "4505_27499.smt2",
+      "query_sha256": "813999eb0261d5d9c331854826d5ad4c45a9a3dcfa3ecc280e6dc8f9df85ff20"
+    },
+    {
+      "mask": 4505,
+      "support": 32125,
+      "method": "direct",
+      "query": "4505_32125.smt2",
+      "query_sha256": "0aa771390e8a6b8f31be4c1dfff792e9697da86e1230fb8f6cb26ae4838d22c7"
+    },
+    {
+      "mask": 6153,
+      "support": 4694,
+      "method": "direct",
+      "query": "6153_4694.smt2",
+      "query_sha256": "8cf7f27704d32fe6b30fac053d04960fb90317e55c1f5fa9c46a1fa1be6786b2"
+    },
+    {
+      "mask": 6153,
+      "support": 4702,
+      "method": "direct",
+      "query": "6153_4702.smt2",
+      "query_sha256": "2f943ece31efc31e43e353c1347f7ad29f3bcc62b24d39973494114b57e5bd0b"
+    },
+    {
+      "mask": 6153,
+      "support": 4750,
+      "method": "direct",
+      "query": "6153_4750.smt2",
+      "query_sha256": "13f94b5b9ca4da72ea00a1a2279e37ff6726a3db19f213b2f13c2a90b41bffa1"
+    },
+    {
+      "mask": 6153,
+      "support": 4764,
+      "method": "direct",
+      "query": "6153_4764.smt2",
+      "query_sha256": "daa9d4edc1941af8de41315d131c5b9c2842d88cbed20475e56be8597ad9b147"
+    },
+    {
+      "mask": 6153,
+      "support": 4766,
+      "method": "direct",
+      "query": "6153_4766.smt2",
+      "query_sha256": "31e0eda8ee002154f5a88fedfb44cfb34346325abc6a6ffe67d1dbdc0d237c5b"
+    },
+    {
+      "mask": 6153,
+      "support": 4814,
+      "method": "direct",
+      "query": "6153_4814.smt2",
+      "query_sha256": "1acc2a714e5331ab4c495b54b9ad10c99119226d56dd081d86a4cc88f9720d6b"
+    },
+    {
+      "mask": 6153,
+      "support": 4830,
+      "method": "direct",
+      "query": "6153_4830.smt2",
+      "query_sha256": "1ca4b36206f65f1cb18aeee258e2ffbf005c21830c857aa42bdf20f8af4919c9"
+    },
+    {
+      "mask": 6153,
+      "support": 4955,
+      "method": "direct",
+      "query": "6153_4955.smt2",
+      "query_sha256": "84d7b5c0dc4821f95b4daef050a078031c514638ef3ba3eb88cb5f0a5099c6dd"
+    },
+    {
+      "mask": 6153,
+      "support": 5015,
+      "method": "direct",
+      "query": "6153_5015.smt2",
+      "query_sha256": "2d833fe60cc9c7b506ffd6d784fe4dc8427507e60f35e47b1a917d9e8bfb7a82"
+    },
+    {
+      "mask": 6153,
+      "support": 5525,
+      "method": "direct",
+      "query": "6153_5525.smt2",
+      "query_sha256": "32dafd89d7864ae3c52cfe4bd7a2b1978e2caa4b3d23170dc74e70ae943be2b0"
+    },
+    {
+      "mask": 6153,
+      "support": 6035,
+      "method": "direct",
+      "query": "6153_6035.smt2",
+      "query_sha256": "e3242f043d9c18baada579222df5d337fe0f96f4e6e3c370bca0e43d325f0dec"
+    },
+    {
+      "mask": 6153,
+      "support": 6039,
+      "method": "direct",
+      "query": "6153_6039.smt2",
+      "query_sha256": "7e96b7a32d3ae02e48bf3439b59f13077c059e96653490974d54f29e353f69dd"
+    },
+    {
+      "mask": 6153,
+      "support": 6489,
+      "method": "direct",
+      "query": "6153_6489.smt2",
+      "query_sha256": "b45e6696abd796032c6e1b91531505236cc501f302c82f99d83e2e550de4123a"
+    },
+    {
+      "mask": 6153,
+      "support": 6995,
+      "method": "direct",
+      "query": "6153_6995.smt2",
+      "query_sha256": "a1f11f3f94ebf9baf3270e8c50455753f4905c7496b128d9251c7a2b4a8bc2e7"
+    },
+    {
+      "mask": 6153,
+      "support": 7003,
+      "method": "direct",
+      "query": "6153_7003.smt2",
+      "query_sha256": "a2333e39840f31feb894a96830fc7d6acbabeb0d916ae1652dbadb3ce46ffb3e"
+    },
+    {
+      "mask": 6153,
+      "support": 13179,
+      "method": "direct",
+      "query": "6153_13179.smt2",
+      "query_sha256": "bb0be2a23e7673f439b46bab4377e69b65bab20c2e6ba849f216d125121e5ad4"
+    },
+    {
+      "mask": 6153,
+      "support": 13749,
+      "method": "direct",
+      "query": "6153_13749.smt2",
+      "query_sha256": "b07e6be4fd4f1f935947e1ce67224c4141d98590f71f66eba39d7fe1457ce767"
+    },
+    {
+      "mask": 6153,
+      "support": 14006,
+      "method": "direct",
+      "query": "6153_14006.smt2",
+      "query_sha256": "bbea42fe8bad3dcc2c9497d4e0d0b97563a3ccad3a38a6897445a758479fef7b"
+    },
+    {
+      "mask": 6153,
+      "support": 14259,
+      "method": "direct",
+      "query": "6153_14259.smt2",
+      "query_sha256": "5545a6350900b675f2cdce8adaacad0bb6ba6993ffd75e6b10e140f9696b9b90"
+    },
+    {
+      "mask": 6153,
+      "support": 14263,
+      "method": "direct",
+      "query": "6153_14263.smt2",
+      "query_sha256": "38ed0b503f315af4c554d285f5483fcea68331ec58cff072caf432e88f115fd5"
+    },
+    {
+      "mask": 6153,
+      "support": 22102,
+      "method": "direct",
+      "query": "6153_22102.smt2",
+      "query_sha256": "886ed1a9677ca9687274c1f2dd747b341f2982812d4f5199884a6a0eaee45be2"
+    },
+    {
+      "mask": 6153,
+      "support": 23387,
+      "method": "direct",
+      "query": "6153_23387.smt2",
+      "query_sha256": "57f4a2cbd813dd561cf1a3e30779961b1093b31b86b3419ec6d7bc6dc05d147d"
+    },
+    {
+      "mask": 6153,
+      "support": 27499,
+      "method": "direct",
+      "query": "6153_27499.smt2",
+      "query_sha256": "51a7200197040ab487374230a3a281197800f932a14adb6fcefbbf7a2bc92e96"
+    },
+    {
+      "mask": 6153,
+      "support": 31611,
+      "method": "direct",
+      "query": "6153_31611.smt2",
+      "query_sha256": "231dd2f5521b9f2ddd0d13eab26392b4d96703096e8f7d96a57baa4014a16116"
+    },
+    {
+      "mask": 6169,
+      "support": 5525,
+      "method": "direct",
+      "query": "6169_5525.smt2",
+      "query_sha256": "a9c7b29449c15cb6bfb2144285884b4dd7db429ca85aa2357cf5e52b26dab291"
+    },
+    {
+      "mask": 6169,
+      "support": 6035,
+      "method": "direct",
+      "query": "6169_6035.smt2",
+      "query_sha256": "7e0762613961b212266a59ed9b6d047d25c7b766055ad62d69c69e2efccdd4ac"
+    },
+    {
+      "mask": 6169,
+      "support": 6039,
+      "method": "direct",
+      "query": "6169_6039.smt2",
+      "query_sha256": "f4fa3e780c6c7f37106f1d94b165220c22b367249664c7e9ff19a648b38332e4"
+    },
+    {
+      "mask": 6169,
+      "support": 6489,
+      "method": "direct",
+      "query": "6169_6489.smt2",
+      "query_sha256": "b880ac10f4ceddcb2185c8a6e1668d576570905528d925a7ff0bae2d3a4d81aa"
+    },
+    {
+      "mask": 6169,
+      "support": 6995,
+      "method": "direct",
+      "query": "6169_6995.smt2",
+      "query_sha256": "698fbdcfc51b4f2ea1e89fa90212f5684acc5871b4b8e040f870120e01b67bb8"
+    },
+    {
+      "mask": 6169,
+      "support": 7003,
+      "method": "direct",
+      "query": "6169_7003.smt2",
+      "query_sha256": "760573bccaf444f597a4e36aece6a041698b12a640f1ff751cc5643c1a2adc5a"
+    },
+    {
+      "mask": 6169,
+      "support": 13749,
+      "method": "direct",
+      "query": "6169_13749.smt2",
+      "query_sha256": "11eae88a2d320ae418dd4df844187197680e5d16b9aa6fc2b6ad3138565b089e"
+    },
+    {
+      "mask": 6169,
+      "support": 14006,
+      "method": "direct",
+      "query": "6169_14006.smt2",
+      "query_sha256": "96503c3464a6da7a85c7295940f1961bbb65b7fcfcd812a6f66532338ccca532"
+    },
+    {
+      "mask": 6169,
+      "support": 14259,
+      "method": "direct",
+      "query": "6169_14259.smt2",
+      "query_sha256": "d3c2733f716e89b37449a9ca64ad33a40097f084f98ab69791654a9541253794"
+    },
+    {
+      "mask": 6169,
+      "support": 14263,
+      "method": "direct",
+      "query": "6169_14263.smt2",
+      "query_sha256": "4e4313e839d950e7cbf345199be4ca689301500db118b04f4dc54840a6a6a2a7"
+    },
+    {
+      "mask": 6169,
+      "support": 22102,
+      "method": "direct",
+      "query": "6169_22102.smt2",
+      "query_sha256": "b810536822f899934365abf8f1ea9671c0873155ac2420ae892031427f1857e8"
+    },
+    {
+      "mask": 6169,
+      "support": 23387,
+      "method": "direct",
+      "query": "6169_23387.smt2",
+      "query_sha256": "4d6d63af6356fb3b730f3271af1272aa407b601d0c9653bc3817d55507354179"
+    },
+    {
+      "mask": 6169,
+      "support": 27499,
+      "method": "direct",
+      "query": "6169_27499.smt2",
+      "query_sha256": "1ada3dac9c0f8dcbd498db6fb2ba7f6b4c57c8c71a2d10f86c9ea2237864e28e"
+    },
+    {
+      "mask": 6169,
+      "support": 31611,
+      "method": "direct",
+      "query": "6169_31611.smt2",
+      "query_sha256": "8ff71a0d09de1a54d21f0b309ecd644854efbbe3de34cce89ab564224e639171"
+    },
+    {
+      "mask": 6409,
+      "support": 4694,
+      "method": "direct",
+      "query": "6409_4694.smt2",
+      "query_sha256": "a52ca50a93e660b359b3cbdc408d8d5deb6e44adf00109bb1ecab6d7ea966b4b"
+    },
+    {
+      "mask": 6409,
+      "support": 4702,
+      "method": "direct",
+      "query": "6409_4702.smt2",
+      "query_sha256": "bcb8722eec17fdeeeab4132e7eb8a707bdae5bbfaea46403177faf3f4345a74a"
+    },
+    {
+      "mask": 6409,
+      "support": 4750,
+      "method": "direct",
+      "query": "6409_4750.smt2",
+      "query_sha256": "e82ef2b25a244d22fbd2896b7ad9b545427271dc1e509537221b0618fd468294"
+    },
+    {
+      "mask": 6409,
+      "support": 4764,
+      "method": "direct",
+      "query": "6409_4764.smt2",
+      "query_sha256": "bfbe3e6b89a4b05700b44af30f08a2017acb65c9720c5fd1c14b7a78a61109c5"
+    },
+    {
+      "mask": 6409,
+      "support": 4766,
+      "method": "direct",
+      "query": "6409_4766.smt2",
+      "query_sha256": "78af93c0115fecb6aa5531eaa640aebe69773e175052d35859e202070c08a472"
+    },
+    {
+      "mask": 6409,
+      "support": 4814,
+      "method": "direct",
+      "query": "6409_4814.smt2",
+      "query_sha256": "2072302697645ed7a34e5cf153284b7cb79f4087ba1ca17e584d3c64ad6d38ce"
+    },
+    {
+      "mask": 6409,
+      "support": 4830,
+      "method": "direct",
+      "query": "6409_4830.smt2",
+      "query_sha256": "9800097fbc09c7a4e23fa8bf13e4e6009916949f6722579a4fe3cab3fd973974"
+    },
+    {
+      "mask": 6409,
+      "support": 4955,
+      "method": "direct",
+      "query": "6409_4955.smt2",
+      "query_sha256": "82002dc727bd32dfff773e3fbd6aeea49e7dff430e4084fbfaf900c27b073fc0"
+    },
+    {
+      "mask": 6409,
+      "support": 5015,
+      "method": "direct",
+      "query": "6409_5015.smt2",
+      "query_sha256": "7e8637f2dde7c014ddbe8fda2ec0979856ad1a3e61ed405d92cec9ccd174073c"
+    },
+    {
+      "mask": 6409,
+      "support": 6035,
+      "method": "direct",
+      "query": "6409_6035.smt2",
+      "query_sha256": "3de39f69cafac9436926b30df8b43911b27583a1724c2d8c789814377fe8976f"
+    },
+    {
+      "mask": 6409,
+      "support": 6039,
+      "method": "direct",
+      "query": "6409_6039.smt2",
+      "query_sha256": "e00a5c70d4f15e0a2c3a2ac474af59e749924d6620ac80d3d6fc9f486c6415b5"
+    },
+    {
+      "mask": 6409,
+      "support": 6489,
+      "method": "direct",
+      "query": "6409_6489.smt2",
+      "query_sha256": "bf20f10fa57456cd47f7327aba81f2bf98876a8bf5f1517d395154edd9c4c1a4"
+    },
+    {
+      "mask": 6409,
+      "support": 6995,
+      "method": "direct",
+      "query": "6409_6995.smt2",
+      "query_sha256": "252bf8ebf84633b9ad2256545351b6dc4e9c1db8b057b2209b71aca9dba807d5"
+    },
+    {
+      "mask": 6409,
+      "support": 7003,
+      "method": "direct",
+      "query": "6409_7003.smt2",
+      "query_sha256": "4c36b6945b2386283a174577c1aaae0f330bd1c4ea5935a77380072ebe8b392e"
+    },
+    {
+      "mask": 6409,
+      "support": 13179,
+      "method": "direct",
+      "query": "6409_13179.smt2",
+      "query_sha256": "8ef0a102a16a21ac78f2249d07b4c76e993420fdc2e8fdcdf86ba4f60e43a3a5"
+    },
+    {
+      "mask": 6409,
+      "support": 13749,
+      "method": "direct",
+      "query": "6409_13749.smt2",
+      "query_sha256": "ed9799a0613821384b7ed5be2aa5f6c71d0a37ef904079fda40d4b793bb2af13"
+    },
+    {
+      "mask": 6409,
+      "support": 14006,
+      "method": "direct",
+      "query": "6409_14006.smt2",
+      "query_sha256": "0be5dc49016d45a52e2619ff8579ba12a6eee5cc61e1a89ad7ae9010be24bd7f"
+    },
+    {
+      "mask": 6409,
+      "support": 14259,
+      "method": "direct",
+      "query": "6409_14259.smt2",
+      "query_sha256": "5e76802a1a6f76cc4cec6927528dd811df9a0db4e171c211cd2c0ee03abff6ab"
+    },
+    {
+      "mask": 6409,
+      "support": 14263,
+      "method": "direct",
+      "query": "6409_14263.smt2",
+      "query_sha256": "797f85c2dbb77eaf6e2bdf7b393923fa774e087ab131e1a2961d342df5e9a7a9"
+    },
+    {
+      "mask": 6409,
+      "support": 22102,
+      "method": "direct",
+      "query": "6409_22102.smt2",
+      "query_sha256": "1372ef35d4437e4f865e067bbfbca2851562d6706d9bf5251084f24c9330fba1"
+    },
+    {
+      "mask": 6409,
+      "support": 23387,
+      "method": "direct",
+      "query": "6409_23387.smt2",
+      "query_sha256": "1bc7156c37506cea86c29c6f1809e297e57ba1046cfa1dc00568ece8d5e2ee47"
+    },
+    {
+      "mask": 6409,
+      "support": 27499,
+      "method": "toric",
+      "query": "6409_27499.smt2",
+      "query_sha256": "5e6277073259f0797693ec47b718f96a950400ae2751158bdd3d007d20bdba79"
+    },
+    {
+      "mask": 6409,
+      "support": 31611,
+      "method": "direct",
+      "query": "6409_31611.smt2",
+      "query_sha256": "3c82c59a936d2af9d96d689fc7ab2bc9a140a8f5951ddf19b4d09b3546514d72"
+    },
+    {
+      "mask": 6424,
+      "support": 6035,
+      "method": "direct",
+      "query": "6424_6035.smt2",
+      "query_sha256": "c8188571d9c4a37399eead1a053acba97c1b07a59c0ea3b614e26601c4d028c2"
+    },
+    {
+      "mask": 6424,
+      "support": 6039,
+      "method": "direct",
+      "query": "6424_6039.smt2",
+      "query_sha256": "03938636f7bb5ce9a19d87e539be991a323bbc3bc3dac3e2b30a0f08c690259d"
+    },
+    {
+      "mask": 6424,
+      "support": 6489,
+      "method": "direct",
+      "query": "6424_6489.smt2",
+      "query_sha256": "ecafb142f660f82cd9007dc965b8409cf523c944473ee0c8ebb2d8013b5384ea"
+    },
+    {
+      "mask": 6424,
+      "support": 6995,
+      "method": "direct",
+      "query": "6424_6995.smt2",
+      "query_sha256": "5acc856e007ec6aa9b198d3c2e342d1e7523f6a70aab814e5ac865e7b02579e7"
+    },
+    {
+      "mask": 6424,
+      "support": 7003,
+      "method": "direct",
+      "query": "6424_7003.smt2",
+      "query_sha256": "e97859147c9579887bfae61898c2adc45431280ab93f2d2419d31d573985fec4"
+    },
+    {
+      "mask": 6424,
+      "support": 13749,
+      "method": "direct",
+      "query": "6424_13749.smt2",
+      "query_sha256": "24b63fe505a97270808e86c916d773c3b156cfb8e5c09d3b84320fc08f346d50"
+    },
+    {
+      "mask": 6424,
+      "support": 14006,
+      "method": "direct",
+      "query": "6424_14006.smt2",
+      "query_sha256": "0a1b64002d23129efbcd96fbb9b6c23cc40ad783e6942d6fc09595d268c0d4b9"
+    },
+    {
+      "mask": 6424,
+      "support": 14259,
+      "method": "direct",
+      "query": "6424_14259.smt2",
+      "query_sha256": "f9858e14d42a3eec1c8fbdf5857660e16f52b7e5fbd125e4452ca4b524128d44"
+    },
+    {
+      "mask": 6424,
+      "support": 14263,
+      "method": "direct",
+      "query": "6424_14263.smt2",
+      "query_sha256": "de9e0fcfc908aa724bc1c0dc4512864494f9dea41fa5687712871f4ae5091a68"
+    },
+    {
+      "mask": 6424,
+      "support": 22102,
+      "method": "direct",
+      "query": "6424_22102.smt2",
+      "query_sha256": "c1d6d08208949d0db2b022bed0c53b90670623159a3a101e7a22a1ad897ffff6"
+    },
+    {
+      "mask": 6424,
+      "support": 23387,
+      "method": "direct",
+      "query": "6424_23387.smt2",
+      "query_sha256": "13f9073e10615092941063e14157d06e1c465fbbd62aa7213f15b3c2a7f4307f"
+    },
+    {
+      "mask": 6424,
+      "support": 27499,
+      "method": "direct",
+      "query": "6424_27499.smt2",
+      "query_sha256": "1fec144e51c792718b2eb13adf158c1d087f24785936decbb55e9f93cfc99170"
+    },
+    {
+      "mask": 6424,
+      "support": 31611,
+      "method": "direct",
+      "query": "6424_31611.smt2",
+      "query_sha256": "90419c24c86fad98d3699205279bba9aca0e7d883b5699d365760f8f1a67822e"
+    },
+    {
+      "mask": 6425,
+      "support": 6035,
+      "method": "direct",
+      "query": "6425_6035.smt2",
+      "query_sha256": "287fe22c0e4fb09437f7e1120778c29ec3d1a1405a0f10c37b55f5650b2f8f7b"
+    },
+    {
+      "mask": 6425,
+      "support": 6039,
+      "method": "direct",
+      "query": "6425_6039.smt2",
+      "query_sha256": "b4b6255526460077783cbbe734741ea63ffa85d6495018bc28fdc95e2b490604"
+    },
+    {
+      "mask": 6425,
+      "support": 6489,
+      "method": "direct",
+      "query": "6425_6489.smt2",
+      "query_sha256": "203aca45e565013dddccb298878e369a3a41c5d3199ba298b7a7691959e12ed8"
+    },
+    {
+      "mask": 6425,
+      "support": 6995,
+      "method": "direct",
+      "query": "6425_6995.smt2",
+      "query_sha256": "ed7dbe05d4f62809a497644d02f60ba3e4cec028bc740e4956f3cda95919d901"
+    },
+    {
+      "mask": 6425,
+      "support": 7003,
+      "method": "direct",
+      "query": "6425_7003.smt2",
+      "query_sha256": "b0db85a99ca10883dec0f5f37f0774f02aa194e75d27b17dbc6f245e0aec9548"
+    },
+    {
+      "mask": 6425,
+      "support": 13749,
+      "method": "direct",
+      "query": "6425_13749.smt2",
+      "query_sha256": "13b1ba132f7b931153454a17b1a6caa53ed28bb808a06bbb588a9018f5e40fb0"
+    },
+    {
+      "mask": 6425,
+      "support": 14006,
+      "method": "direct",
+      "query": "6425_14006.smt2",
+      "query_sha256": "29a6368d3c26eb6901779ea8839abccb79d482d76b968f5365bb005f458abfa6"
+    },
+    {
+      "mask": 6425,
+      "support": 14259,
+      "method": "direct",
+      "query": "6425_14259.smt2",
+      "query_sha256": "3b63d8ee666192c59eecc9dc4ab604ad2d2f2cf6363d692d4e69f038794b32ea"
+    },
+    {
+      "mask": 6425,
+      "support": 14263,
+      "method": "direct",
+      "query": "6425_14263.smt2",
+      "query_sha256": "be6f018f560d2f712b1c6c689be60643c6ec9eb1d8b54fd8a7fd036cc032a815"
+    },
+    {
+      "mask": 6425,
+      "support": 22102,
+      "method": "direct",
+      "query": "6425_22102.smt2",
+      "query_sha256": "b3c0e5078653fb18da5373ae392bd351b47fe075ebe01ddfd1b36f9b13c5c05a"
+    },
+    {
+      "mask": 6425,
+      "support": 23387,
+      "method": "direct",
+      "query": "6425_23387.smt2",
+      "query_sha256": "860356efae599a174d816f00901389354c0df9a3a0d9898c8b9eecc055f0c10e"
+    },
+    {
+      "mask": 6425,
+      "support": 27499,
+      "method": "direct",
+      "query": "6425_27499.smt2",
+      "query_sha256": "b4aff7c8ddfd6e3a4ed311c42f5ec48d6b77a03863304294f02c2c333d8432cb"
+    },
+    {
+      "mask": 6425,
+      "support": 31611,
+      "method": "direct",
+      "query": "6425_31611.smt2",
+      "query_sha256": "7bb6038d49bd354786ab1d5c92dc08333994fbcda9f184aada94c15302949f97"
+    },
+    {
+      "mask": 6553,
+      "support": 5766,
+      "method": "direct",
+      "query": "6553_5766.smt2",
+      "query_sha256": "d6fa5c68249334fa95c4940d4fc324de1b4e39a3ff65f881b7bfe9a408aa4308"
+    },
+    {
+      "mask": 6553,
+      "support": 5778,
+      "method": "direct",
+      "query": "6553_5778.smt2",
+      "query_sha256": "b8930d3488ca63bd1089aa5f5493ede07d6da313ddd17dd6703bd4b134412b27"
+    },
+    {
+      "mask": 6553,
+      "support": 5780,
+      "method": "direct",
+      "query": "6553_5780.smt2",
+      "query_sha256": "300a717c3876dbe02fd10d484dbf9338540d46a9b4c87463cd8fba6cbe9d3268"
+    },
+    {
+      "mask": 6553,
+      "support": 5782,
+      "method": "direct",
+      "query": "6553_5782.smt2",
+      "query_sha256": "f8d58259b8127432c94ed48c342f2dac1cb5b27ea0c9e0395e02ae9cc6a4ef2c"
+    },
+    {
+      "mask": 6553,
+      "support": 6039,
+      "method": "direct",
+      "query": "6553_6039.smt2",
+      "query_sha256": "6c6818ca491ad11dae5d4ea36b006e8b0c6a26e5b607a42f5c65a60dc0c2a4ee"
+    },
+    {
+      "mask": 6553,
+      "support": 26985,
+      "method": "direct",
+      "query": "6553_26985.smt2",
+      "query_sha256": "b5de96d764862cf5ea79000c1b6624b07999e8d04ec066832f63e00583b22687"
+    },
+    {
+      "mask": 6553,
+      "support": 27499,
+      "method": "toric",
+      "query": "6553_27499.smt2",
+      "query_sha256": "aac4575bbe3724ef0c95e860e5f7d332d7e3d5b73da90ac6c3d477958ac2b049"
+    },
+    {
+      "mask": 6925,
+      "support": 4955,
+      "method": "direct",
+      "query": "6925_4955.smt2",
+      "query_sha256": "05df8c75ef0ce384af1ca5e164e287537b578ee0049d90c267aafc6e63af7881"
+    },
+    {
+      "mask": 6925,
+      "support": 6489,
+      "method": "direct",
+      "query": "6925_6489.smt2",
+      "query_sha256": "b73420b831512a35c9e3dc780d1dd9e944b3ed21eb20e40a9c262ec94d727f1b"
+    },
+    {
+      "mask": 6925,
+      "support": 6995,
+      "method": "direct",
+      "query": "6925_6995.smt2",
+      "query_sha256": "6e85d43f853e1c0cd43d0a9238aec96f8e28ff441f2241fcdcf6e79f89a4825c"
+    },
+    {
+      "mask": 6925,
+      "support": 7003,
+      "method": "direct",
+      "query": "6925_7003.smt2",
+      "query_sha256": "67a50607c1a91d81311a55c6c20b85427888eaddfaa1bfb62923a9a33d7c4d4b"
+    },
+    {
+      "mask": 6925,
+      "support": 13179,
+      "method": "direct",
+      "query": "6925_13179.smt2",
+      "query_sha256": "b72734c2e6574a1c9642b33ee586ad65d79290b31a3226b1ff88a186a1cda97c"
+    },
+    {
+      "mask": 6925,
+      "support": 13749,
+      "method": "direct",
+      "query": "6925_13749.smt2",
+      "query_sha256": "1eccd41167815e6c265b1b774c4efdd2a8a5df8becde44da6ed8fb912612f0d7"
+    },
+    {
+      "mask": 6925,
+      "support": 14006,
+      "method": "direct",
+      "query": "6925_14006.smt2",
+      "query_sha256": "a14f7d0655a75e37686d3b2cf32862cd26e790b9dfb21f007ea2566acc76051d"
+    },
+    {
+      "mask": 6925,
+      "support": 14259,
+      "method": "direct",
+      "query": "6925_14259.smt2",
+      "query_sha256": "6746efe4e4339a0ef202bc9dc8e2dce6412b952a56cec002f5f8e54a13b0faf9"
+    },
+    {
+      "mask": 6925,
+      "support": 14263,
+      "method": "direct",
+      "query": "6925_14263.smt2",
+      "query_sha256": "de24451f497604ba6b0669f7786b42bc90eb9021c534c91f4c53f0f3e055847b"
+    },
+    {
+      "mask": 6925,
+      "support": 22102,
+      "method": "direct",
+      "query": "6925_22102.smt2",
+      "query_sha256": "c4fa60d0f7b79750a0af1a00b1ce7c1ff27c96589024e5520b488d0fec093d83"
+    },
+    {
+      "mask": 6925,
+      "support": 23387,
+      "method": "direct",
+      "query": "6925_23387.smt2",
+      "query_sha256": "246367189cb32a10d56ed07a38ba488b7ff1e147593c4188bcba36f401fbdcf5"
+    },
+    {
+      "mask": 6925,
+      "support": 27499,
+      "method": "direct",
+      "query": "6925_27499.smt2",
+      "query_sha256": "8fbfa1b365e8b386329ab290595e3b236331779a74d2616b3314cee768fa089f"
+    },
+    {
+      "mask": 6925,
+      "support": 31611,
+      "method": "direct",
+      "query": "6925_31611.smt2",
+      "query_sha256": "8592f14680f0165692a1a97e4c48fb2049b33057c896b08ae797c12b811affa7"
+    },
+    {
+      "mask": 12427,
+      "support": 21885,
+      "method": "direct",
+      "query": "12427_21885.smt2",
+      "query_sha256": "c496d5d2256ceb47ce7012c6219c43fe52d6d1f4ed6be8a23c75a5a5cc13c760"
+    },
+    {
+      "mask": 12427,
+      "support": 22230,
+      "method": "direct",
+      "query": "12427_22230.smt2",
+      "query_sha256": "5d8f6c97dc4470f7d6152bff43c5174b8d34a88ba62d58ca84ef6f7a08e1af6d"
+    },
+    {
+      "mask": 12427,
+      "support": 22485,
+      "method": "direct",
+      "query": "12427_22485.smt2",
+      "query_sha256": "8deb6fc49ba9d9cc8b8a7666253e503f1dad5a1eb5df649b97782d1586ed7d2e"
+    },
+    {
+      "mask": 12427,
+      "support": 22487,
+      "method": "direct",
+      "query": "12427_22487.smt2",
+      "query_sha256": "62d2df89e2c00a64a44d8a8ef4e675c6391f7a9be9ed1a0a5cd05b3d8360dcc3"
+    },
+    {
+      "mask": 12427,
+      "support": 27499,
+      "method": "direct",
+      "query": "12427_27499.smt2",
+      "query_sha256": "770f0f6205e65ce6a6b608e85bd8ee1f3081cbb910129d227654391afe29d181"
+    },
+    {
+      "mask": 12427,
+      "support": 32125,
+      "method": "direct",
+      "query": "12427_32125.smt2",
+      "query_sha256": "256f32f255f5041f8438a9488faff285e05ff6d7264d55731bda606e05ce9a66"
+    },
+    {
+      "mask": 12475,
+      "support": 21885,
+      "method": "direct",
+      "query": "12475_21885.smt2",
+      "query_sha256": "f5ae4a369667a567de4d5d36b090ff085f15fa6ef95542d9184bf48e72c1138b"
+    },
+    {
+      "mask": 12475,
+      "support": 22230,
+      "method": "direct",
+      "query": "12475_22230.smt2",
+      "query_sha256": "3bf9105b72917dbf9a6378883d90895ba11a2ecdb1e1dcbe807f8a89e654dffe"
+    },
+    {
+      "mask": 12475,
+      "support": 22485,
+      "method": "direct",
+      "query": "12475_22485.smt2",
+      "query_sha256": "6130343a5d21ca75f04b5274cfc9a39fbb6caf9d907293036048a763b7306403"
+    },
+    {
+      "mask": 12475,
+      "support": 22487,
+      "method": "direct",
+      "query": "12475_22487.smt2",
+      "query_sha256": "f5082cee02345e9112f0f20a884a63e7de620ecca89dc51720a3beac17a3ea93"
+    },
+    {
+      "mask": 12475,
+      "support": 27499,
+      "method": "direct",
+      "query": "12475_27499.smt2",
+      "query_sha256": "1ea668a49c0d11b36edbfb3ab6b20a058889351d3785f91d67f03414c3842bb3"
+    },
+    {
+      "mask": 12475,
+      "support": 32125,
+      "method": "direct",
+      "query": "12475_32125.smt2",
+      "query_sha256": "500ee9385b79dfaa43bdf092bb07e35f7ac75c4294ef45981cb9ca8f386fbfeb"
+    },
+    {
+      "mask": 12683,
+      "support": 22230,
+      "method": "direct",
+      "query": "12683_22230.smt2",
+      "query_sha256": "2c9908d0c3ecd4272284440a97712bf63a8f121596315cf9f02e6eb0b28017ff"
+    },
+    {
+      "mask": 12683,
+      "support": 22485,
+      "method": "direct",
+      "query": "12683_22485.smt2",
+      "query_sha256": "e0c4ff874edfa6eec7af999a2e33fc2d42e27e8916748b28729fb1038bb24325"
+    },
+    {
+      "mask": 12683,
+      "support": 22487,
+      "method": "direct",
+      "query": "12683_22487.smt2",
+      "query_sha256": "eaaf8b3fba1e714edb07bc8e1c90e2dd80e8c035069037f253d2f82405ad95b7"
+    },
+    {
+      "mask": 12683,
+      "support": 27499,
+      "method": "direct",
+      "query": "12683_27499.smt2",
+      "query_sha256": "87bfc3d9fb4a14d18cb96895a92dd6c1b3f9da169d66cce40855dc31023e9b47"
+    },
+    {
+      "mask": 12683,
+      "support": 32125,
+      "method": "direct",
+      "query": "12683_32125.smt2",
+      "query_sha256": "9015bf618306d814893474c8795379c432181776ee6faea184dc063493dd8fd3"
+    },
+    {
+      "mask": 13071,
+      "support": 4951,
+      "method": "direct",
+      "query": "13071_4951.smt2",
+      "query_sha256": "6444d76a07135652e59816b79246da6267e6f87fd90534b2a4f3d1483bcfb99b"
+    },
+    {
+      "mask": 13071,
+      "support": 4953,
+      "method": "direct",
+      "query": "13071_4953.smt2",
+      "query_sha256": "d39b37c993b74641d69bd8d4de14a897dc1194e5fbd1f39492c32fa8b11ac7ba"
+    },
+    {
+      "mask": 13071,
+      "support": 4955,
+      "method": "direct",
+      "query": "13071_4955.smt2",
+      "query_sha256": "9b10be77e0c7ecb5b41651c952e829d1df1cfe369da016441e77b8bdd44d5f30"
+    },
+    {
+      "mask": 13071,
+      "support": 4957,
+      "method": "direct",
+      "query": "13071_4957.smt2",
+      "query_sha256": "72608001ab1b48d8bc836fae7a9a185be51a9c6603fb83fddc9a20c8190c5180"
+    },
+    {
+      "mask": 13071,
+      "support": 4959,
+      "method": "direct",
+      "query": "13071_4959.smt2",
+      "query_sha256": "00ccd96ebbb07ec88e1a716e682a2f45cbf69938f312824d02ed4e57b9b37a3c"
+    },
+    {
+      "mask": 13071,
+      "support": 13166,
+      "method": "direct",
+      "query": "13071_13166.smt2",
+      "query_sha256": "7d364c96706472c7aaa31a5546a399f08cebd84fc4ce10c5bdc873f292bb5b77"
+    },
+    {
+      "mask": 13071,
+      "support": 13175,
+      "method": "direct",
+      "query": "13071_13175.smt2",
+      "query_sha256": "cea01c17db90a54165ebb71777c66415efa0ea2dd2d59de4a5f6d4a10b72fdd4"
+    },
+    {
+      "mask": 13071,
+      "support": 13179,
+      "method": "direct",
+      "query": "13071_13179.smt2",
+      "query_sha256": "e049a6eb8c3257fb655426fb2bb2231b5bf5ff2d4eb800e6c5906853c1e3d7db"
+    },
+    {
+      "mask": 13071,
+      "support": 13183,
+      "method": "direct",
+      "query": "13071_13183.smt2",
+      "query_sha256": "f9154dfb808dd6e8c0c6c760dd9defceb6e5c65689ccfe92aac179b83587a12b"
+    },
+    {
+      "mask": 13071,
+      "support": 22110,
+      "method": "direct",
+      "query": "13071_22110.smt2",
+      "query_sha256": "70d08c6202cc6d4377e9996e9a2df71c03a19f31a5fb81156439583a55459079"
+    },
+    {
+      "mask": 13071,
+      "support": 22359,
+      "method": "direct",
+      "query": "13071_22359.smt2",
+      "query_sha256": "73a18220374bb388d9d3cac6e32328da5aedaa71f787012578f81f014cace2be"
+    },
+    {
+      "mask": 13071,
+      "support": 22365,
+      "method": "direct",
+      "query": "13071_22365.smt2",
+      "query_sha256": "4f056a30c5c97c02fd7a66e8737c635eab31b0e82cb3f803aaf7b0b7bf5f4016"
+    },
+    {
+      "mask": 13071,
+      "support": 22367,
+      "method": "direct",
+      "query": "13071_22367.smt2",
+      "query_sha256": "9d72155c8803c1f3bece111a2e93e53af3b6029d72e9c688da865dfb21aa291d"
+    },
+    {
+      "mask": 13071,
+      "support": 26215,
+      "method": "direct",
+      "query": "13071_26215.smt2",
+      "query_sha256": "8f1f2f3a26a3efb2de9e64870a741a372a43861d101c5642c91133b5ca70bd8b"
+    },
+    {
+      "mask": 13071,
+      "support": 26223,
+      "method": "direct",
+      "query": "13071_26223.smt2",
+      "query_sha256": "d7c92e1ad7d160065469f45f0ef56a6ddd5db49ad17b33b4ae12fdb6ea6f6eab"
+    },
+    {
+      "mask": 13071,
+      "support": 26231,
+      "method": "direct",
+      "query": "13071_26231.smt2",
+      "query_sha256": "970f59fe93601e71ddc9dad635140a1a7e6f76e4b812db0d09d3fa6837ca7773"
+    },
+    {
+      "mask": 13071,
+      "support": 26238,
+      "method": "direct",
+      "query": "13071_26238.smt2",
+      "query_sha256": "c2cec2ff8982f53e5b55734cca49af53a4a2a6acbd17acd472f27356a069d1ce"
+    },
+    {
+      "mask": 13071,
+      "support": 26239,
+      "method": "direct",
+      "query": "13071_26239.smt2",
+      "query_sha256": "3de2e2d4a12e7c4b3d5dcf029ef951a1cd9be1101513044cb82768d8a2105701"
+    },
+    {
+      "mask": 13071,
+      "support": 26471,
+      "method": "direct",
+      "query": "13071_26471.smt2",
+      "query_sha256": "56a0d11326a91fad30764eaffbc2a0f87804f9789224accdd0e3394108c7544a"
+    },
+    {
+      "mask": 13071,
+      "support": 26478,
+      "method": "direct",
+      "query": "13071_26478.smt2",
+      "query_sha256": "dddca232392a98d4f2c4f3ffa2b89debc20adc4aeae6ce483e8828d30f7e2ebc"
+    },
+    {
+      "mask": 13071,
+      "support": 26479,
+      "method": "direct",
+      "query": "13071_26479.smt2",
+      "query_sha256": "948dbd79405ea21882f883d60f11b5fe7cf5a15a18063ed4bc5fe5f87568b692"
+    },
+    {
+      "mask": 13071,
+      "support": 26598,
+      "method": "direct",
+      "query": "13071_26598.smt2",
+      "query_sha256": "713ebd51b7549262e4cea8fc199aa8eb2cc2454484e568df0031909028c0c3e5"
+    },
+    {
+      "mask": 13071,
+      "support": 26599,
+      "method": "direct",
+      "query": "13071_26599.smt2",
+      "query_sha256": "159f3948ad0598b15e65e4ddb8006c85c54e5c2001d1ecf4422595dc7000048f"
+    },
+    {
+      "mask": 13071,
+      "support": 26606,
+      "method": "direct",
+      "query": "13071_26606.smt2",
+      "query_sha256": "48533751b0447ed51a01cf1c24c3e2da7fb55a248a209c8dba5b6d230463d500"
+    },
+    {
+      "mask": 13071,
+      "support": 26607,
+      "method": "direct",
+      "query": "13071_26607.smt2",
+      "query_sha256": "f5789a2cd7e564ad5e6d6b895d48da348042a39a137bac4d1da1e3c8c094c3ec"
+    },
+    {
+      "mask": 13071,
+      "support": 30583,
+      "method": "direct",
+      "query": "13071_30583.smt2",
+      "query_sha256": "f48ae10bbfb15728ca2658fdea3d78d0a34fa5c639b6080338b6d040d96ea543"
+    },
+    {
+      "mask": 13071,
+      "support": 30591,
+      "method": "direct",
+      "query": "13071_30591.smt2",
+      "query_sha256": "d322c61dd6f2115b7f2452cb5986cd23efbd11da5db58b3767259e193e7345c1"
+    },
+    {
+      "mask": 19008,
+      "support": 1393,
+      "method": "direct",
+      "query": "19008_1393.smt2",
+      "query_sha256": "b7fdc309a6bcb25bf26dd39876283830128c201791bdd180e7246bcb0c4a636e"
+    },
+    {
+      "mask": 19008,
+      "support": 1397,
+      "method": "direct",
+      "query": "19008_1397.smt2",
+      "query_sha256": "a00cdb7d51be6c4644598f82a6ff9973c6a98d8503cbd6d4ba0624d91d95f0ed"
+    },
+    {
+      "mask": 19008,
+      "support": 1521,
+      "method": "direct",
+      "query": "19008_1521.smt2",
+      "query_sha256": "96d960f42f68eb619b9b1266ffdfaa7455b6a342a70eba441ccbd4575a1b8ab4"
+    },
+    {
+      "mask": 19008,
+      "support": 1525,
+      "method": "direct",
+      "query": "19008_1525.smt2",
+      "query_sha256": "2b2f28b02bfc163fdbe303a37865f1d94a0b630b62a78c3b0601224878ef432a"
+    },
+    {
+      "mask": 19008,
+      "support": 1875,
+      "method": "direct",
+      "query": "19008_1875.smt2",
+      "query_sha256": "e978438a23da84e9bb752527a82f18bee2bf942ba26fc82214414f84cfc8fb9a"
+    },
+    {
+      "mask": 19008,
+      "support": 1879,
+      "method": "direct",
+      "query": "19008_1879.smt2",
+      "query_sha256": "7addda741b379912341973aeb38984735e42a204a815773496d1dc5b2b4af3ec"
+    },
+    {
+      "mask": 19008,
+      "support": 3935,
+      "method": "direct",
+      "query": "19008_3935.smt2",
+      "query_sha256": "fec51c0cd6ee393c99b60fc8f49d2f6e81248509a7247354c97b662351c07556"
+    },
+    {
+      "mask": 19008,
+      "support": 5955,
+      "method": "direct",
+      "query": "19008_5955.smt2",
+      "query_sha256": "7af4c2f0dabd5e4d12733e6c9db7b97dcf8260c20a71d8473e8465adba818bdb"
+    },
+    {
+      "mask": 19008,
+      "support": 5959,
+      "method": "direct",
+      "query": "19008_5959.smt2",
+      "query_sha256": "eacacd3dc05447eb86fe516f50e606e86344b4f4d0c7936294e5826847e1b820"
+    },
+    {
+      "mask": 19008,
+      "support": 5971,
+      "method": "direct",
+      "query": "19008_5971.smt2",
+      "query_sha256": "df29f61e3b2fec60888735d79f1b99fe1bdd2eaea449a2605808ca88f06e5c87"
+    },
+    {
+      "mask": 19008,
+      "support": 5975,
+      "method": "direct",
+      "query": "19008_5975.smt2",
+      "query_sha256": "a3eea415ee8ec6ae18510db8f809ad7482bcf20099c5d5da719ea132d2cc8ee8"
+    },
+    {
+      "mask": 19008,
+      "support": 7261,
+      "method": "direct",
+      "query": "19008_7261.smt2",
+      "query_sha256": "a67480d0437ed144e7d0b47af120bb8711f7e88f0d64eeaf9380857050095bb1"
+    },
+    {
+      "mask": 19008,
+      "support": 7516,
+      "method": "direct",
+      "query": "19008_7516.smt2",
+      "query_sha256": "776dbc2b80f492d449ebbd5398bb3b125bf805cb028192f9036a4a18fb21a53f"
+    },
+    {
+      "mask": 19008,
+      "support": 7517,
+      "method": "direct",
+      "query": "19008_7517.smt2",
+      "query_sha256": "eec3e00d75644354d8e8c27c6bcc39e84bf4400733ebd52ef67683326af0f26c"
+    },
+    {
+      "mask": 19008,
+      "support": 8015,
+      "method": "direct",
+      "query": "19008_8015.smt2",
+      "query_sha256": "63b526464d0bf53fc21bdf157a892611eec44be7a8e6b1ffb6a983890f29b0c3"
+    },
+    {
+      "mask": 19008,
+      "support": 8031,
+      "method": "direct",
+      "query": "19008_8031.smt2",
+      "query_sha256": "2841ca53f871be88e44001d1a9b8f40958862b8c1345e1688f72caacd3eb7cb0"
+    },
+    {
+      "mask": 19008,
+      "support": 13685,
+      "method": "direct",
+      "query": "19008_13685.smt2",
+      "query_sha256": "3a78d1e29d868a890432523b0acefe38845ccb079db8c2644017dcbecbaa0d69"
+    },
+    {
+      "mask": 19008,
+      "support": 22359,
+      "method": "direct",
+      "query": "19008_22359.smt2",
+      "query_sha256": "d3be3cd2bb409fd6ee51ebb9edd9f899087773167b6dc1bdcdf3990f454fecf1"
+    },
+    {
+      "mask": 19008,
+      "support": 24415,
+      "method": "toric",
+      "query": "19008_24415.smt2",
+      "query_sha256": "bd2427e3a730b11b726c0af785e1b54d5df94f17a99362e459b86e26edc76fb2"
+    },
+    {
+      "mask": 32905,
+      "support": 5009,
+      "method": "direct",
+      "query": "32905_5009.smt2",
+      "query_sha256": "9ac52bc12364a4de04cd53e009ed3556cd40852b71dce6d2588a610168a3fd50"
+    },
+    {
+      "mask": 32905,
+      "support": 22485,
+      "method": "direct",
+      "query": "32905_22485.smt2",
+      "query_sha256": "2b1fd02f335ae47aee9226a83048ca2aa36eec0f9a58e8805e3b76a7350d9dd2"
+    },
+    {
+      "mask": 32906,
+      "support": 5009,
+      "method": "direct",
+      "query": "32906_5009.smt2",
+      "query_sha256": "3cb72bc46b594564abe2b4068678f860f0bc3da72cc279a9e61b031124b16e34"
+    },
+    {
+      "mask": 32906,
+      "support": 22485,
+      "method": "direct",
+      "query": "32906_22485.smt2",
+      "query_sha256": "3c73aef9e5be861b3cc69bc847874d9ed93dd99ce101ae73400aa0506c00265d"
+    },
+    {
+      "mask": 32921,
+      "support": 22485,
+      "method": "direct",
+      "query": "32921_22485.smt2",
+      "query_sha256": "bb41890cfca59bf7d079a3842b251481b402df64c87282201cfeb8bb840900a7"
+    },
+    {
+      "mask": 32955,
+      "support": 22485,
+      "method": "direct",
+      "query": "32955_22485.smt2",
+      "query_sha256": "2b9ccfdd454b42533ea44121da372e36d5f7a8882f17e57e2fe307b4be2191fe"
+    },
+    {
+      "mask": 33049,
+      "support": 6222,
+      "method": "direct",
+      "query": "33049_6222.smt2",
+      "query_sha256": "882cd39a39d26d67893c7f61f7530034cff4ebfca1768e78a6f70ef03996ac20"
+    },
+    {
+      "mask": 33049,
+      "support": 6474,
+      "method": "direct",
+      "query": "33049_6474.smt2",
+      "query_sha256": "c95414b1ff5567bc084f415ec6de1ff3c44257ae60e01e9f5d1ed80b7c0872e5"
+    },
+    {
+      "mask": 33049,
+      "support": 6478,
+      "method": "direct",
+      "query": "33049_6478.smt2",
+      "query_sha256": "250fe6d7efda9b0ee8fd463ccf19633eeb3eed91ad8e2c1006d21e28e1a8d57f"
+    },
+    {
+      "mask": 33049,
+      "support": 6487,
+      "method": "direct",
+      "query": "33049_6487.smt2",
+      "query_sha256": "ae8980790d3704707455f53927fbb249768873406319a80d9f20156a7cc7b3df"
+    },
+    {
+      "mask": 33049,
+      "support": 6517,
+      "method": "direct",
+      "query": "33049_6517.smt2",
+      "query_sha256": "905b54b6b07337fe552bb2552b2bb5cc798c9ea5ac389cb34f9da4114c4038bc"
+    },
+    {
+      "mask": 33049,
+      "support": 6519,
+      "method": "direct",
+      "query": "33049_6519.smt2",
+      "query_sha256": "b16bb02a5fb8cc972a1be5b09c6885ac132e899b397f34b79d068b8006931c03"
+    },
+    {
+      "mask": 33049,
+      "support": 6734,
+      "method": "direct",
+      "query": "33049_6734.smt2",
+      "query_sha256": "d5bb54d93b9cb0df4ed22a68a833de220636b6298c548459cb72414febbcf0a0"
+    },
+    {
+      "mask": 33049,
+      "support": 6990,
+      "method": "direct",
+      "query": "33049_6990.smt2",
+      "query_sha256": "8e61496c5a231b3d5da1831db3e2795e02c7dd2e5d54e2d5befca19472377a10"
+    },
+    {
+      "mask": 33049,
+      "support": 22365,
+      "method": "direct",
+      "query": "33049_22365.smt2",
+      "query_sha256": "88357281a71800a765ee0e62414712e3edd38d27706b2cb8d3d8e68345db2b20"
+    },
+    {
+      "mask": 33049,
+      "support": 22425,
+      "method": "direct",
+      "query": "33049_22425.smt2",
+      "query_sha256": "5054f2eeb0c78df779f38966884e872c106174c1d9ba6075b74acce16fd1c74e"
+    },
+    {
+      "mask": 33049,
+      "support": 22485,
+      "method": "direct",
+      "query": "33049_22485.smt2",
+      "query_sha256": "9986d985498708c235ed713daa3f38cfe38f44e867a6a7e22cb3c4a39d5f605c"
+    },
+    {
+      "mask": 33049,
+      "support": 22493,
+      "method": "direct",
+      "query": "33049_22493.smt2",
+      "query_sha256": "f50f3d1cfc6ef5dd106e8f532188178b837f2ec81d0fd3012162a1d09f756f7c"
+    },
+    {
+      "mask": 33049,
+      "support": 26299,
+      "method": "toric",
+      "query": "33049_26299.smt2",
+      "query_sha256": "bcd5dbd071539422115a4d0e3014035c86e808fd595d011a31f9bda0748d37a7"
+    },
+    {
+      "mask": 33049,
+      "support": 30685,
+      "method": "direct",
+      "query": "33049_30685.smt2",
+      "query_sha256": "b51261948b689f09428da8902584c68f452bae7910073b50c3f4cd545f2b6220"
+    },
+    {
+      "mask": 33161,
+      "support": 5009,
+      "method": "direct",
+      "query": "33161_5009.smt2",
+      "query_sha256": "ccd2d001cd28e114ad78264c34c9754146d39c4ac1fb943b22461785c0547442"
+    },
+    {
+      "mask": 33161,
+      "support": 22485,
+      "method": "direct",
+      "query": "33161_22485.smt2",
+      "query_sha256": "02e38a8d05130cbf0ab10fb250eb7ae07122263df6a7d81b8ec724107ec9a2fa"
+    },
+    {
+      "mask": 33162,
+      "support": 5009,
+      "method": "direct",
+      "query": "33162_5009.smt2",
+      "query_sha256": "aa48a38d6d81bf825af6ec13d8664f7ae39353aa4f61fcdcd6b10fa4813934a9"
+    },
+    {
+      "mask": 33162,
+      "support": 22485,
+      "method": "direct",
+      "query": "33162_22485.smt2",
+      "query_sha256": "75ab32b680897b96cfc2dae40e9a4263cb56ef2df262e5be3bc9cb91fef7abe6"
+    },
+    {
+      "mask": 33177,
+      "support": 22485,
+      "method": "direct",
+      "query": "33177_22485.smt2",
+      "query_sha256": "f22e4c7937549f9080098eeebd95b332ac414d57b6302daf6dcd3a0fa2c09775"
+    },
+    {
+      "mask": 34833,
+      "support": 6488,
+      "method": "direct",
+      "query": "34833_6488.smt2",
+      "query_sha256": "14c9106c511bb512ac936a80b27162f3cda26c65d12b3ae79ef2188a03e14edb"
+    },
+    {
+      "mask": 34833,
+      "support": 6616,
+      "method": "direct",
+      "query": "34833_6616.smt2",
+      "query_sha256": "9681e3c28e348c0a2212eedf884da62705a0cf5b3daf9de333273b2439469d29"
+    },
+    {
+      "mask": 34833,
+      "support": 6872,
+      "method": "direct",
+      "query": "34833_6872.smt2",
+      "query_sha256": "77c483434d2251ba3ddb2a7a008aabc8859e82fd07c3093a6825ff214167af89"
+    },
+    {
+      "mask": 34833,
+      "support": 7128,
+      "method": "direct",
+      "query": "34833_7128.smt2",
+      "query_sha256": "c69e779f0c9a52446da120c474b2797aec4fca32c6874ba70e431e7a66158cd1"
+    },
+    {
+      "mask": 35073,
+      "support": 4951,
+      "method": "direct",
+      "query": "35073_4951.smt2",
+      "query_sha256": "5709e163cef5dd13d5243d384d6bc5d812d45d0e093c2575879b3c05b9057767"
+    },
+    {
+      "mask": 35073,
+      "support": 4959,
+      "method": "direct",
+      "query": "35073_4959.smt2",
+      "query_sha256": "cf2fa23e02dd83db8d36388ca4a51de79ba94554b0529f36dbbbb353aae89dea"
+    },
+    {
+      "mask": 35073,
+      "support": 5016,
+      "method": "direct",
+      "query": "35073_5016.smt2",
+      "query_sha256": "612a83cfe9455515cab0171c50b2af08e6e243812778d2ed52ed7bcedcd156b1"
+    },
+    {
+      "mask": 35073,
+      "support": 5080,
+      "method": "direct",
+      "query": "35073_5080.smt2",
+      "query_sha256": "03733d3a526ea210e3de985bf8a03bc4b1b7c54d62b72d97c18839466d9c0da8"
+    },
+    {
+      "mask": 35073,
+      "support": 6488,
+      "method": "direct",
+      "query": "35073_6488.smt2",
+      "query_sha256": "abad3a060dae77b9bed95d427c15dc02d3115eb6f445f328fd13105ed3b62e01"
+    },
+    {
+      "mask": 35073,
+      "support": 6616,
+      "method": "direct",
+      "query": "35073_6616.smt2",
+      "query_sha256": "fe92a9a4285f40711d9319e482e3480ea3958920d15977efbdf04d1d006ed6db"
+    },
+    {
+      "mask": 35073,
+      "support": 6872,
+      "method": "direct",
+      "query": "35073_6872.smt2",
+      "query_sha256": "5db5aa1fa0873ed951dd769cc9b9e57421b5a8b5103e0cc7e24820d6d9a7757b"
+    },
+    {
+      "mask": 35073,
+      "support": 7128,
+      "method": "direct",
+      "query": "35073_7128.smt2",
+      "query_sha256": "6036415ad95f0832b6d74b5ede73473a3b2615cee01bf0972f22bd96c08c48d2"
+    },
+    {
+      "mask": 35073,
+      "support": 13175,
+      "method": "direct",
+      "query": "35073_13175.smt2",
+      "query_sha256": "bb2eb593898b62178b703d8d0c66e54756b49c2701ac0532311db2061106662a"
+    },
+    {
+      "mask": 35073,
+      "support": 13311,
+      "method": "toric",
+      "query": "35073_13311.smt2",
+      "query_sha256": "a0aff77a731e5ff1d28fde1605444f9ee4da5fcc6733bdf17f59e71f59904063"
+    },
+    {
+      "mask": 35073,
+      "support": 22359,
+      "method": "direct",
+      "query": "35073_22359.smt2",
+      "query_sha256": "7e4b844b074ddbc4f123ace47098cab549c9f415635e0051b359d12bd1a8a02b"
+    },
+    {
+      "mask": 35073,
+      "support": 24415,
+      "method": "direct",
+      "query": "35073_24415.smt2",
+      "query_sha256": "0c33e235ab987cf84c87deb121f90e14ca60614ab2f9933582159621ed91c044"
+    },
+    {
+      "mask": 35073,
+      "support": 30583,
+      "method": "toric",
+      "query": "35073_30583.smt2",
+      "query_sha256": "ec79b173349c1921ef3b24776a5ecb319da04ee74606bb8528f06101bef6fdab"
+    },
+    {
+      "mask": 35081,
+      "support": 4678,
+      "method": "direct",
+      "query": "35081_4678.smt2",
+      "query_sha256": "9aa59da4641ddef5295320cca17f9d60656b06e64d34f9e299f4c1c6fb9c2a02"
+    },
+    {
+      "mask": 35081,
+      "support": 4686,
+      "method": "direct",
+      "query": "35081_4686.smt2",
+      "query_sha256": "726ebeb5eacef0666343c8c069c78a0bf324560c66ed29fd4465bcd57125dfbc"
+    },
+    {
+      "mask": 35089,
+      "support": 6488,
+      "method": "direct",
+      "query": "35089_6488.smt2",
+      "query_sha256": "7f53a711eefe9fc5f03deec56669a2f3275c33fd9fbb253dc94d9a6f71606fbd"
+    },
+    {
+      "mask": 35089,
+      "support": 6616,
+      "method": "direct",
+      "query": "35089_6616.smt2",
+      "query_sha256": "7515af209858256b030d8f5b36a6a3795fe54f91e87771c30f4e7225fed964e5"
+    },
+    {
+      "mask": 35089,
+      "support": 6872,
+      "method": "direct",
+      "query": "35089_6872.smt2",
+      "query_sha256": "8f0db505796bf42a0da503a64f77488bc725eb34fb53434ff32a6c92c1f6e468"
+    },
+    {
+      "mask": 35089,
+      "support": 7128,
+      "method": "direct",
+      "query": "35089_7128.smt2",
+      "query_sha256": "27860844ff1a72f18a6af1a01804529d348931c3b1f49e52984e85fc56e72075"
+    },
+    {
+      "mask": 37017,
+      "support": 22485,
+      "method": "direct",
+      "query": "37017_22485.smt2",
+      "query_sha256": "b6a6b292eb34abd54b35118d63751399feecc9a3f242484cea59458d90d232b5"
+    },
+    {
+      "mask": 37145,
+      "support": 6222,
+      "method": "direct",
+      "query": "37145_6222.smt2",
+      "query_sha256": "5a53b6105c5c906cd52efe7d82a6ac99e5209c5129b219983a976d729b2b2ea4"
+    },
+    {
+      "mask": 37145,
+      "support": 6474,
+      "method": "direct",
+      "query": "37145_6474.smt2",
+      "query_sha256": "f4f3702e020043efb1f2d2bf1d10920b2aa031c790b9ebc02633f1f7d360a5bd"
+    },
+    {
+      "mask": 37145,
+      "support": 6478,
+      "method": "direct",
+      "query": "37145_6478.smt2",
+      "query_sha256": "b063ac80d91539732f4130654e363c51421e1eeb9bef264f7ed6ebedae231d36"
+    },
+    {
+      "mask": 37145,
+      "support": 6487,
+      "method": "direct",
+      "query": "37145_6487.smt2",
+      "query_sha256": "20c3fb1592e362a7b836321b10cae2ef8159c79af05ef94fcbdab37b168fa4df"
+    },
+    {
+      "mask": 37145,
+      "support": 6517,
+      "method": "direct",
+      "query": "37145_6517.smt2",
+      "query_sha256": "7001c032eaa0969b6cc6ac148fb22c380e2b808d33918de04b30c2a1a713ffac"
+    },
+    {
+      "mask": 37145,
+      "support": 6519,
+      "method": "direct",
+      "query": "37145_6519.smt2",
+      "query_sha256": "b8e56684ef58ef773061bbd2bfa3732a811996d10fa30e4dbc782126e60c9cde"
+    },
+    {
+      "mask": 37145,
+      "support": 6734,
+      "method": "direct",
+      "query": "37145_6734.smt2",
+      "query_sha256": "54293381dea83ea054330c8ad3674266dd54b9d18d85ce4a687d71a19b673105"
+    },
+    {
+      "mask": 37145,
+      "support": 6990,
+      "method": "direct",
+      "query": "37145_6990.smt2",
+      "query_sha256": "199d329a097401b4aeb7ff21ca9f1a0dcb856ba3a743f5a35725010d3c2dabbf"
+    },
+    {
+      "mask": 37145,
+      "support": 22365,
+      "method": "direct",
+      "query": "37145_22365.smt2",
+      "query_sha256": "04efbd0cc47188f2a167578a4ce94af23a76017c3c0d94720577c1e43ad7c124"
+    },
+    {
+      "mask": 37145,
+      "support": 22425,
+      "method": "direct",
+      "query": "37145_22425.smt2",
+      "query_sha256": "4a6bbbebcb7324bba7fd1666748444f19d55967e7a2f6b6e7404b0ce8a7b3e30"
+    },
+    {
+      "mask": 37145,
+      "support": 22485,
+      "method": "direct",
+      "query": "37145_22485.smt2",
+      "query_sha256": "e8e1f2835b2f34e6748451dd7393d8f29c8d8bd30427d256b1bc4678367919df"
+    },
+    {
+      "mask": 37145,
+      "support": 22493,
+      "method": "direct",
+      "query": "37145_22493.smt2",
+      "query_sha256": "fc4a9f049bf25533d427a1d1f9718c922b3dcda5a250902622441ee069ca2b57"
+    },
+    {
+      "mask": 37145,
+      "support": 26299,
+      "method": "toric",
+      "query": "37145_26299.smt2",
+      "query_sha256": "260fdb571d6b8d88c17108e8cd06842c8206186538327c54d908c7306b747c4d"
+    },
+    {
+      "mask": 37145,
+      "support": 30685,
+      "method": "direct",
+      "query": "37145_30685.smt2",
+      "query_sha256": "7b2e1688619c83c7a6725d47ca66ecf5dcbf9219ebaff2136d24c7632c8b2537"
+    },
+    {
+      "mask": 37256,
+      "support": 22485,
+      "method": "direct",
+      "query": "37256_22485.smt2",
+      "query_sha256": "955ca5c3d9e4eb17a679af286dd262eacfd9cb11d6b64f354471b38e1a6218fb"
+    },
+    {
+      "mask": 37257,
+      "support": 22485,
+      "method": "direct",
+      "query": "37257_22485.smt2",
+      "query_sha256": "8e9d0bbfe54c69ac05643f2ca29517603598f3e0a77300f4107031303d80834a"
+    },
+    {
+      "mask": 37273,
+      "support": 22485,
+      "method": "direct",
+      "query": "37273_22485.smt2",
+      "query_sha256": "57b5641215f13a6fe1851eedda41c5cd7cc0b5b1957a4faa45aa20281667f60f"
+    },
+    {
+      "mask": 38929,
+      "support": 6488,
+      "method": "direct",
+      "query": "38929_6488.smt2",
+      "query_sha256": "f5f41f43ffa24ffe9f96b001a30350c755452b5958b3b505a1e0f33949f39e21"
+    },
+    {
+      "mask": 38929,
+      "support": 6616,
+      "method": "direct",
+      "query": "38929_6616.smt2",
+      "query_sha256": "5b291b475da4f288fa8bb74acc60fff2d018340f88695c54db25a01f36bff1de"
+    },
+    {
+      "mask": 38929,
+      "support": 6872,
+      "method": "direct",
+      "query": "38929_6872.smt2",
+      "query_sha256": "980519fce4ac6317f558891fa62edbda9ececf4c12d6d125084684900b2e20dd"
+    },
+    {
+      "mask": 38929,
+      "support": 7128,
+      "method": "direct",
+      "query": "38929_7128.smt2",
+      "query_sha256": "2d00fd829183234c21818fa120e39c1aa062f67cd02bd66a6713f4d024b4154b"
+    },
+    {
+      "mask": 39169,
+      "support": 4951,
+      "method": "direct",
+      "query": "39169_4951.smt2",
+      "query_sha256": "5d746ac490dbc1986d8d87811e8b20a1e587aaca3d5a2d0e18fe1ec1fe8c74b9"
+    },
+    {
+      "mask": 39169,
+      "support": 4959,
+      "method": "direct",
+      "query": "39169_4959.smt2",
+      "query_sha256": "99cda0a09108d84998199b6cd2f081c558d14e07c3c6c87d381538e8245307f4"
+    },
+    {
+      "mask": 39169,
+      "support": 5016,
+      "method": "direct",
+      "query": "39169_5016.smt2",
+      "query_sha256": "c3e0460b369bbe3f4773de9c654b8d5c64617d954f89281a80dfce619b42de6a"
+    },
+    {
+      "mask": 39169,
+      "support": 5080,
+      "method": "direct",
+      "query": "39169_5080.smt2",
+      "query_sha256": "588fa3afdd9cd555ba337e74e91b8d93f6ee54806097d1aa4ecffce1fc44e006"
+    },
+    {
+      "mask": 39169,
+      "support": 6488,
+      "method": "direct",
+      "query": "39169_6488.smt2",
+      "query_sha256": "73d7841622bff4d9484258ffc406a42d27f07f49b0a69680251a2d5c6063c23c"
+    },
+    {
+      "mask": 39169,
+      "support": 6616,
+      "method": "direct",
+      "query": "39169_6616.smt2",
+      "query_sha256": "791e3d2868698fe77246a5e5ac7ba7960ee446051af344e20c809c8d36fa2574"
+    },
+    {
+      "mask": 39169,
+      "support": 6872,
+      "method": "direct",
+      "query": "39169_6872.smt2",
+      "query_sha256": "e354127e1f2a5db1db5b6c00b582d735daa6d739c3616b0e56a7cd25f7f1522d"
+    },
+    {
+      "mask": 39169,
+      "support": 7128,
+      "method": "direct",
+      "query": "39169_7128.smt2",
+      "query_sha256": "90f91f405dc16b360bc4dae472518275589d5439469bf1d92397fb3c4d88fb92"
+    },
+    {
+      "mask": 39169,
+      "support": 13175,
+      "method": "direct",
+      "query": "39169_13175.smt2",
+      "query_sha256": "f1318c56e6147c09e3ee3113396e51637f691baada4874a539b35f76f99b6dd0"
+    },
+    {
+      "mask": 39169,
+      "support": 13311,
+      "method": "toric",
+      "query": "39169_13311.smt2",
+      "query_sha256": "9dba423bd61e240d2f6ed15f0abbf1e433bb421f301b7b02682f1483d20722cc"
+    },
+    {
+      "mask": 39169,
+      "support": 22359,
+      "method": "direct",
+      "query": "39169_22359.smt2",
+      "query_sha256": "6f5f5ae32fbd24151012efb0f5a18b136988fa9bc82d3b4c393ced144a950b58"
+    },
+    {
+      "mask": 39169,
+      "support": 24415,
+      "method": "direct",
+      "query": "39169_24415.smt2",
+      "query_sha256": "3ad93ae49e2c3de7133e9d8151f4778d38cbd98de0c9eae12a90cb55aba49d2a"
+    },
+    {
+      "mask": 39169,
+      "support": 30583,
+      "method": "toric",
+      "query": "39169_30583.smt2",
+      "query_sha256": "7e5f6cad72d8d80fd1e0140062982f48689f7f93c09e3d3c7e54a0d9585664ed"
+    },
+    {
+      "mask": 39177,
+      "support": 4678,
+      "method": "direct",
+      "query": "39177_4678.smt2",
+      "query_sha256": "99675bc130b8a24fd1b5378788208274883e74d9512eb4bf0288f13dbcd1a813"
+    },
+    {
+      "mask": 39177,
+      "support": 4686,
+      "method": "direct",
+      "query": "39177_4686.smt2",
+      "query_sha256": "894627829d177bf58588ab0b90a0c7417b1c95372554f1db043d0b64548166fc"
+    },
+    {
+      "mask": 39185,
+      "support": 6488,
+      "method": "direct",
+      "query": "39185_6488.smt2",
+      "query_sha256": "86951d240fd6e83a235ff45b157a5dbbe1aec124ee62977c03a2986bde82dcad"
+    },
+    {
+      "mask": 39185,
+      "support": 6616,
+      "method": "direct",
+      "query": "39185_6616.smt2",
+      "query_sha256": "0808f2e18b240d0c1178c3ca83c793c185d1a0c2a6fd42f860a8c2ac7ea057cf"
+    },
+    {
+      "mask": 39185,
+      "support": 6872,
+      "method": "direct",
+      "query": "39185_6872.smt2",
+      "query_sha256": "b6f846cea594e67957a6eb1d46a7c29ec27feafc37d947d828319547b2f636cb"
+    },
+    {
+      "mask": 39185,
+      "support": 7128,
+      "method": "direct",
+      "query": "39185_7128.smt2",
+      "query_sha256": "71e37da309131461bd4cca148444433c37b5889fa073f83045a034c2d4da87d5"
+    },
+    {
+      "mask": 41352,
+      "support": 22485,
+      "method": "direct",
+      "query": "41352_22485.smt2",
+      "query_sha256": "de4e336d1212afa742ce16126505a9302890f61d4718973187589b50758cb39f"
+    },
+    {
+      "mask": 43520,
+      "support": 373,
+      "method": "direct",
+      "query": "43520_373.smt2",
+      "query_sha256": "01a3a1076a00686199dc47d425c15f3f21e44cdb257cbbcd4c2daf7e0d845bdb"
+    },
+    {
+      "mask": 43520,
+      "support": 501,
+      "method": "direct",
+      "query": "43520_501.smt2",
+      "query_sha256": "4c5a131cc4bd38fb4486c7863b17552f886959ed009ef50325ab13b22b7df4cb"
+    },
+    {
+      "mask": 43520,
+      "support": 855,
+      "method": "direct",
+      "query": "43520_855.smt2",
+      "query_sha256": "db50bc0435097044b7fb6cf6a5171a9caf61f36da799055f66ae3d5279e50997"
+    },
+    {
+      "mask": 43520,
+      "support": 863,
+      "method": "direct",
+      "query": "43520_863.smt2",
+      "query_sha256": "6379f589e897d2382dbc5447ae87452470267c382f2f514041294d49d31eb811"
+    },
+    {
+      "mask": 43520,
+      "support": 887,
+      "method": "direct",
+      "query": "43520_887.smt2",
+      "query_sha256": "bc34a8ad6c0417149135831318b5f77aaa37696c0a3d1a0a1b41f45113962513"
+    },
+    {
+      "mask": 43520,
+      "support": 1023,
+      "method": "direct",
+      "query": "43520_1023.smt2",
+      "query_sha256": "ef16d310acdd1c41e8f3365d88a9f167865d14cca4745f3cea472bf45005562a"
+    },
+    {
+      "mask": 43520,
+      "support": 1397,
+      "method": "direct",
+      "query": "43520_1397.smt2",
+      "query_sha256": "3feaa441da7a86ea65c1b6daa96de664450745a242728c99596e310475547825"
+    },
+    {
+      "mask": 43520,
+      "support": 1525,
+      "method": "direct",
+      "query": "43520_1525.smt2",
+      "query_sha256": "2174816ed7742bc19bb3657efb7b51bc91619c3f38da388d2b399d78d11fab3f"
+    },
+    {
+      "mask": 43520,
+      "support": 1811,
+      "method": "direct",
+      "query": "43520_1811.smt2",
+      "query_sha256": "7fa44cdcd3c646cda4386dc33b4b6499d2171ca708dd34f9792439ee9c858b30"
+    },
+    {
+      "mask": 43520,
+      "support": 1843,
+      "method": "direct",
+      "query": "43520_1843.smt2",
+      "query_sha256": "6ea3405b69b85f52a106da4c8524accd8030bf8ec9e692cec84f6d5d22f2e215"
+    },
+    {
+      "mask": 43520,
+      "support": 1879,
+      "method": "direct",
+      "query": "43520_1879.smt2",
+      "query_sha256": "749614aa719ac939c731dcd8b8ac4b222d8fc4eb1928717466d62e6c260a34e5"
+    },
+    {
+      "mask": 43520,
+      "support": 1911,
+      "method": "direct",
+      "query": "43520_1911.smt2",
+      "query_sha256": "d9ca99989a0ddd61a3a5c0bf3e5d8739b6901d535cb475187f6b62a90de2f0ee"
+    },
+    {
+      "mask": 43520,
+      "support": 3859,
+      "method": "direct",
+      "query": "43520_3859.smt2",
+      "query_sha256": "98a8999d2de487b6ca5ad9fc3546339cca86498d468e2c3530b29a77ede81518"
+    },
+    {
+      "mask": 43520,
+      "support": 3891,
+      "method": "direct",
+      "query": "43520_3891.smt2",
+      "query_sha256": "28177f9a57ee4da50bdbabf4fe8bdec1e02c7b131db4c0bc6a36926dacbb764c"
+    },
+    {
+      "mask": 43520,
+      "support": 3935,
+      "method": "direct",
+      "query": "43520_3935.smt2",
+      "query_sha256": "aeaee452615b26282263a003bfc991b15335c9f66b331a0bcf67c90595cf1617"
+    },
+    {
+      "mask": 43520,
+      "support": 4095,
+      "method": "direct",
+      "query": "43520_4095.smt2",
+      "query_sha256": "3c593f69aa3e0234ba8863513e8a4698e302ea5d1d1af919a60cee998b136627"
+    },
+    {
+      "mask": 44544,
+      "support": 469,
+      "method": "direct",
+      "query": "44544_469.smt2",
+      "query_sha256": "c03c70170e7d3acba58c77391aea2dd1d615dd9509774ce5478fd4649274f6ca"
+    },
+    {
+      "mask": 44544,
+      "support": 855,
+      "method": "direct",
+      "query": "44544_855.smt2",
+      "query_sha256": "df383a3b1773333b31c28c6bfdfcbe8391a1ae9ed863380f2f53b147a86fa057"
+    },
+    {
+      "mask": 44544,
+      "support": 863,
+      "method": "direct",
+      "query": "44544_863.smt2",
+      "query_sha256": "bc7bf88e50c54c3d6e561c7fefc73c9407fd57e204e50d120b7c023b1283d937"
+    },
+    {
+      "mask": 44544,
+      "support": 887,
+      "method": "direct",
+      "query": "44544_887.smt2",
+      "query_sha256": "fab3e614390921ed0dbdf394667e62f47c9c33178034a96604d221d63544a908"
+    },
+    {
+      "mask": 44544,
+      "support": 1023,
+      "method": "direct",
+      "query": "44544_1023.smt2",
+      "query_sha256": "63032558449fbb946131da059ba891c399dce732f0ab4b1d1471006bd86a79b2"
+    },
+    {
+      "mask": 44544,
+      "support": 1811,
+      "method": "direct",
+      "query": "44544_1811.smt2",
+      "query_sha256": "e5c3ccef62349d576b1240ec31e66583d67ff013e53d468dd9e0a063675abb34"
+    },
+    {
+      "mask": 44544,
+      "support": 1843,
+      "method": "direct",
+      "query": "44544_1843.smt2",
+      "query_sha256": "1414119a6776a44be2da8b7cc249f134dd2e23c90ef025475dc6da2385a8f093"
+    },
+    {
+      "mask": 44544,
+      "support": 3859,
+      "method": "direct",
+      "query": "44544_3859.smt2",
+      "query_sha256": "1115928d3d983f039a3d20cfa0c46f00f3f35e2e3f77876345a6b88e60d78e2c"
+    },
+    {
+      "mask": 44544,
+      "support": 3891,
+      "method": "direct",
+      "query": "44544_3891.smt2",
+      "query_sha256": "bea80e16ddd08dd3c728bdd482a88786404219a1d41edb9b21c73d6f379fe60e"
+    },
+    {
+      "mask": 45243,
+      "support": 22485,
+      "method": "direct",
+      "query": "45243_22485.smt2",
+      "query_sha256": "b58f501dfbf18a26b46ba84c1df619d2142bb6f8f3271bfb7d1706004f3a3735"
+    },
+    {
+      "mask": 45368,
+      "support": 22365,
+      "method": "direct",
+      "query": "45368_22365.smt2",
+      "query_sha256": "3e4fbf0a8638d30e5a268ea09cc489175c2b606fd63c8d13ba05a4e88acab8eb"
+    },
+    {
+      "mask": 45368,
+      "support": 22425,
+      "method": "direct",
+      "query": "45368_22425.smt2",
+      "query_sha256": "28bd13e1edcb5314fc07db0fc79940e736826c40ee6daab98d7d6e433301a89a"
+    },
+    {
+      "mask": 45368,
+      "support": 22485,
+      "method": "direct",
+      "query": "45368_22485.smt2",
+      "query_sha256": "d9d43c3ea236840cef7d91a73c492c54e631257e732f58a163faa5dc34ca72b9"
+    },
+    {
+      "mask": 45368,
+      "support": 22493,
+      "method": "direct",
+      "query": "45368_22493.smt2",
+      "query_sha256": "58ebb7782a85e7924c3765e894f634a64bde1987539bba88c4a14f3d035cb73f"
+    },
+    {
+      "mask": 45368,
+      "support": 26299,
+      "method": "direct",
+      "query": "45368_26299.smt2",
+      "query_sha256": "882c761b755f9bb32d8cd2cca773c895906dd78d41035c2039371aa6e903b4b3"
+    },
+    {
+      "mask": 45368,
+      "support": 30685,
+      "method": "direct",
+      "query": "45368_30685.smt2",
+      "query_sha256": "22cc6df363453635c3eb08d8ef6e567c06390b80712a50815ca2f53538a5f73f"
+    },
+    {
+      "mask": 45451,
+      "support": 22485,
+      "method": "direct",
+      "query": "45451_22485.smt2",
+      "query_sha256": "040761a557cc75c33fdbdb9059a63d567fe4bc3d43be8e09bea0578ebb38785c"
+    },
+    {
+      "mask": 51728,
+      "support": 1397,
+      "method": "direct",
+      "query": "51728_1397.smt2",
+      "query_sha256": "4922dd68a9f68f5a1a248de53625811420385d1bce8105012d17f028120b76e4"
+    },
+    {
+      "mask": 51728,
+      "support": 1525,
+      "method": "direct",
+      "query": "51728_1525.smt2",
+      "query_sha256": "d2b64e0a64e8d89a92ebc69d9b64a2b3908b8cca7355b63433a3d6741ef6b4fe"
+    },
+    {
+      "mask": 51728,
+      "support": 1831,
+      "method": "direct",
+      "query": "51728_1831.smt2",
+      "query_sha256": "1e0d35bfcf49b0cf323b27e83203c8cd2ec629b7356d6c3f38082ef15ce0baef"
+    },
+    {
+      "mask": 51728,
+      "support": 1879,
+      "method": "direct",
+      "query": "51728_1879.smt2",
+      "query_sha256": "e3ceb9fb29bfcbf8db7b03fc30ba70b3e00f98e1f92d3b167420d1243e468d94"
+    },
+    {
+      "mask": 51728,
+      "support": 3935,
+      "method": "direct",
+      "query": "51728_3935.smt2",
+      "query_sha256": "7c64403913a0114755ec3d196302dcf30748e13cbad82bc0bd2c7332dd0eaa24"
+    },
+    {
+      "mask": 51728,
+      "support": 6939,
+      "method": "direct",
+      "query": "51728_6939.smt2",
+      "query_sha256": "2c5025059f7e37e9a541279f0615ab84a1a237a38e9aa349e97ffa52ff409dba"
+    },
+    {
+      "mask": 51728,
+      "support": 22359,
+      "method": "direct",
+      "query": "51728_22359.smt2",
+      "query_sha256": "3634b23d56f5b58c886a149ed7498a3c738361702b093d183b6332292b3fb186"
+    },
+    {
+      "mask": 51728,
+      "support": 24415,
+      "method": "toric",
+      "query": "51728_24415.smt2",
+      "query_sha256": "43396fcdd8fb1949846969945758facfb7807a376fb1710e27962e034e554c30"
+    },
+    {
+      "mask": 60928,
+      "support": 469,
+      "method": "direct",
+      "query": "60928_469.smt2",
+      "query_sha256": "2cf320ce8866391ded7b03d1c6ff66bcbc471cde59e09f43c1ec35b017da6442"
+    },
+    {
+      "mask": 60928,
+      "support": 855,
+      "method": "direct",
+      "query": "60928_855.smt2",
+      "query_sha256": "67897e2e8ad01249a833fadd40a964c7cf9c7e86c6331d4b6a67d36c27841fd7"
+    },
+    {
+      "mask": 60928,
+      "support": 1827,
+      "method": "direct",
+      "query": "60928_1827.smt2",
+      "query_sha256": "1e86f00394bb4f0670217eed8c25244aa81fbaaf95a151f65f20dbfb7a3fd3dc"
+    },
+    {
+      "mask": 70025,
+      "support": 6037,
+      "method": "direct",
+      "query": "70025_6037.smt2",
+      "query_sha256": "b053fdbccbb35e0c282abf8c702886a5a28bb262bfc3bc51de5dbe3b64b2b09e"
+    },
+    {
+      "mask": 70025,
+      "support": 6039,
+      "method": "direct",
+      "query": "70025_6039.smt2",
+      "query_sha256": "7f1dbb08c5436d9bee8c246ff0194f893b82f69fe9f57e3fde293a66f61bf6ba"
+    },
+    {
+      "mask": 70025,
+      "support": 22230,
+      "method": "direct",
+      "query": "70025_22230.smt2",
+      "query_sha256": "4a67889e742e427729a44d40c238dc2615635e2b255103f54e7655f989ea93f1"
+    },
+    {
+      "mask": 70025,
+      "support": 22485,
+      "method": "direct",
+      "query": "70025_22485.smt2",
+      "query_sha256": "d71b73186b2ee22c3893afe814f09c4966c0591bffa9f60879875ba554684fd1"
+    },
+    {
+      "mask": 70025,
+      "support": 22487,
+      "method": "direct",
+      "query": "70025_22487.smt2",
+      "query_sha256": "ef6819c20b3ac927d2f28c9ed7685608d9456325952fe53e5326b09b92727d53"
+    },
+    {
+      "mask": 70025,
+      "support": 27499,
+      "method": "direct",
+      "query": "70025_27499.smt2",
+      "query_sha256": "bd95e4c77215ba602b70f8c352aa61fb59ffc2aa89e3e9395188e6d20ffd4312"
+    },
+    {
+      "mask": 70025,
+      "support": 32125,
+      "method": "direct",
+      "query": "70025_32125.smt2",
+      "query_sha256": "92444245a9865128361f5e55c7f8dbfcce1c42985804fd612f7ba655ff91e1ed"
+    },
+    {
+      "mask": 71824,
+      "support": 1654,
+      "method": "direct",
+      "query": "71824_1654.smt2",
+      "query_sha256": "198eff4b5dc10406fe335bbe968cc9eb9c879a676f96cf04f5aa65b032a6fb6c"
+    },
+    {
+      "mask": 71824,
+      "support": 1714,
+      "method": "direct",
+      "query": "71824_1714.smt2",
+      "query_sha256": "ab4a8e2e6cb0d24dce7431bc0db5604a6d9717d1ede90519258b2828db8ec594"
+    },
+    {
+      "mask": 71824,
+      "support": 1716,
+      "method": "direct",
+      "query": "71824_1716.smt2",
+      "query_sha256": "2c38a42337d5d666a904c88569e3e9a82aa6c680b7d8d253ee7b4abe4f9a45c3"
+    },
+    {
+      "mask": 71824,
+      "support": 1718,
+      "method": "direct",
+      "query": "71824_1718.smt2",
+      "query_sha256": "4674e3f761e6ffcc84f2c96b421c18fa8afaad41a52eaf4134a14ed1e7c3eee6"
+    },
+    {
+      "mask": 71824,
+      "support": 1778,
+      "method": "direct",
+      "query": "71824_1778.smt2",
+      "query_sha256": "ea97a537e9794f19d3b12cee810d00e7a84b966cb026afad14f997fea9960a90"
+    },
+    {
+      "mask": 71824,
+      "support": 1782,
+      "method": "direct",
+      "query": "71824_1782.smt2",
+      "query_sha256": "52225f09401b2b2ff2a090090c9bff2efea7faec063080ff2f92219a5a0662a0"
+    },
+    {
+      "mask": 71824,
+      "support": 1895,
+      "method": "direct",
+      "query": "71824_1895.smt2",
+      "query_sha256": "3f1b5a9b782c68ee2b6a79b0174bf81a3e65df31377bee620bb5fb43f319d20f"
+    },
+    {
+      "mask": 71824,
+      "support": 1943,
+      "method": "direct",
+      "query": "71824_1943.smt2",
+      "query_sha256": "f4aefede66f10e62288b8bf2a6dde0905577a1bfd86b3bc4177aee8fd6df67fb"
+    },
+    {
+      "mask": 71824,
+      "support": 3951,
+      "method": "direct",
+      "query": "71824_3951.smt2",
+      "query_sha256": "f5f36e12a691ae7a21410f524d4e0b7d05ce32b84b1da4408eb46f41be4f2803"
+    },
+    {
+      "mask": 71824,
+      "support": 6023,
+      "method": "direct",
+      "query": "71824_6023.smt2",
+      "query_sha256": "8a36e8c77d5d7bc686869e842373695602d6e098dc2c1fb812942ec98cd8b085"
+    },
+    {
+      "mask": 71824,
+      "support": 6039,
+      "method": "direct",
+      "query": "71824_6039.smt2",
+      "query_sha256": "c4b949ff2e648ae29bd4192fadb4c1624c8361e7513e1f269f6907ad390e6c89"
+    },
+    {
+      "mask": 71824,
+      "support": 7051,
+      "method": "direct",
+      "query": "71824_7051.smt2",
+      "query_sha256": "f115f98444876cd2df2b04a10077b32766bba2d246df74aa8b64ce226ecfe1b6"
+    },
+    {
+      "mask": 71824,
+      "support": 7067,
+      "method": "direct",
+      "query": "71824_7067.smt2",
+      "query_sha256": "c81201cdf4eac331a7b861b7f97749185f899e3a43803760246a3e68e6aa2428"
+    },
+    {
+      "mask": 71824,
+      "support": 7581,
+      "method": "direct",
+      "query": "71824_7581.smt2",
+      "query_sha256": "bdb0264dc273fb1c488bb90806bfb90aa77680fcfe1a62155caeca688e7a500e"
+    },
+    {
+      "mask": 71824,
+      "support": 7838,
+      "method": "direct",
+      "query": "71824_7838.smt2",
+      "query_sha256": "df11309cab7bbc9a47a44fd0ebdaef2860c271fad0df2dd594cb115b7cc7cd52"
+    },
+    {
+      "mask": 71824,
+      "support": 8079,
+      "method": "direct",
+      "query": "71824_8079.smt2",
+      "query_sha256": "5fbf519c9b85dced307c420dc7b171b2310b80dbc2d04e899e93acfc675e41b7"
+    },
+    {
+      "mask": 71824,
+      "support": 8095,
+      "method": "direct",
+      "query": "71824_8095.smt2",
+      "query_sha256": "ed2483a22249dc0e5f6516f1edec9f9ba188184675ee8f9a2c8ebea68564af1f"
+    },
+    {
+      "mask": 71824,
+      "support": 26471,
+      "method": "direct",
+      "query": "71824_26471.smt2",
+      "query_sha256": "1c3a9a886ed58e8117fd20888ec5184d60abb603c1ad7a4f287a1f3d985dceb9"
+    },
+    {
+      "mask": 71824,
+      "support": 27499,
+      "method": "direct",
+      "query": "71824_27499.smt2",
+      "query_sha256": "cff54f5e0485e5d72452046afe16dc8036d0c05189ccf569047cc0884d2da484"
+    },
+    {
+      "mask": 71824,
+      "support": 28527,
+      "method": "direct",
+      "query": "71824_28527.smt2",
+      "query_sha256": "d4aaaa059ad69321f54bd9196e3f8fa1d1724249342a21e1c08b0c18b9cb6c9b"
+    },
+    {
+      "mask": 71825,
+      "support": 6023,
+      "method": "direct",
+      "query": "71825_6023.smt2",
+      "query_sha256": "e60adf7afc38a143ee66c755e4a4f46aca182e8220c59524f54fc8497bb16c46"
+    },
+    {
+      "mask": 71825,
+      "support": 6039,
+      "method": "direct",
+      "query": "71825_6039.smt2",
+      "query_sha256": "a178004db71c0cbf44e00d817d6daefa8dac42d433699b6f6a1cc9af195b90cd"
+    },
+    {
+      "mask": 71825,
+      "support": 7051,
+      "method": "direct",
+      "query": "71825_7051.smt2",
+      "query_sha256": "c4b00a5d9c1a77dc497d906a4d1c6e2f745d16ba8d7faa3cd8b63eac3832a2c6"
+    },
+    {
+      "mask": 71825,
+      "support": 7067,
+      "method": "direct",
+      "query": "71825_7067.smt2",
+      "query_sha256": "0fbff1881c92c34114b1b44a6e446f5663d98469122d8a382b40fb9e60c0cbe4"
+    },
+    {
+      "mask": 71825,
+      "support": 7581,
+      "method": "direct",
+      "query": "71825_7581.smt2",
+      "query_sha256": "aacedcd522b79d2c129c74aa55cd0c116fed72941e8ce56961901cd0a2c4bd6d"
+    },
+    {
+      "mask": 71825,
+      "support": 7838,
+      "method": "direct",
+      "query": "71825_7838.smt2",
+      "query_sha256": "8dd21a08b733bcc477d63b89c88875166bebdb7d868e802a1a558cf0e0eff0c5"
+    },
+    {
+      "mask": 71825,
+      "support": 8079,
+      "method": "direct",
+      "query": "71825_8079.smt2",
+      "query_sha256": "636cd0d6d0766f0027c9d532615108dfc1a3906a08ae00baee51ed8b91f8367f"
+    },
+    {
+      "mask": 71825,
+      "support": 8095,
+      "method": "direct",
+      "query": "71825_8095.smt2",
+      "query_sha256": "e56e010f4ddfdf3a08da0da43a85366d01062d8361cdaff06f30c26651bfd3fd"
+    },
+    {
+      "mask": 71825,
+      "support": 26471,
+      "method": "direct",
+      "query": "71825_26471.smt2",
+      "query_sha256": "d77ea3d748498d20181630142f6c94c4a76e32338fa673e1df7bac69db2a36b7"
+    },
+    {
+      "mask": 71825,
+      "support": 27499,
+      "method": "direct",
+      "query": "71825_27499.smt2",
+      "query_sha256": "9388d61f3fcd7df19d1a60caf443b2a9b2e40a40d15c040e83515ccc9c004e23"
+    },
+    {
+      "mask": 71825,
+      "support": 28527,
+      "method": "direct",
+      "query": "71825_28527.smt2",
+      "query_sha256": "3b0d73f05c368cfc06b663be8e18368c8f1af65da592b21e5b5f3e8890635faa"
+    },
+    {
+      "mask": 76160,
+      "support": 1654,
+      "method": "direct",
+      "query": "76160_1654.smt2",
+      "query_sha256": "bbcb0bb8e82b1eb10c007956b08fc1f784f04818633fa2229897bcd2b89eace2"
+    },
+    {
+      "mask": 76160,
+      "support": 1718,
+      "method": "direct",
+      "query": "76160_1718.smt2",
+      "query_sha256": "2e2735af4e94e558780590463e4872d5c6de84c57c790c35eb506260b6a70ebb"
+    },
+    {
+      "mask": 76160,
+      "support": 1782,
+      "method": "direct",
+      "query": "76160_1782.smt2",
+      "query_sha256": "5d1d7ab13835ed26ec2646fac777ba61d367e4a1f5309013f883ceceb192535d"
+    },
+    {
+      "mask": 76160,
+      "support": 1895,
+      "method": "direct",
+      "query": "76160_1895.smt2",
+      "query_sha256": "41ac426dcb124c4d3b4da78d6fdb9855db6e62c70ffc6d22de9e17e00b8cf654"
+    },
+    {
+      "mask": 76160,
+      "support": 1943,
+      "method": "direct",
+      "query": "76160_1943.smt2",
+      "query_sha256": "73a9749e5f0c50e931735ff6effc850b7ee13de17c77d8c437b4138e8584221c"
+    },
+    {
+      "mask": 76160,
+      "support": 3951,
+      "method": "direct",
+      "query": "76160_3951.smt2",
+      "query_sha256": "ef7913e648192fae1aacbf3214f3155b98d555058ae5c8b44e033265cfd87d22"
+    },
+    {
+      "mask": 76160,
+      "support": 26471,
+      "method": "direct",
+      "query": "76160_26471.smt2",
+      "query_sha256": "19e8075327bbfabadc537f9ae25dfbe2a8410b0cca14454e06bf0e2281a0156d"
+    },
+    {
+      "mask": 76160,
+      "support": 27499,
+      "method": "direct",
+      "query": "76160_27499.smt2",
+      "query_sha256": "3ac9338c8db6fcd32019a8942ede6f534016d35795a2bbc0ab569433ea7660b9"
+    },
+    {
+      "mask": 76160,
+      "support": 28527,
+      "method": "direct",
+      "query": "76160_28527.smt2",
+      "query_sha256": "11daaad5cd0a350d47d95e4ed0d650d0e1870021962c9c5229d32b19f960b173"
+    },
+    {
+      "mask": 98697,
+      "support": 5009,
+      "method": "direct",
+      "query": "98697_5009.smt2",
+      "query_sha256": "235386ebdd59862358a12c9a300b5b97ae0b447dd9fd8bfe8f758dbb90e88a9e"
+    },
+    {
+      "mask": 98697,
+      "support": 22485,
+      "method": "direct",
+      "query": "98697_22485.smt2",
+      "query_sha256": "a7a898a07e3df953135a6cfa1127c925d5b18e8d942e340450279d8650492e8d"
+    },
+    {
+      "mask": 98705,
+      "support": 6285,
+      "method": "direct",
+      "query": "98705_6285.smt2",
+      "query_sha256": "b2356f433e013f5ab6ac45ccc4c9bd3681d221f53bf4814c90a6dbc052181a1d"
+    },
+    {
+      "mask": 98705,
+      "support": 6561,
+      "method": "direct",
+      "query": "98705_6561.smt2",
+      "query_sha256": "8a7a968435230d75659dc3f5309871c00237e7c2629a73caf3adbbf0efef6fda"
+    },
+    {
+      "mask": 98705,
+      "support": 6577,
+      "method": "direct",
+      "query": "98705_6577.smt2",
+      "query_sha256": "17eaffdf71d53013c92463dc3f9cc82d1b5d7418dffe204a5820ac848ef34f8f"
+    },
+    {
+      "mask": 98705,
+      "support": 6827,
+      "method": "direct",
+      "query": "98705_6827.smt2",
+      "query_sha256": "de575cd9fd73b7983f432524914a390cd06cdbc6435a7470068b1b7f9f654646"
+    },
+    {
+      "mask": 98705,
+      "support": 6830,
+      "method": "direct",
+      "query": "98705_6830.smt2",
+      "query_sha256": "4860af418ce0c7980a297f0ae9ca25980cfc640bfcc9aefe72dbaaed09a1ed49"
+    },
+    {
+      "mask": 98705,
+      "support": 6831,
+      "method": "direct",
+      "query": "98705_6831.smt2",
+      "query_sha256": "f698acda773bdd973cc1a89f2d2e818a39679437653bc3a90eb859a314c616c2"
+    },
+    {
+      "mask": 98705,
+      "support": 6833,
+      "method": "direct",
+      "query": "98705_6833.smt2",
+      "query_sha256": "fe324434937d410688aa3105d3c8d8711ae514c1baff5b51e51292fc59700f22"
+    },
+    {
+      "mask": 98705,
+      "support": 7089,
+      "method": "direct",
+      "query": "98705_7089.smt2",
+      "query_sha256": "590c5896cd05dcc28d5a947f162b918aadc1b5e696a314012dca6f0c5239479f"
+    },
+    {
+      "mask": 98705,
+      "support": 22389,
+      "method": "direct",
+      "query": "98705_22389.smt2",
+      "query_sha256": "95ae0749db7264d857c838a1c2edc3cd1a2f2989d5e1265aee36673aa6a12332"
+    },
+    {
+      "mask": 98705,
+      "support": 22437,
+      "method": "direct",
+      "query": "98705_22437.smt2",
+      "query_sha256": "cd243b3dcaa95f551b65d06dbfa5ece8768b720859012d609ceb46605d26b85a"
+    },
+    {
+      "mask": 98705,
+      "support": 22485,
+      "method": "direct",
+      "query": "98705_22485.smt2",
+      "query_sha256": "57eb5efe72264e505a61746618db7f6ac0c35014a99b471ba95353dcd67b14fa"
+    },
+    {
+      "mask": 98705,
+      "support": 22517,
+      "method": "direct",
+      "query": "98705_22517.smt2",
+      "query_sha256": "6a2db1c189a190096d8b6099735d21fb661351a0ec5f8625629e0f992c7c41c5"
+    },
+    {
+      "mask": 98705,
+      "support": 23215,
+      "method": "toric",
+      "query": "98705_23215.smt2",
+      "query_sha256": "f6a0644dc5b59cbb48730eb9f553b38f6ee54997a3b91e4ac49ad9cfba33cc06"
+    },
+    {
+      "mask": 98705,
+      "support": 24565,
+      "method": "toric",
+      "query": "98705_24565.smt2",
+      "query_sha256": "ce07fef22e701bc1df3915a91b2fca4cbf82187d6fb07c9fadebfae905e30edb"
+    },
+    {
+      "mask": 98712,
+      "support": 22485,
+      "method": "direct",
+      "query": "98712_22485.smt2",
+      "query_sha256": "ff5283b8891fecc5aade27583eb23719a1cbaeef3def82e79e6768e937552758"
+    },
+    {
+      "mask": 98713,
+      "support": 22485,
+      "method": "direct",
+      "query": "98713_22485.smt2",
+      "query_sha256": "ee3325cb0f5dc27e1bc123ae77497995ea149f2a546de93119d0f94bf9871536"
+    },
+    {
+      "mask": 100736,
+      "support": 1650,
+      "method": "direct",
+      "query": "100736_1650.smt2",
+      "query_sha256": "5b28867d7beb33956c6aecc19da3fb4b830ccd52225733617152dd7d593f8c8f"
+    },
+    {
+      "mask": 103553,
+      "support": 6827,
+      "method": "direct",
+      "query": "103553_6827.smt2",
+      "query_sha256": "b41d3127277abef96ed99ad4312dbca529797ee8690b68cfe906e164a7f858de"
+    },
+    {
+      "mask": 103553,
+      "support": 6833,
+      "method": "direct",
+      "query": "103553_6833.smt2",
+      "query_sha256": "d16870d17a5cdab82bcd32e99609ac359b759ba947c5150a9be6658ba173894f"
+    },
+    {
+      "mask": 103553,
+      "support": 7089,
+      "method": "direct",
+      "query": "103553_7089.smt2",
+      "query_sha256": "b54623f004c88d443ecb23bea4c7968423abb17799d8c8f555a6b0ba7be05cfc"
+    },
+    {
+      "mask": 103553,
+      "support": 22389,
+      "method": "direct",
+      "query": "103553_22389.smt2",
+      "query_sha256": "bd2983d57697472c9687ba89ed1d102c57c85b0739368e697e519625d751f013"
+    },
+    {
+      "mask": 103553,
+      "support": 23215,
+      "method": "toric",
+      "query": "103553_23215.smt2",
+      "query_sha256": "40ef74606c714825c5dc2e8543fe6d78ef59ecefd1a945726eeff817570282b7"
+    },
+    {
+      "mask": 103553,
+      "support": 24565,
+      "method": "direct",
+      "query": "103553_24565.smt2",
+      "query_sha256": "aebc3a52fd951d2c444df38020b2d3d2337c4959400d14ce2dc597e5571059c4"
+    },
+    {
+      "mask": 104832,
+      "support": 1650,
+      "method": "direct",
+      "query": "104832_1650.smt2",
+      "query_sha256": "32467e4ce0858985cb4dfeb25c041bc56d7c19d79e0eb3b1c1849572110bb23d"
+    },
+    {
+      "mask": 141504,
+      "support": 441,
+      "method": "direct",
+      "query": "141504_441.smt2",
+      "query_sha256": "65fa348a4ce5732f1788e7ab3c14a0434ff3e6220ee0788dc6e8c39dfd97485a"
+    },
+    {
+      "mask": 1147273,
+      "support": 22485,
+      "method": "direct",
+      "query": "1147273_22485.smt2",
+      "query_sha256": "6d1bc6dd19ca4b38afc8a5cc6626213aae702a85cc86fac702f6b6c9d4f1bc9f"
+    }
+  ],
+  "total_cases": 475,
+  "source_audit": "code/classification/general_binary_ci4/infeasibility_audit.json",
+  "source_audit_sha256": "5f1ac1da168cd706ea649bf8d7ccb2813d8dedd9bacfc5db5d5e13823a6cbf2a",
+  "toric_encoder_sha256": "e988fdabff431bc3e1018788eea7827cd3d491a0123390cbdc2e2032f35f9b4d"
+}

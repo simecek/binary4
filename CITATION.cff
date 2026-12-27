@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use the classification, the tables or the programs, please cite the paper."
+title: "Conditional-independence structures of four binary variables"
+authors:
+  - family-names: "Šimeček"
+    given-names: "Petr"
+repository-code: "https://github.com/simecek/binary4"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "Conditional-independence structures of four binary variables"
+  authors:
+    - family-names: "Šimeček"
+      given-names: "Petr"
+  year: 2026
+  url: "https://github.com/simecek/binary4"

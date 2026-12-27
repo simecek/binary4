@@ -1,0 +1,523 @@
+\section{Zero probabilities}\label{s:zeros}
+
+In this section the four binary variables may have cells with probability
+zero. A variable may even be constant. We prove part (a) of Theorem 1:
+exactly $275$ types are binary.
+
+The \emph{support} of a table is the set of its cells with positive
+probability. We say that a combination of values of some variables
+\emph{occurs} if it has positive probability.
+
+\subsection{Overview}
+
+That there are at least $275$ types is shown by the tables in Appendix B of
+the main text. To show that there are no more, we start from the $1098$
+discrete types and remove types in five steps.
+\begin{center}
+\begin{tabular}{@{}clrl@{}}
+\toprule
+Step & What is used & Types left & Where\\
+\midrule
+& the discrete types & $1098$ & \\
+1 & weak transitivity & $741$ & Lemma~\ref{s:wt}\\
+2 & intersection or copy & $512$ & Lemma~\ref{s:copy}\\
+3 & support test, intersection on a support & $417$ &
+Section~\ref{s:supports}\\
+4 & other rules on a support & $337$ & Section~\ref{s:partial}\\
+5 & polynomial equations (Z3) & $275$ & Section~\ref{s:laststep}\\
+\bottomrule
+\end{tabular}
+\end{center}
+Steps 1 and 2 use rules about statements, as in Section~\ref{s:positive}.
+From step 3 on we ask a finer question: can a type be represented by a
+table with a given support? A type is removed when no support is left for
+it. The main text describes steps 3 and 4 together.
+
+\subsection{Steps 1 and 2: two rules for all tables}
+
+\paragraph{Step 1.} Weak transitivity (Lemma~\ref{s:wt}) was proved with
+zeros allowed. Of the $1098$ discrete types, $741$ obey it.
+
+\paragraph{Step 2.} The intersection rule can fail when there are zeros.
+The next lemma says when it does not. Think of the four combinations of
+values of two binary variables $X_b,X_c$ as the corners of a square, and
+walk from one occurring combination to another by changing one value at a
+time. As in the main text, the walk is interrupted in one situation only:
+exactly two combinations occur, and they are opposite corners. In this
+situation we say that $X_b$ and $X_c$ are \emph{tied}. Then each of them
+determines the other.
+
+\begin{lemma}[Intersection on a support]\label{s:connected}
+Let $X_a,X_b,X_c$ be binary and let $L$ be a set of other indices. Suppose
+that $\ci{ab}{cL}$ and $\ci{ac}{bL}$ hold. If there is no occurring value
+$x_L$ such that $X_b$ and $X_c$ are tied in the case $X_L=x_L$, then
+$a\CI bc\mid L$.
+\end{lemma}
+\begin{proof}
+Fix an occurring $x_L$ and look at the numbers
+$P(X_a=1\mid x_b,x_c,x_L)$ for the combinations $(x_b,x_c)$ that occur in
+this case. By $\ci{ab}{cL}$ the number does not change when only $x_b$
+changes, and by $\ci{ac}{bL}$ it does not change when only $x_c$ changes.
+Since $X_b$ and $X_c$ are not tied, one can walk between any two occurring
+combinations by such changes. So all the numbers are equal. This is
+$a\CI bc\mid L$.
+\end{proof}
+
+\begin{lemma}[Intersection or copy; Lemma 5]\label{s:copy}
+For binary variables, with or without zero probabilities, suppose that
+$\ci{ab}{c}$ and $\ci{ac}{b}$ hold. Then $a\CI bc$, or $X_c$ is a copy of
+$X_b$: always equal to it or always opposite to it. In the second case the
+eight statements
+\[
+ \ci{xb}{c},\quad\ci{xb}{cy},\quad\ci{xc}{b},\quad\ci{xc}{by}
+\]
+hold, where $x$ is one of the two remaining indices $a,d$ and $y$ is the
+other one.
+\end{lemma}
+\begin{proof}
+If $X_b$ and $X_c$ are not tied, Lemma~\ref{s:connected} with empty $L$
+gives $a\CI bc$. If they are tied, $X_c$ is a copy of $X_b$.
+
+Now let $X_c$ be a copy of $X_b$. As soon as $X_c$ is known, $X_b$ is known
+too. A known quantity is independent of everything, so $\ci{xb}{c}$ and
+$\ci{xb}{cy}$ hold. In the language of Lemma~\ref{s:test}: the positive
+entries of each table lie in one row or one column. The other four
+statements follow by exchanging $b$ and $c$.
+\end{proof}
+
+A type obeys this lemma if, whenever it contains $\ci{ab}{c}$ and
+$\ci{ac}{b}$, it also contains $\ci{ab}{\0}$ and $\ci{ac}{\0}$, or all
+eight statements. Of the $741$ types, $512$ do. Steps 1 and 2 are carried
+out by the program \texttt{paper/rules.py}.
+
+\subsection{Step 3: the support test}\label{s:supports}
+
+\paragraph{How many supports there are.}
+A support is a set of cells that is not empty. We do not need the set of
+all sixteen cells, since positive tables were treated in
+Section~\ref{s:positive}. This leaves $2^{16}-2=65\,534$ supports.
+
+Exchanging the values $0$ and $1$ of a variable changes the support but no
+statement. So supports that differ only by such exchanges can be treated
+together. There are $2^4=16$ ways to choose the variables whose values are
+exchanged. The number of groups of supports is the average, over these
+$16$ ways, of the number of sets of cells that are left unchanged
+(Burnside's lemma). If nothing is exchanged, all $2^{16}$ sets are
+unchanged. Otherwise the $16$ cells are moved in $8$ pairs, and a set is
+unchanged if it contains both or none of the cells of each pair; there are
+$2^8$ such sets. Leaving out the empty and the full set, we get
+\[
+ \frac{2^{16}+15\cdot2^{8}}{16}-2=4334 .
+\]
+
+From each type we fix one CI structure and compare it with all $4334$
+supports. The other structures of the type need not be tried, since renaming
+the variables renames the structure and the support together. Pairs of a
+type and a support are counted in this way. A type is removed only if every
+one of the $4334$ supports is ruled out for it.
+
+\paragraph{What the support decides.}
+Fix a support $S$. For each statement and each case, $S$ tells us which
+entries of the $2\times2$ table are positive. By Lemma~\ref{s:test} some
+statements are then decided for all tables with this support:
+\begin{itemize}
+\item a statement is \emph{forced} if all its tables are of the kind (i)
+of Lemma~\ref{s:test}; then it holds;
+\item a statement is \emph{forbidden} if at least one of its tables is of
+the kind (ii); then it fails.
+\end{itemize}
+The other statements depend on the values of the weights. So a type can be
+represented on $S$ only if it contains all forced and no forbidden
+statements. This is the \emph{support test}.
+
+\begin{example}[The support test at work]\label{s:supportexample}
+Take the support of Example 5 of the main text:
+\begin{center}
+\input{figures/hand_support}
+\end{center}
+Each column of this picture has at most two shaded cells. In the column
+$01$ they are $x_1x_2=00$ and $10$, with the same value of $x_2$. In the
+column $10$ they are $00$ and $01$, with the same value of $x_1$. So in each
+case the positive entries of the $2\times2$ table for $(X_1,X_2)$ lie in
+one row or one column, and $\ci{12}{34}$ is forced. Working through all $24$ statements in
+this way, one finds that three statements are forced,
+\[
+ \ci{12}{34},\quad\ci{14}{23},\quad\ci{23}{14},
+\]
+three are undecided,
+\[
+ \ci{12}{\0},\quad\ci{14}{\0},\quad\ci{23}{\0},
+\]
+and the other eighteen are forbidden. So at most $2^3=8$ sets of
+statements can be CI structures of tables with this support. The equations
+in Example 5 show that $\ci{12}{\0}$ and $\ci{14}{\0}$ cannot hold
+together, which excludes two of the eight.
+\end{example}
+
+\paragraph{The third step.}
+We call a support \emph{admissible} for a type if
+\begin{itemize}
+\item the type passes the support test, and
+\item the type obeys Lemma~\ref{s:connected} on this support: whenever it
+contains $\ci{ab}{cL}$ and $\ci{ac}{bL}$, with $L$ empty or $L=\{d\}$,
+and $X_b,X_c$ are not tied in any occurring case $X_L=x_L$, it also
+contains $\ci{ab}{L}$ and $\ci{ac}{L}$.
+\end{itemize}
+Whether $X_b$ and $X_c$ are tied can be seen from the support. A type that
+is not positive binary and has no admissible support is not binary. Of the
+$512$ types, $417$ are positive binary or have an admissible support.
+
+\subsection{Step 4: rules that need only part of the table}
+\label{s:partial}
+
+The proofs in Section~\ref{s:positive} assumed a positive table, but most
+of them do not use all sixteen cells. We go through them again and ask which cells they need.
+Table~\ref{s:needs} lists conditions that are sufficient; we did not try to
+make them as weak as possible. Row 6 survives in the form of the last line
+of the table. Row 4 was not used.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Rule & All these combinations must occur & Proof\\
+\midrule
+row 3, guard $\ci{ad}{c}$ & $(X_c,X_d)$ & Prop.~\ref{s:b-guarded}\\
+row 3, guard $\ci{cd}{a}$ & $(X_a,X_d)$ & Prop.~\ref{s:b-guarded}\\
+row 3, guard $\ci{ac}{\0}$, $\ci{ad}{\0}$ & none &
+ Prop.~\ref{s:b-guarded}\\
+row 3, guard $\ci{ac}{\0}$, $\ci{cd}{\0}$ & none &
+ Prop.~\ref{s:b-guarded}\\
+rows 7, 8 and 10 & none & Prop.~\ref{s:b-always}\\
+row 9 & $(X_b,X_d)$ and $(X_c,X_d)$ & Prop.~\ref{s:b-partial}\\
+row 11 & $(X_b,X_c,X_d)$ & Prop.~\ref{s:b-partial}\\
+row 12, with ``or copy'' & none & Prop.~\ref{s:b-cycle}\\
+positive slice (a new rule) & all cells with $x_d=y$, for one $y$ &
+ Prop.~\ref{s:b-slice}\\
+\bottomrule
+\end{tabular}
+\caption{The rules used in step 4. For the other four guards of row 3,
+exchange $a$ and $b$.}
+\label{s:needs}
+\end{table}
+
+\paragraph{The square with missing corners.}
+We use the square of Section~\ref{s:square} again. Now $\alpha$ and $\beta$
+are only defined at the corners $(x,y)$ that occur. A side with at most one
+occurring corner counts as flat for both functions. With this convention
+the dictionary (Lemma~\ref{s:dictionary}) remains true:
+\begin{itemize}
+\item in part (i), if only one end of the side $X_d=y$ occurs, then $X_c$
+is constant in the case $X_d=y$, and so it is independent of $X_a$; if
+neither end occurs, there is nothing to test;
+\item parts (ii), (iii) and (v) and their proofs are unchanged, where
+``constant'' means constant on the occurring corners;
+\item part (iv) rests on weak transitivity, which holds with zeros.
+\end{itemize}
+But a function that is flat on all four sides need not be constant any more:
+if only two opposite corners occur, all sides are flat.
+Lemma~\ref{s:deviations} remains true as well, if we put $F=G=0$ at the
+corners that do not occur and leave them out of the sum in part (ii).
+
+\begin{proposition}[Row 3 with zeros]\label{s:b-guarded}
+Let $\ci{ab}{d}$ and $\ci{ab}{cd}$ hold for binary variables, with or
+without zeros. Then $\ci{ac}{d}$ or $\ci{bc}{d}$ holds in each of the
+following situations, and also when $a$ and $b$ are exchanged in them:
+\begin{enumerate}
+\item[(i)] $\ci{ad}{c}$ holds, and all four combinations of values of
+$(X_c,X_d)$ occur;
+\item[(ii)] $\ci{cd}{a}$ holds, and all four combinations of values of
+$(X_a,X_d)$ occur;
+\item[(iii)] $\ci{ac}{\0}$ and $\ci{ad}{\0}$ hold;
+\item[(iv)] $\ci{ac}{\0}$ and $\ci{cd}{\0}$ hold.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+If $X_d$ is constant, the premises are $\ci{ab}{\0}$ and $\ci{ab}{c}$, and
+the claim is weak transitivity. So let $X_d$ take both values. As in
+Proposition~\ref{s:guarded}, it is enough to show that $X_a$ and $X_c$ are
+independent in both cases $X_d=0$ and $X_d=1$, or in neither.
+
+(i) All four corners of the square occur, and the proof for the first
+condition in Lemma~\ref{s:guards} applies.
+
+(iii) Suppose that $X_a$ and $X_c$ are independent in the case $X_d=0$.
+Then the value of $\alpha$ at the occurring corners with $X_d=0$ is
+$P(X_a=1\mid X_d=0)$. By $\ci{ad}{\0}$ this is $P(X_a=1)$; call it $m$. Take a corner $(x,1)$ that occurs. The
+average of $\alpha$ over the occurring corners of the vertical side
+$X_c=x$ is $m$, by $\ci{ac}{\0}$. If the corner $(x,0)$ occurs, $\alpha=m$
+there. In any case the value at $(x,1)$ has to be $m$ as well. So $X_a$ and
+$X_c$ are independent in the case $X_d=1$. The two cases can be exchanged.
+
+(ii) and (iv) are (i) and (iii) with $a$ and $c$ exchanged.
+\end{proof}
+
+\begin{proposition}[Rows 7, 8 and 10 with zeros]\label{s:b-always}
+Propositions~\ref{s:row7}, \ref{s:row8} and~\ref{s:row10} hold for all
+binary distributions, with or without zeros.
+\end{proposition}
+\begin{proof}
+\emph{Row 7.} The first case of the proof, in which one function is flat
+on both vertical sides, uses only weak transitivity, the exchange rule and
+the dictionary. None of them needs positivity. In the second case $\alpha$
+is not flat on one vertical side and $\beta$ is not flat on the other. A
+side on which a function is not flat has two occurring corners. So all four
+corners occur, and the rest of the proof applies.
+
+\emph{Row 8.} If $X_c$ is constant, then $c\CI bd$ holds. If $X_d$ is
+constant, then $d\CI ac$ holds. Otherwise $\ci{cd}{\0}$ makes all four
+corners occur, because their probabilities are products of positive
+numbers. Then the proof applies.
+
+\emph{Row 10.} As before, $F$ has the values $k,-k,k,-k$ around the square,
+and $G$ has the values $l,-l,l,-l$. If some corner does not occur, then
+$F=G=0$ there. So $k=l=0$, and $a\CI bcd$ holds. If all corners occur, the
+proof applies.
+\end{proof}
+
+\begin{proposition}[Rows 9 and 11 on a support]\label{s:b-partial}
+\begin{enumerate}
+\item[(i)] Proposition~\ref{s:row9} holds if all four combinations of
+values of $(X_b,X_d)$ and all four combinations of values of $(X_c,X_d)$
+occur.
+\item[(ii)] Proposition~\ref{s:row11} holds if all eight combinations of
+values of $(X_b,X_c,X_d)$ occur.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(i) The proof uses the numbers $u_z=P(X_c=1\mid X_b=z,X_d=y)$ and
+$\alpha(x,y)$. They are defined when the combinations $(z,y)$ and $(x,y)$
+occur. If a combination of values of all three variables does not occur, it
+has weight zero in the average over $X_c$ and does no harm.
+
+(ii) The proof uses conditional probabilities given $(X_b,X_c,X_d)$ or a
+part of them, and it uses that
+$P(X_d=1\mid X_b=z,X_c=x)>0$. All this is available.
+\end{proof}
+
+\begin{proposition}[Row 12, or copy]\label{s:b-cycle}
+For binary variables, with or without zeros: if $\ci{ab}{c}$,
+$\ci{ab}{d}$, $\ci{ac}{d}$ and $\ci{bc}{d}$ hold, then $\ci{ad}{\0}$ or
+$\ci{bd}{\0}$ holds, or $X_d$ is a copy of $X_c$. In the last case the
+eight statements of Lemma~\ref{s:copy} hold for the pair $c,d$.
+\end{proposition}
+\begin{proof}
+A constant variable is independent of all others. So if $X_a$, $X_b$ or
+$X_d$ is constant, $\ci{ad}{\0}$ or $\ci{bd}{\0}$ holds. If only $X_c$ is
+constant, $\ci{ab}{c}$ says the same as $\ci{ab}{\0}$. Weak transitivity,
+applied to $\ci{ab}{\0}$ and $\ci{ab}{d}$, gives the claim.
+
+If no variable is constant, Lemma~\ref{s:corr} applies, and as in the proof
+of Proposition~\ref{s:row12} we get
+$r_{ad}\,r_{bd}\,(1-r_{cd}^2)=0$. If the last factor is zero, $X_c$ and
+$X_d$ have correlation $1$ or $-1$. So each of them is a copy of the other,
+and the eight statements hold by the second part of the proof of
+Lemma~\ref{s:copy}.
+\end{proof}
+
+\begin{proposition}[A positive slice]\label{s:b-slice}
+For binary variables, with or without zeros, suppose that $\ci{ad}{bc}$,
+$\ci{bc}{ad}$, $\ci{ab}{\0}$ and $\ci{ac}{\0}$ hold. If, for one value
+$y$, all eight cells with $x_d=y$ have positive probability, then
+$a\CI bc$.
+\end{proposition}
+\idea This is the argument of row 6. The odds of $X_a=1$ are a product of a
+function of $X_b$ and a function of $X_c$. The positive slice is where we
+see this, and $\ci{ad}{bc}$ carries it over to the whole table.
+\begin{proof}
+Look at the cases with $X_d=y$. By $\ci{bc}{ad}$, $X_b$ and $X_c$ are
+independent there once $X_a$ is known. So the probability of the cell
+$(x_a,x_b,x_c,y)$ is a function of $(x_a,x_b)$ times a function of
+$(x_a,x_c)$. The odds of $X_a=1$ given $X_b,X_c$ and $X_d=y$ are therefore
+a function of $X_b$ times a function of $X_c$, and their logarithm has the
+form $T=h+mX_b+nX_c$.
+
+By $\ci{ad}{bc}$ the probability of $X_a=1$ given $X_b,X_c,X_d$ does not
+depend on $X_d$. So $s(T)$, with $s(t)=e^t/(1+e^t)$, is the probability of
+$X_a=1$ given $X_b,X_c$ in the whole table.
+
+By $\ci{ab}{\0}$ and $\ci{ac}{\0}$, $X_a$ is uncorrelated with $X_b$ and
+$X_c$, and hence with $T$. So
+$0=\operatorname{Cov}(X_a,T)=\operatorname{Cov}(s(T),T)$. By
+Lemma~\ref{s:monotone}, $T$ is constant. So the probability of $X_a=1$
+given $X_b,X_c$ is constant, which is $a\CI bc$.
+\end{proof}
+
+\paragraph{The fourth step.}
+For each of the $417$ types and each support that is admissible for it, we
+try the rules of Table~\ref{s:needs}, for all ways of assigning the indices
+to the letters. A rule is only used if the support contains what the second
+column of the table asks for. In row 12 the alternative ``copy'' counts
+only if the type contains the eight statements for the pair $c,d$. If the
+type breaks one of the rules, the support is discarded. A type that is not
+positive binary and has no support left is not binary. This leaves $337$
+types.
+
+Steps 3 and 4 are carried out by the program \texttt{paper/supports.py}. It
+was written from this description, and it confirms that none of the $275$
+binary types is lost.
+
+\paragraph{A remark on row 5.}
+One more rule of Table 2 holds for all binary distributions. It was not
+used in the five steps.
+
+\begin{proposition}[Row 5 with zeros]\label{s:b-row5}
+Proposition~\ref{s:row5} holds for all binary distributions, with or
+without zeros.
+\end{proposition}
+\begin{proof}
+\emph{All four corners of the square occur.} By part (iii) of the
+dictionary, $\ci{ac}{bd}$ holds if $\alpha$ is flat on both horizontal
+sides, and similarly for the other three conclusions. The proof of
+Proposition~\ref{s:row5} uses only this, part (iv) of the dictionary, and
+that the corners $e$ and $e'$ have positive probability. So it applies.
+
+\emph{At least one corner is missing.} Then at most one horizontal side has
+two occurring corners. By part (iv) of the dictionary, $\alpha$ or $\beta$
+is flat on it. On the other horizontal side both functions are flat by our
+convention. So one function, say $\alpha$, is flat on both horizontal
+sides. This is $\ci{ac}{d}$. Together with $\ci{ab}{cd}$, combining gives
+$a\CI bc\mid d$, and moving gives $\ci{ac}{bd}$. If the function is
+$\beta$, we get $\ci{bc}{ad}$ in the same way.
+\end{proof}
+
+Each of the other rows of Table 2, namely 1, 3, 4, 6, 9, 11 and 12, is broken
+by at least one of the $275$ tables of the catalogue. The program
+\texttt{paper/rules.py} checks this.
+
+Row 5 excludes one of the $62$ types that are left to the last step,
+together with $27$ of its $475$ cases. So for this type the result does not
+depend on the solver. We keep the numbers of the computation as it was
+carried out.
+
+\subsection{Step 5: polynomial equations}\label{s:laststep}
+
+Of the $337$ types, $275$ are in the catalogue. The other $62$ still have
+supports left. There are $475$ pairs of such a type and a support. For each
+pair we have to show that no table with this support represents this type.
+
+\paragraph{The conditions.}
+Give each cell of the support an unknown positive weight, and the other
+cells the weight zero. Each determinant \eqref{s:det} is then a polynomial
+in the unknown weights. The table represents the type exactly when
+\begin{itemize}
+\item for every statement in the type, all its determinants are zero;
+\item for every statement not in the type, at least one of its
+determinants is not zero.
+\end{itemize}
+The question is whether positive numbers exist that satisfy all these
+conditions. Only the ratios of the weights matter, so one of them can be
+set to $1$.
+
+\paragraph{The result.}
+In all $475$ cases there are no such numbers. This was decided by the
+program Z3; Section~\ref{s:computations} says what is trusted here. For three
+supports the argument is simple enough to be done by hand; this settles four
+of the $475$ cases. The examples show two typical ways in which a case can
+fail: the equations contradict each other, or they force a statement that is
+not in the type.
+
+\begin{example}[The equations contradict each other]\label{s:hand1}
+This is Example 5 of the main text, with the support shown in
+Example~\ref{s:supportexample}. The determinants of $\ci{12}{\0}$ and
+$\ci{14}{\0}$ are $(p+q)t-rs$ and $(q+r)s-pt$. Their sum is $q(s+t)>0$. So
+the two statements cannot both hold. This settles two of the $62$
+types on this support, those of
+$\{\ci{12}{\0},\ci{12}{34},\ci{14}{\0},\ci{14}{23},\ci{23}{14}\}$ and of the
+same set with $\ci{23}{\0}$ added.
+\end{example}
+
+\begin{example}[Again a contradiction]\label{s:hand2}
+Let the cells of the support and their weights be
+\begin{center}
+\begin{tabular}{@{}lcccccc@{}}
+cell $x_1x_2x_3x_4$ & $0000$&$0011$&$0100$&$0101$&$1000$&$1100$\\
+weight & $p$&$q$&$r$&$s$&$t$&$u$
+\end{tabular}
+\end{center}
+In the case $X_3=0$ all cells except $0011$ remain, and the tables for
+$\ci{12}{3}$ and, in the case $X_4=0$, for $\ci{12}{4}$ are
+\[
+ X_3=0:\ \begin{array}{c|cc}&x_2=0&x_2=1\\\hline
+ x_1=0&p&r+s\\x_1=1&t&u\end{array}
+ \qquad\qquad
+ X_4=0:\ \begin{array}{c|cc}&x_2=0&x_2=1\\\hline
+ x_1=0&p&r\\x_1=1&t&u\end{array}
+\]
+The first statement needs $pu=(r+s)t$ and the second $pu=rt$. Both together
+give $st=0$, which is impossible. So $\ci{12}{3}$ and $\ci{12}{4}$ cannot
+both hold. This settles the type of
+$\{\ci{12}{3},\ci{12}{4},\ci{12}{34},\ci{13}{4},\ci{13}{24}\}$ on this support.
+\end{example}
+
+\begin{example}[A statement outside the type is forced]\label{s:hand3}
+Let the cells of the support and their weights be
+\begin{center}
+\begin{tabular}{@{}lcccccc@{}}
+cell $x_1x_2x_3x_4$ & $0001$&$0010$&$0100$&$1001$&$1010$&$1100$\\
+weight & $p$&$q$&$r$&$s$&$t$&$u$
+\end{tabular}
+\end{center}
+In every cell exactly one of $x_2,x_3,x_4$ is $1$. We ask for the type of
+the set
+\[
+ \{\ci{12}{\0},\ \ci{12}{34},\ \ci{13}{\0},\ \ci{13}{24},\ \ci{14}{\0},\
+ \ci{14}{23}\}.
+\]
+The determinants of $\ci{12}{\0}$ and $\ci{14}{\0}$ are
+\[
+ \Delta_{12}=(p+q)u-r(s+t),\qquad \Delta_{14}=(q+r)s-p(t+u).
+\]
+Multiplying out, one finds
+\[
+ p\,\Delta_{12}-r\,\Delta_{14}=(p+q+r)\,(pu-rs).
+\]
+If the two statements hold, the left side is zero, so $pu-rs=0$. This is
+the determinant of $\ci{12}{3}$ in the case $X_3=0$. In the case $X_3=1$
+the variable $X_2$ is constant. Hence $\ci{12}{3}$ holds as well. But it is
+not in the set. So no table with this support represents the set, although
+its equations can be solved: with all six weights equal to $1$, all six
+statements hold.
+\end{example}
+
+\paragraph{A change of unknowns.}
+In $14$ of the $475$ cases the conditions were given to the solver in other
+unknowns. No solution is lost by this, for the following reason.
+
+The determinants of a statement such as $\ci{12}{34}$ involve single
+cells. So, if they are not decided by the support, they are equations of
+the form $w_xw_y=w_uw_v$. For the logarithms of the weights this is a
+linear equation,
+\[
+ \log w_x+\log w_y=\log w_u+\log w_v .
+\]
+The solutions of a system of linear equations with whole-number
+coefficients are the combinations of finitely many solutions, which can be
+chosen with whole-number entries. Going back from logarithms to weights,
+all positive solutions are products of powers of new positive unknowns
+$t_1,t_2,\dots$, with whole-number exponents. For example, the positive
+solutions of $w_1w_2=w_3w_4$ are $w_1=t_1t_2$, $w_2=t_3t_4$,
+$w_3=t_1t_3$, $w_4=t_2t_4$. If negative exponents appear, multiplying all
+weights by a common factor removes them and changes no statement. The
+solver was then asked whether the remaining conditions can be met by
+positive numbers $t_1,t_2,\dots$.
+
+\subsection{Proof of Theorem 1}\label{s:thmone}
+
+\begin{proof}
+Part (b) is Theorem~\ref{s:155}.
+
+(a) Every binary CI structure is discrete. By the five steps, its type is
+one of $275$ types. Each of these is represented by a table of whole-number
+weights in Appendix B of the main text. That the table represents its type
+is checked by evaluating its $54$ determinants. So exactly $275$ types are
+binary. The number of CI structures in a type is the number of different
+structures that arise by renaming the variables. Adding up these numbers
+gives $3883$ for all $275$ types and $2045$ for the $155$ positive ones.
+
+(c) follows by subtraction: $275-155=120$ and $3883-2045=1838$.
+
+(d) The tables in Appendix B consist of whole numbers. For the types 1--155
+all of them are positive. Dividing by their sum gives rational
+probabilities.
+\end{proof}

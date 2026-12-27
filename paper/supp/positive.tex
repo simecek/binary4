@@ -1,0 +1,686 @@
+\section{Rules for positive binary variables}\label{s:positive}
+
+This section proves the rules of Table 2 of the main text. The variables
+$X_1,\dots,X_4$ are binary, and $a,b,c,d$ stand for the four indices in
+any order. ``Positive'' means that all sixteen cells have positive
+probability. We sort the rules by the method of proof:
+\begin{itemize}
+\item row 2 (weak transitivity) splits a covariance;
+\item rows 3, 5, 7, 8, 9, 10 and 11 are proved with one picture, two
+functions on a square;
+\item rows 4 and 6 use that the table is a product of simple factors;
+\item row 12 multiplies correlations.
+\end{itemize}
+Row 1 is Lemma~\ref{s:intersection}. Rows 3--12 are also shown as
+pictures for $a,b,c,d=1,2,3,4$, as in the main text: the statements on the left force
+the red statements in at least one of the pictures on the right.
+
+We say that $X_a$ and $X_c$ are independent \emph{in the case $X_d=y$} if
+the $2\times2$ table of $(X_a,X_c)$ formed from the cells with $x_d=y$
+passes the test. So $\ci{ac}{d}$ holds when $X_a$ and $X_c$ are independent
+in both cases $X_d=0$ and $X_d=1$.
+
+\subsection{Weak transitivity (row 2)}
+
+\begin{lemma}[Weak transitivity; Lemma 3]\label{s:wt}
+For binary variables, with or without zero probabilities:
+if $\ci{ab}{\0}$ and $\ci{ab}{c}$ hold, then $\ci{ac}{\0}$ or
+$\ci{bc}{\0}$ holds.
+\end{lemma}
+\begin{proof}
+If $X_c$ is constant, both conclusions hold. Otherwise put $q=P(X_c=1)$,
+$\alpha_x=P(X_a=1\mid X_c=x)$ and $\beta_x=P(X_b=1\mid X_c=x)$. Split the
+covariance of $X_a$ and $X_b$ by \eqref{s:totalcov} with $W=X_c$. The left
+side is zero by $\ci{ab}{\0}$, and the part inside the groups is zero by
+$\ci{ab}{c}$. So the part between the groups is zero, too. There are only
+two groups, and this part is
+\[
+ q(1-q)(\alpha_1-\alpha_0)(\beta_1-\beta_0).
+\]
+Hence $\alpha_1=\alpha_0$, which is $\ci{ac}{\0}$, or $\beta_1=\beta_0$,
+which is $\ci{bc}{\0}$.
+\end{proof}
+
+\subsection{Two functions on a square}\label{s:square}
+
+For the next seven rules we fix $c$ and $d$ and look at the four
+combinations of values of $(X_c,X_d)$. We draw them as the corners of a
+square. At each corner $(x,y)$ we write two numbers:
+\[
+ \alpha(x,y)=P(X_a=1\mid X_c=x,X_d=y),\qquad
+ \beta(x,y)=P(X_b=1\mid X_c=x,X_d=y).
+\]
+\begin{center}
+\begin{tikzpicture}[x=3.6cm,y=1.9cm,font=\small]
+\draw[line width=0.6pt] (0,0) rectangle (1,1);
+\foreach \x/\y in {0/0,1/0,0/1,1/1} {\fill (\x,\y) circle[radius=1.6pt];}
+\node[anchor=north east] at (0,0) {$\alpha(0,0),\ \beta(0,0)$};
+\node[anchor=north west] at (1,0) {$\alpha(1,0),\ \beta(1,0)$};
+\node[anchor=south east] at (0,1) {$\alpha(0,1),\ \beta(0,1)$};
+\node[anchor=south west] at (1,1) {$\alpha(1,1),\ \beta(1,1)$};
+\node[anchor=north] at (0.5,0) {side $X_d=0$};
+\node[anchor=south] at (0.5,1) {side $X_d=1$};
+\node[anchor=east] at (-0.03,0.5) {side $X_c=0$};
+\node[anchor=west] at (1.03,0.5) {side $X_c=1$};
+\end{tikzpicture}
+\end{center}
+On the two horizontal sides $X_d$ is fixed and $X_c$ changes. On the two
+vertical sides $X_c$ is fixed and $X_d$ changes. We say that $\alpha$ is
+\emph{flat} on a side if it has the same value at both ends of it.
+
+Statements about $X_a$, $X_c$, $X_d$ can be read off $\alpha$, and
+statements about $X_b$, $X_c$, $X_d$ can be read off $\beta$. If
+$\ci{ab}{cd}$ holds, the two functions also tell us how $X_a$ and $X_b$
+are related. The next lemma is the dictionary.
+
+\begin{lemma}[Dictionary]\label{s:dictionary}
+For a positive binary distribution:
+\begin{enumerate}
+\item[(i)] $X_a$ and $X_c$ are independent in the case $X_d=y$ exactly when
+$\alpha$ is flat on the side $X_d=y$. So $\ci{ac}{d}$ holds exactly when
+$\alpha$ is flat on both horizontal sides, and $\ci{ad}{c}$ holds exactly when
+$\alpha$ is flat on both vertical sides.
+\item[(ii)] $a\CI cd$ holds exactly when $\alpha$ is constant.
+\end{enumerate}
+The same is true for $b$ and $\beta$. If, in addition, $\ci{ab}{cd}$
+holds, then:
+\begin{enumerate}
+\item[(iii)] the probability of $X_a=1$ given all three other variables is
+$\alpha(X_c,X_d)$; in particular, if $\alpha$ is constant, then
+$a\CI bcd$;
+\item[(iv)] if $\ci{ab}{d}$ holds, then on each horizontal side at least
+one of $\alpha$, $\beta$ is flat; if $\ci{ab}{c}$ holds, the same is true
+for each vertical side;
+\item[(v)] $\operatorname{Cov}(X_a,X_b)$ is the covariance of the random
+numbers $\alpha(X_c,X_d)$ and $\beta(X_c,X_d)$. So this covariance is zero
+exactly when $\ci{ab}{\0}$ holds.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) and (ii) are \eqref{s:onenumber}.
+
+(iii) By $\ci{ab}{cd}$, learning $X_b$ changes nothing once $X_c$ and $X_d$
+are known.
+
+(iv) Look only at the cases with $X_d=y$. There $X_a$ and $X_b$ are
+independent, by $\ci{ab}{d}$, and they remain independent when $X_c$
+becomes known, by $\ci{ab}{cd}$. Weak transitivity (Lemma~\ref{s:wt}),
+applied among these cases, says that $X_c$ is independent of $X_a$ or of
+$X_b$ there. By (i) this means that $\alpha$ or $\beta$ is flat on the side
+$X_d=y$. For vertical sides exchange the names $c$ and $d$.
+
+(v) Split the covariance by \eqref{s:totalcov} with $W=(X_c,X_d)$. The part
+inside the groups is zero by $\ci{ab}{cd}$. The part between the groups is
+the covariance of $\alpha(X_c,X_d)$ and $\beta(X_c,X_d)$.
+\end{proof}
+
+Part (iv) is where the trap of the main text sits: on one horizontal side
+it may be $\alpha$ that is flat, and on the other one $\beta$. Most of the
+rules below deal with this possibility.
+
+\subsection{Guarded weak transitivity (row 3)}
+
+\begin{lemma}[Guards]\label{s:guards}
+For a positive binary distribution, suppose that one of the following four
+conditions holds:
+\[
+ \ci{ad}{c};\qquad \ci{cd}{a};\qquad
+ \ci{ac}{\0}\text{ and }\ci{ad}{\0};\qquad
+ \ci{ac}{\0}\text{ and }\ci{cd}{\0}.
+\]
+Then $\alpha$ is flat on both horizontal sides or on neither.
+\end{lemma}
+\begin{proof}
+\emph{First condition.} By $\ci{ad}{c}$, $\alpha$ is flat on the vertical
+sides. So its two values on the upper side are the same as its two values
+on the lower side. Either both sides are flat or none is.
+
+\emph{Third condition.} Suppose that $\alpha$ is flat on one horizontal
+side, say on $X_d=0$. Its value there is
+$P(X_a=1\mid X_d=0)=P(X_a=1)$, by $\ci{ad}{\0}$. Call this number $m$. Now
+look at a vertical side $X_c=x$. The average of $\alpha$ over this side,
+with positive weights, is $P(X_a=1\mid X_c=x)$, which is also $m$, by
+$\ci{ac}{\0}$. One end of the side has the value $m$, so the other end has
+it, too. This is true for both vertical sides. So $\alpha=m$ at both ends
+of the side $X_d=1$, and $\alpha$ is flat there.
+
+\emph{Second and fourth condition.} They are the first and the third with
+$a$ and $c$ exchanged. By the dictionary, ``$\alpha$ is flat on the side
+$X_d=y$'' means that $X_a$ and $X_c$ are independent in the case $X_d=y$.
+This does not change when $a$ and $c$ are exchanged.
+\end{proof}
+
+\begin{proposition}[Row 3; Lemma 4]\label{s:guarded}
+For a positive binary distribution, suppose that $\ci{ab}{d}$ and
+$\ci{ab}{cd}$ hold. If one of the conditions of Lemma~\ref{s:guards}
+holds, or one of them with $a$ replaced by $b$, then $\ci{ac}{d}$ or
+$\ci{bc}{d}$ holds.
+\end{proposition}
+The picture shows the rule for the first condition.
+\rulepicture{3}
+\begin{proof}
+By part (iv) of the dictionary, on each of the two horizontal sides
+$\alpha$ or $\beta$ is flat. Suppose that a condition of
+Lemma~\ref{s:guards} holds. If $\alpha$ is flat on both horizontal sides,
+then $\ci{ac}{d}$ holds. If $\alpha$ is flat on neither, then $\beta$ is
+flat on both, and $\ci{bc}{d}$ holds. The argument with $a$ and $b$
+exchanged is the same.
+\end{proof}
+
+The proof uses only one property of the conditions: $\alpha$ is flat on
+both horizontal sides or on neither. We will use it once more for row 4.
+
+\subsection{Row 5}
+
+\begin{proposition}[Row 5]\label{s:row5}
+For a positive binary distribution, if $\ci{ab}{\0}$, $\ci{ab}{c}$,
+$\ci{ab}{d}$ and $\ci{ab}{cd}$ hold, then at least one of $\ci{ac}{bd}$,
+$\ci{ad}{bc}$, $\ci{bc}{ad}$, $\ci{bd}{ac}$ holds.
+\end{proposition}
+\rulepicture{5}
+\idea If none of the four conclusions holds, the flat sides have to be
+arranged as in Figure~\ref{s:cornerfigure}. Then $\alpha$ is raised or
+lowered at one corner only, and $\beta$ at the opposite corner only. Two
+such functions cannot have covariance zero.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[x=1.7cm,y=1.7cm,font=\small]
+\begin{scope}
+\draw[black!35,line width=0.6pt,densely dotted] (0,0) rectangle (1,1);
+\draw[forced,line width=1.8pt] (1,0)--(0,0)--(0,1);
+\foreach \x/\y in {0/0,1/0,0/1} {\fill (\x,\y) circle[radius=2pt];}
+\draw[fill=white,line width=0.8pt] (1,1) circle[radius=3pt];
+\node[anchor=south west] at (1,1) {$e$: $\alpha_0+u$};
+\node[anchor=north east] at (0,0) {$\alpha_0$};
+\node[anchor=north west] at (1,0) {$\alpha_0$};
+\node[anchor=south east] at (0,1) {$\alpha_0$};
+\node at (0.5,-0.55) {the function $\alpha$};
+\end{scope}
+\begin{scope}[xshift=6.6cm]
+\draw[black!35,line width=0.6pt,densely dotted] (0,0) rectangle (1,1);
+\draw[second,line width=1.8pt] (1,0)--(1,1)--(0,1);
+\foreach \x/\y in {1/1,1/0,0/1} {\fill (\x,\y) circle[radius=2pt];}
+\draw[fill=white,line width=0.8pt] (0,0) circle[radius=3pt];
+\node[anchor=north east] at (0,0) {$e'$: $\beta_0+v$};
+\node[anchor=south west] at (1,1) {$\beta_0$};
+\node[anchor=north west] at (1,0) {$\beta_0$};
+\node[anchor=south east] at (0,1) {$\beta_0$};
+\node at (0.5,-0.55) {the function $\beta$};
+\end{scope}
+\end{tikzpicture}
+\caption{Proof of row 5. The thick sides are the flat ones. The four thick
+sides together are the four sides of the square, so $\alpha$ is flat
+exactly where $\beta$ is not.}
+\label{s:cornerfigure}
+\end{figure}
+
+\begin{proof}
+By part (iii) of the dictionary, $\ci{ac}{bd}$ holds when $\alpha$ is flat
+on both horizontal sides, and $\ci{ad}{bc}$ when it is flat on both
+vertical sides. The other two conclusions say the same about $\beta$. By
+part (iv), at least one of $\alpha,\beta$ is flat on each of the four
+sides.
+
+Suppose that none of the four conclusions holds. Look at the two horizontal
+sides. Neither function is flat on both, but on each side one of them is.
+So one side is flat for $\alpha$ only and the other one for $\beta$ only.
+The same is true for the two vertical sides. So $\alpha$ is flat on one
+horizontal and one vertical side, and not on the other two.
+
+The two flat sides of $\alpha$ meet in a corner; call it $e'$. (In
+Figure~\ref{s:cornerfigure} they are the sides $X_c=0$ and $X_d=0$, which
+meet in $(0,0)$.) So $\alpha$
+has the same value $\alpha_0$ at three corners, and a different value
+$\alpha_0+u$ at the corner $e$ opposite to $e'$. The flat sides of $\beta$
+are the other two sides. They meet in $e$. So $\beta$ has the same value
+$\beta_0$ at three corners and a different value $\beta_0+v$ at the corner
+$e'$.
+
+Let $\pi$ and $\pi'$ be the probabilities of the corners $e$ and $e'$. The
+functions $\alpha-\alpha_0$ and $\beta-\beta_0$ are never different from
+zero at the same corner, so the mean of their product is zero. Their means
+are $u\pi$ and $v\pi'$. By part (v) of the dictionary,
+\[
+ \operatorname{Cov}(X_a,X_b)=0-u\pi\cdot v\pi'\neq0 .
+\]
+This contradicts $\ci{ab}{\0}$.
+\end{proof}
+
+\subsection{Row 7}
+
+\begin{proposition}[Row 7]\label{s:row7}
+For a positive binary distribution, if $\ci{ab}{cd}$, $\ci{ab}{c}$,
+$\ci{ad}{\0}$ and $\ci{bd}{\0}$ hold, then $d\CI ab$ or $\ci{cd}{\0}$
+holds.
+\end{proposition}
+\rulepicture{7}
+\idea On each vertical side one of the two functions is flat. If it is the
+same function on both sides, the exchange rule finishes the proof. If it is
+not, $\alpha$ or $\beta$ has a fixed value at every corner. Then the
+probability of $X_a=X_b=1$ can be computed from numbers that do not depend
+on $X_d$.
+
+\begin{proof}
+By part (iv) of the dictionary, on each vertical side $\alpha$ or $\beta$
+is flat.
+
+\emph{First case: one function is flat on both vertical sides.} Let it be
+$\alpha$; for $\beta$ exchange the names $a$ and $b$. Then $\ci{ad}{c}$
+holds. Together with $\ci{ad}{\0}$, weak transitivity gives $\ci{cd}{\0}$
+or $\ci{ac}{\0}$. If $\ci{cd}{\0}$ holds, we are done. If $\ci{ac}{\0}$
+holds, we use the exchange rule twice:
+\begin{itemize}
+\item $\ci{ac}{\0}$ and $\ci{ad}{c}$ give $a\CI cd$. So $\alpha$ is
+constant, and $a\CI bcd$ by part (iii) of the dictionary. In particular,
+$\ci{ad}{b}$ holds.
+\item $\ci{bd}{\0}$ and $\ci{ad}{b}$ give $d\CI ab$.
+\end{itemize}
+
+\emph{Second case: $\alpha$ is flat on one vertical side and $\beta$ on the
+other.} Let $\alpha^*$ be the value of $\alpha$ at both ends of the first
+side, and $\beta^*$ the value of $\beta$ at both ends of the second. Every
+corner lies on one of the two sides. So at every corner
+\[
+ (\alpha-\alpha^*)(\beta-\beta^*)=0 .
+\]
+By $\ci{ab}{cd}$ the left side is the mean of
+$(X_a-\alpha^*)(X_b-\beta^*)$ given $X_c$ and $X_d$. So this mean is zero
+for all values of $X_c$ and $X_d$, and therefore also when only $X_d$ is
+given. Multiplying out,
+\[
+ \E[X_aX_b\mid X_d=y]
+ =\alpha^*\,\E[X_b\mid X_d=y]+\beta^*\,\E[X_a\mid X_d=y]-\alpha^*\beta^* .
+\]
+By $\ci{ad}{\0}$ and $\ci{bd}{\0}$ the two means on the right do not depend
+on $y$. So the left side does not depend on $y$ either. Thus the three
+numbers
+\[
+ P(X_a=1),\qquad P(X_b=1),\qquad P(X_a=1\text{ and }X_b=1)
+\]
+are the same in the case $X_d=0$ and in the case $X_d=1$. They determine
+the $2\times2$ table of $(X_a,X_b)$. Hence $d\CI ab$.
+\end{proof}
+
+\subsection{Rows 8 and 10: deviations from the mean}
+
+These two rules have premises such as $\ci{ac}{\0}$, which speak about
+averages over a side of the square. For them it is useful to replace
+$\alpha$ and $\beta$ by their \emph{weighted deviations}. Let
+$\pi(x,y)$ be the probability of the corner $(x,y)$ and put
+\[
+ F(x,y)=\pi(x,y)\bigl(\alpha(x,y)-P(X_a=1)\bigr),\qquad
+ G(x,y)=\pi(x,y)\bigl(\beta(x,y)-P(X_b=1)\bigr).
+\]
+
+\begin{lemma}[Deviations]\label{s:deviations}
+For a positive binary distribution:
+\begin{enumerate}
+\item[(i)] $\ci{ac}{\0}$ holds exactly when the two values of $F$ on each
+vertical side add up to zero, and $\ci{ad}{\0}$ holds exactly when the two
+values of $F$ on each horizontal side do. The same is true for $b$ and $G$.
+\item[(ii)] If $\ci{ab}{cd}$ holds, then
+$\displaystyle
+ \operatorname{Cov}(X_a,X_b)=\sum_{x,y}\frac{F(x,y)\,G(x,y)}{\pi(x,y)}$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) The number $P(X_a=1\mid X_c=x)$ is the average of $\alpha$ over the
+side $X_c=x$ with the weights $\pi(x,0)$ and $\pi(x,1)$. It is equal to
+$P(X_a=1)$ exactly when $F(x,0)+F(x,1)=0$. For the horizontal sides
+exchange $c$ and $d$.
+
+(ii) The covariance of $\alpha(X_c,X_d)$ and $\beta(X_c,X_d)$ is the sum
+of $\pi\cdot(\alpha-P(X_a=1))\cdot(\beta-P(X_b=1))$ over the four corners.
+Now use part (v) of the dictionary.
+\end{proof}
+
+\begin{proposition}[Row 10]\label{s:row10}
+For a positive binary distribution, if $\ci{ab}{cd}$, $\ci{ab}{\0}$,
+$\ci{ac}{\0}$, $\ci{ad}{\0}$, $\ci{bc}{\0}$ and $\ci{bd}{\0}$ hold, then
+$a\CI bcd$ or $b\CI acd$ holds.
+\end{proposition}
+\rulepicture{10}
+\begin{proof}
+By $\ci{ac}{\0}$ and $\ci{ad}{\0}$ the values of $F$ add up to zero on
+every side of the square. So the sign changes along every side, and for
+some number $k$
+\[
+ F(0,0)=F(1,1)=k,\qquad F(0,1)=F(1,0)=-k .
+\]
+In the same way, by $\ci{bc}{\0}$ and $\ci{bd}{\0}$, there is a number $l$
+with $G(0,0)=G(1,1)=l$ and $G(0,1)=G(1,0)=-l$. So $FG=kl$ at every corner.
+By $\ci{ab}{\0}$ and Lemma~\ref{s:deviations},
+\[
+ 0=\operatorname{Cov}(X_a,X_b)=kl\sum_{x,y}\frac1{\pi(x,y)} .
+\]
+The sum is positive, so $k=0$ or $l=0$. If $k=0$, then $\alpha$ is constant
+and $a\CI bcd$ by part (iii) of the dictionary. If $l=0$, then $b\CI acd$
+in the same way.
+\end{proof}
+
+\begin{proposition}[Row 8]\label{s:row8}
+For a positive binary distribution, if $\ci{ab}{cd}$, $\ci{ab}{\0}$,
+$\ci{bc}{\0}$, $\ci{cd}{\0}$ and $\ci{ad}{\0}$ hold, then $d\CI ac$ or
+$c\CI bd$ holds.
+\end{proposition}
+\rulepicture{8}
+\begin{proof}
+There are fewer premises than in row 10, so $F$ and $G$ each keep two free
+numbers. By $\ci{ad}{\0}$ the values of $F$ add up to zero on each horizontal
+side, and by $\ci{bc}{\0}$ those of $G$ do on each vertical side. So
+\begin{align*}
+ F(0,y)&=k_y,& F(1,y)&=-k_y,\\
+ G(x,0)&=l_x,& G(x,1)&=-l_x
+\end{align*}
+with some numbers $k_0,k_1,l_0,l_1$. By $\ci{cd}{\0}$ the probabilities of
+the corners are products, $\pi(x,y)=r_x\,s_y$, where $r_x=P(X_c=x)$ and
+$s_y=P(X_d=y)$. By $\ci{ab}{\0}$ and Lemma~\ref{s:deviations},
+\begin{align*}
+ 0=\operatorname{Cov}(X_a,X_b)
+ &=\frac{k_0l_0}{r_0s_0}-\frac{k_0l_1}{r_1s_0}
+  -\frac{k_1l_0}{r_0s_1}+\frac{k_1l_1}{r_1s_1}\\
+ &=\Bigl(\frac{k_0}{s_0}-\frac{k_1}{s_1}\Bigr)
+   \Bigl(\frac{l_0}{r_0}-\frac{l_1}{r_1}\Bigr).
+\end{align*}
+So one of the two factors is zero.
+
+Suppose that $k_0/s_0=k_1/s_1$. On the side $X_c=0$ the deviation
+$\alpha-P(X_a=1)=F/\pi$ is $k_0/(r_0s_0)$ at one end and $k_1/(r_0s_1)$ at
+the other. These numbers are equal, so $\alpha$ is flat on this side. In
+the same way it is flat on the side $X_c=1$. Hence $\ci{ad}{c}$ holds.
+Together with $\ci{cd}{\0}$, the exchange rule gives $d\CI ac$.
+
+If $l_0/r_0=l_1/r_1$, then in the same way $\beta$ is flat on both
+horizontal sides. So $\ci{bc}{d}$ holds, and with $\ci{cd}{\0}$ we get
+$c\CI bd$.
+\end{proof}
+
+\subsection{Rows 9 and 11: averaging over one variable}
+
+\begin{proposition}[Row 9]\label{s:row9}
+For a positive binary distribution, if $\ci{ab}{cd}$, $\ci{ad}{b}$ and
+$\ci{cd}{b}$ hold, then $c\CI bd$ or $\ci{ab}{c}$ holds.
+\end{proposition}
+\rulepicture{9}
+\begin{proof}
+Put $u_z=P(X_c=1\mid X_b=z,X_d=y)$. By $\ci{cd}{b}$ this number does not
+depend on $y$. By part (iii) of the dictionary, the probability of $X_a=1$
+given $X_b=z$, $X_c=x$, $X_d=y$ is $\alpha(x,y)$. Averaging over the two
+values of $X_c$,
+\[
+ P(X_a=1\mid X_b=z,X_d=y)=(1-u_z)\,\alpha(0,y)+u_z\,\alpha(1,y).
+\]
+By $\ci{ad}{b}$ the left side is the same for $y=0$ and $y=1$. Let
+$d_x=\alpha(x,1)-\alpha(x,0)$ be the change of $\alpha$ along the vertical
+side $X_c=x$. Then
+\[
+ (1-u_z)\,d_0+u_z\,d_1=0\qquad\text{for }z=0\text{ and }z=1 .
+\]
+
+If $u_0=u_1$, the probability of $X_c=1$ given $X_b$ and $X_d$ is always
+the same. This is $c\CI bd$.
+
+If $u_0\ne u_1$, subtracting the two equations gives
+$(u_1-u_0)(d_1-d_0)=0$, so $d_0=d_1$, and then both are zero. So $\alpha$
+depends on $X_c$ only. Since $\alpha$ is the probability of $X_a=1$ given
+all other variables, $a\CI bd\mid c$ holds, and with it $\ci{ab}{c}$.
+\end{proof}
+
+\begin{proposition}[Row 11]\label{s:row11}
+For a positive binary distribution, if $\ci{ab}{d}$, $\ci{ab}{cd}$ and
+$\ci{ac}{b}$ hold, then $\ci{ac}{d}$, $\ci{bc}{d}$ or $\ci{bc}{\0}$
+holds.
+\end{proposition}
+\rulepicture{11}
+\idea The only difficulty is the switch that we know from the trap in the
+main text: $\alpha$ is flat on one horizontal side and $\beta$ on the
+other. We show that $\ci{ac}{b}$ then forces the table of $X_b$ and $X_c$ to
+be a product.
+
+\begin{proof}
+By part (iv) of the dictionary, on each horizontal side $\alpha$ or
+$\beta$ is flat. If one function is flat on both, $\ci{ac}{d}$ or
+$\ci{bc}{d}$ holds. Otherwise the alternative switches. After exchanging
+the values of $X_d$ if necessary, $\alpha$ is flat on the side $X_d=0$ and
+$\beta$ is flat on the side $X_d=1$. We show that then $\ci{ac}{d}$ or
+$\ci{bc}{\0}$ holds.
+
+\emph{What the statement $\ci{ac}{b}$ says.} Write
+\[
+ \alpha(x,0)=\alpha^*,\qquad \alpha(x,1)=\alpha^*+\delta_x .
+\]
+Averaging over the two values of $X_d$,
+\[
+ P(X_a=1\mid X_b=z,X_c=x)
+ =\alpha^*+\delta_x\,P(X_d=1\mid X_b=z,X_c=x).
+\]
+By $\ci{ac}{b}$ this does not depend on $x$. So there are numbers $h_0$ and
+$h_1$ with
+\begin{equation}\label{s:switch}
+ \delta_x\,P(X_d=1\mid X_b=z,X_c=x)=h_z\qquad\text{for all }x\text{ and }z .
+\end{equation}
+
+\emph{If some $\delta_x$ is zero,} then $h_0=h_1=0$ by \eqref{s:switch}.
+Since the probabilities in \eqref{s:switch} are positive, the other
+$\delta_x$ is zero as well. So $\alpha$ is flat on the side $X_d=1$, too,
+and $\ci{ac}{d}$ holds.
+
+\emph{If both $\delta_x$ are different from zero,} so are $h_0$ and $h_1$.
+Because $\beta$ is flat on the side $X_d=1$, the variables $X_b$ and $X_c$
+are independent in the case $X_d=1$. So
+$P(X_b=z,X_c=x,X_d=1)=r_z\,s_x$ for some positive numbers $r_z$ and $s_x$.
+A probability is recovered from
+$P(z,x)=P(z,x,X_d=1)/P(X_d=1\mid z,x)$. With \eqref{s:switch} this gives
+\[
+ P(X_b=z,X_c=x)=r_zs_x\cdot\frac{\delta_x}{h_z}
+ =\frac{r_z}{h_z}\cdot s_x\delta_x .
+\]
+This is a function of $z$ times a function of $x$. Hence $\ci{bc}{\0}$
+holds.
+\end{proof}
+
+\subsection{Rows 4 and 6: two opposite statements}
+
+The statements $\ci{ab}{cd}$ and $\ci{cd}{ab}$ concern opposite sides of
+the diagram. When both hold, the table is a product of four simple
+factors.
+
+\begin{lemma}[Four factors]\label{s:fourfactors}
+For a positive binary distribution in which $\ci{ab}{cd}$ and
+$\ci{cd}{ab}$ hold, there are positive functions with
+\[
+ p(x_a,x_b,x_c,x_d)
+ =f_1(x_a,x_c)\,f_2(x_a,x_d)\,f_3(x_b,x_c)\,f_4(x_b,x_d).
+\]
+\end{lemma}
+\begin{proof}
+Fix $x_c$ and $x_d$. By $\ci{ab}{cd}$ the $2\times2$ table in $(x_a,x_b)$
+passes the test, so each entry is determined by the first row and the first
+column:
+\[
+ p(x_a,x_b,x_c,x_d)
+ =\frac{p(x_a,0,x_c,x_d)\;p(0,x_b,x_c,x_d)}{p(0,0,x_c,x_d)} .
+\]
+By $\ci{cd}{ab}$ the same can be done with $x_c$ and $x_d$ in each of the
+three terms on the right. For example,
+\[
+ p(x_a,0,x_c,x_d)
+ =\frac{p(x_a,0,x_c,0)\;p(x_a,0,0,x_d)}{p(x_a,0,0,0)} .
+\]
+After this, every term depends on one variable only, or on one of the pairs
+$(x_a,x_c)$, $(x_a,x_d)$, $(x_b,x_c)$, $(x_b,x_d)$. Collect them.
+\end{proof}
+
+\begin{proposition}[Row 4]\label{s:row4}
+For a positive binary distribution, suppose that $\ci{ab}{d}$ and
+$\ci{ab}{cd}$ hold, and that one more statement of the form
+$\ci{xy}{zw}$ holds. Then $\ci{ac}{d}$ or $\ci{bc}{d}$ holds.
+\end{proposition}
+The picture shows the rule for the additional statement $\ci{cd}{ab}$.
+\rulepicture{4}
+\begin{proof}
+There are five possible additional statements.
+
+\emph{$\ci{ac}{bd}$.} Intersection (Lemma~\ref{s:intersection}), applied
+to $\ci{ab}{cd}$ and $\ci{ac}{bd}$, gives $a\CI bc\mid d$. So $\ci{ac}{d}$
+holds.
+
+\emph{$\ci{bc}{ad}$.} In the same way we get $b\CI ac\mid d$, and
+$\ci{bc}{d}$ holds.
+
+\emph{$\ci{ad}{bc}$.} Intersection, applied to $\ci{ab}{cd}$ and
+$\ci{ad}{bc}$, gives $a\CI bd\mid c$. So $\ci{ad}{c}$ holds. This is the
+first condition of Lemma~\ref{s:guards}, and
+Proposition~\ref{s:guarded} gives the claim.
+
+\emph{$\ci{bd}{ac}$.} This is the previous case with $a$ and $b$
+exchanged.
+
+\emph{$\ci{cd}{ab}$.} Now $p$ has the four factors of
+Lemma~\ref{s:fourfactors}. The factors $f_3$ and $f_4$ do not contain
+$x_a$. So the odds of $X_a=1$, given the other variables, are
+\[
+ \frac{\alpha(x,y)}{1-\alpha(x,y)}
+ =\frac{f_1(1,x)}{f_1(0,x)}\cdot\frac{f_2(1,y)}{f_2(0,y)} .
+\]
+This is a function of $x$ times a function of $y$. On a horizontal side $y$
+is fixed, so $\alpha$ is flat there exactly when the first factor is the
+same for $x=0$ and $x=1$. This condition does not involve $y$. So $\alpha$
+is flat on both horizontal sides or on neither. As in the proof of
+Proposition~\ref{s:guarded}, $\ci{ac}{d}$ or $\ci{bc}{d}$ holds.
+\end{proof}
+
+For row 6 we need one more fact. In words: a random number that is
+uncorrelated with an increasing function of itself is constant.
+
+\begin{lemma}\label{s:monotone}
+Let $T$ be a random number with finitely many values and let $s$ be a
+strictly increasing function. If $\operatorname{Cov}(s(T),T)=0$, then $T$
+is constant.
+\end{lemma}
+\begin{proof}
+Let $T'$ be an independent copy of $T$. Multiplying out shows that
+\[
+ 2\operatorname{Cov}(s(T),T)=\E\bigl[(s(T)-s(T'))(T-T')\bigr].
+\]
+The product on the right is positive when $T\ne T'$ and zero when $T=T'$.
+Its mean is zero, so $T=T'$ with probability one. This is only possible if
+$T$ is constant.
+\end{proof}
+
+\begin{proposition}[Row 6]\label{s:row6}
+For a positive binary distribution, suppose that $\ci{ab}{cd}$ and
+$\ci{cd}{ab}$ hold. Let $u,v,w$ be three of the four indices. If
+$\ci{uv}{\0}$ and $\ci{uw}{\0}$ hold, then $u\CI vw$.
+\end{proposition}
+The picture shows the rule for $u,v,w=1,3,4$.
+\rulepicture{6}
+\begin{proof}
+\emph{The odds of $X_u=1$.} Start from the four factors of
+Lemma~\ref{s:fourfactors} and add up over the fourth variable, the one that
+is not among $u,v,w$. It occurs in two of the factors, each time together
+with one other variable. So the sum of the product of these two factors is
+a function of two of the variables $x_u,x_v,x_w$. The other two factors
+also contain two of them each. So the probabilities of $(X_u,X_v,X_w)$ are
+a product of functions of at most two variables. In the odds of $X_u=1$ the
+factors without $x_u$ cancel, and every other factor contains $x_u$ and at
+most one of $x_v,x_w$. Therefore the odds of
+$X_u=1$ given $X_v,X_w$ are a function of $X_v$ times a function of $X_w$.
+The logarithm of the odds is then a sum of two functions of one binary
+variable each, and it has the form
+\[
+ T=h+mX_v+nX_w
+\]
+with some numbers $h,m,n$. The conditional probability itself is
+$s(T)$, where $s(t)=e^t/(1+e^t)$ is strictly increasing.
+
+\emph{The two premises.} They say that $X_u$ is uncorrelated with $X_v$ and
+with $X_w$. So it is uncorrelated with $T$. By \eqref{s:totalcov} with
+$W=(X_v,X_w)$, we have
+$0=\operatorname{Cov}(X_u,T)=\operatorname{Cov}(s(T),T)$. By
+Lemma~\ref{s:monotone}, $T$ is constant. So the conditional probability of
+$X_u=1$ given $X_v,X_w$ is constant, which is $u\CI vw$.
+\end{proof}
+
+\subsection{Row 12: correlations}
+
+\begin{lemma}[Correlations multiply]\label{s:corr}
+Let $X_a,X_b,X_c$ be binary and not constant, with or without zero
+probabilities, and write $r_{ab}$ for the correlation of $X_a$ and $X_b$.
+If $\ci{ab}{c}$ holds, then $r_{ab}=r_{ac}\,r_{bc}$.
+\end{lemma}
+\begin{proof}
+Split the covariance of $X_a$ and $X_b$ by \eqref{s:totalcov} with $W=X_c$.
+The part inside the groups is zero by $\ci{ab}{c}$. For the part between
+the groups, note that every function of the binary variable $X_c$ is a
+constant plus a multiple of $X_c$. So
+\[
+ \E[X_a\mid X_c]=\text{const}+m_a X_c,\qquad
+ \E[X_b\mid X_c]=\text{const}+m_b X_c ,
+\]
+and therefore
+$\operatorname{Cov}(X_a,X_b)=m_am_b\operatorname{Var}(X_c)$. The numbers
+$m_a$ and $m_b$ are found by taking covariances with $X_c$:
+$\operatorname{Cov}(X_a,X_c)=m_a\operatorname{Var}(X_c)$, and the same for
+$b$. Hence
+\[
+ \operatorname{Cov}(X_a,X_b)
+ =\frac{\operatorname{Cov}(X_a,X_c)\,\operatorname{Cov}(X_b,X_c)}
+       {\operatorname{Var}(X_c)} .
+\]
+Dividing by the standard deviations of $X_a$ and $X_b$ gives the claim.
+\end{proof}
+
+\begin{proposition}[Row 12]\label{s:row12}
+For a positive binary distribution, if $\ci{ab}{c}$, $\ci{ab}{d}$,
+$\ci{ac}{d}$ and $\ci{bc}{d}$ hold, then $\ci{ad}{\0}$ or $\ci{bd}{\0}$
+holds.
+\end{proposition}
+\rulepicture{12}
+\begin{proof}
+By Lemma~\ref{s:corr} the four premises give
+\[
+ r_{ab}=r_{ac}r_{bc},\qquad r_{ab}=r_{ad}r_{bd},\qquad
+ r_{ac}=r_{ad}r_{cd},\qquad r_{bc}=r_{bd}r_{cd}.
+\]
+Put the last two into the first: $r_{ab}=r_{ad}r_{bd}\,r_{cd}^2$. Compare
+with the second:
+\[
+ r_{ad}\,r_{bd}\,(1-r_{cd}^2)=0 .
+\]
+In a positive distribution neither of $X_c,X_d$ is a function of the other,
+so $r_{cd}^2<1$. Hence $r_{ad}=0$ or $r_{bd}=0$, and by \eqref{s:cov} this
+is the claim.
+\end{proof}
+
+\subsection{Proof of Theorem 1\,(b): the 155 positive types}
+\label{s:elimination}
+
+\begin{theorem}[Theorem 1\,(b)]\label{s:155}
+Exactly $155$ types are positive binary.
+\end{theorem}
+\begin{proof}
+\emph{There are no more than $155$.} Every positive binary CI structure is
+discrete. So its type is among the $1098$ discrete types
+\citep{matusStudeny1995,matus1995,matus1999}. It also obeys the twelve
+rules, for each of the $24$ ways of assigning the indices $1,2,3,4$ to the
+letters $a,b,c,d$. A type breaks a rule if, for one of these assignments,
+it contains all premises but none of the alternatives. An alternative such
+as $d\CI ab$ stands for all the statements that it contains
+(Lemma~\ref{s:pairs}).
+
+Take the $1098$ types and remove those that break a rule, row after row.
+The numbers of types that are left are those in the last column of Table 2
+of the main text:
+\[
+ 1098\to369\to218\to178\to173\to172\to166\to159\to158\to156\to155 .
+\]
+(Rows 7, 8 and 9 are one step.) This is bookkeeping, done by the program
+\texttt{paper/rules.py}.
+
+\emph{There are no fewer than $155$.} Each of the $155$ remaining types is
+represented by a positive table, the one with its number in Appendix B of
+the main text. To check this, one evaluates the $54$ determinants of the
+table and compares. The program \texttt{paper/representations.py} does so.
+\end{proof}

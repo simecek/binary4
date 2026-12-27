@@ -1,0 +1,276 @@
+general_rank,positive_rank,type_id,canonical_mask,ci_labels,n_elementary_cis,positive_representable,gaussian_representable,undirected_graphical,dag_graphical,ancestral_graphical,witness_source,witness_json_pointer,witness_encoding,witness_support_size,first_positive_exclusion,archived_rule_label,exclusion_instantiation
+1,1,B4-00000000,0,,0,True,True,True,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/0,rational_weights,16,,,
+2,2,B4-00000001,1,12|,1,True,True,False,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/1,rational_weights,16,,,
+3,3,B4-00000002,2,12|3,1,True,True,False,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/2,rational_weights,16,,,
+4,4,B4-00000006,6,12|3; 12|4,2,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/3,rational_weights,16,,,
+5,5,B4-00000008,8,12|34,1,True,True,True,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/4,rational_weights,16,,,
+6,6,B4-00000009,9,12|; 12|34,2,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/5,rational_weights,16,,,
+7,7,B4-00000010,10,12|3; 12|34,2,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/6,rational_weights,16,,,
+8,8,B4-00000014,14,12|3; 12|4; 12|34,3,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/7,rational_weights,16,,,
+9,9,B4-00000017,17,12|; 13|,2,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/8,rational_weights,16,,,
+10,10,B4-00000020,20,12|4; 13|,2,True,True,False,False,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/6,rational_weights,16,,,
+11,11,B4-00000024,24,12|34; 13|,2,True,True,False,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/7,rational_weights,16,,,
+12,12,B4-00000025,25,12|; 12|34; 13|,3,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/11,rational_weights,16,,,
+13,13,B4-00000028,28,12|4; 12|34; 13|,3,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/12,rational_weights,16,,,
+14,14,B4-00000036,36,12|4; 13|2,2,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/8,rational_weights,16,,,
+15,15,B4-00000040,40,12|34; 13|2,2,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/9,rational_weights,16,,,
+16,,B4-00000044,44,12|4; 12|34; 13|2,3,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/15,rational_weights,5,Switching with a side CI,Proposition 3.7,"[{""rule"":""switch_with_side_ci"",""a"":1,""b"":2,""c"":3,""d"":4}]"
+17,16,B4-00000051,51,12|; 12|3; 13|; 13|2,4,True,True,False,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/10,rational_weights,16,,,
+18,17,B4-00000059,59,12|; 12|3; 12|34; 13|; 13|2,5,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/16,rational_weights,16,,,
+19,18,B4-00000068,68,12|4; 13|4,2,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/17,rational_weights,16,,,
+20,19,B4-00000070,70,12|3; 12|4; 13|4,3,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/18,rational_weights,16,,,
+21,,B4-00000136,136,12|34; 13|24,2,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/20,rational_weights,5,Intersection,Intersection (2.4),true
+22,,B4-00000137,137,12|; 12|34; 13|24,3,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/21,rational_weights,6,Intersection,Intersection (2.4),true
+23,,B4-00000138,138,12|3; 12|34; 13|24,3,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/22,rational_weights,5,Intersection,Intersection (2.4),true
+24,,B4-00000153,153,12|; 12|34; 13|; 13|24,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/23,rational_weights,6,Intersection,Intersection (2.4),true
+25,20,B4-00000204,204,12|4; 12|34; 13|4; 13|24,4,True,True,True,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/11,rational_weights,16,,,
+26,21,B4-00000273,273,12|; 13|; 14|,3,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/20,rational_weights,16,,,
+27,22,B4-00000280,280,12|34; 13|; 14|,3,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/21,rational_weights,16,,,
+28,23,B4-00000281,281,12|; 12|34; 13|; 14|,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/22,rational_weights,16,,,
+29,24,B4-00000296,296,12|34; 13|2; 14|,3,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/12,rational_weights,16,,,
+30,25,B4-00000307,307,12|; 12|3; 13|; 13|2; 14|,5,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/24,rational_weights,16,,,
+31,,B4-00000392,392,12|34; 13|24; 14|,3,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/30,rational_weights,8,Intersection,Intersection (2.4),true
+32,26,B4-00000552,552,12|34; 13|2; 14|2,3,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/25,rational_weights,16,,,
+33,27,B4-00000823,823,12|; 12|3; 12|4; 13|; 13|2; 14|; 14|2,7,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/26,rational_weights,16,,,
+34,28,B4-00001911,1911,12|; 12|3; 12|4; 13|; 13|2; 13|4; 14|; 14|2; 14|3,9,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/27,rational_weights,16,,,
+35,,B4-00002184,2184,12|34; 13|24; 14|23,3,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/34,rational_weights,5,Intersection,Intersection (2.4),true
+36,,B4-00002185,2185,12|; 12|34; 13|24; 14|23,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/35,rational_weights,5,Intersection,Intersection (2.4),true
+37,,B4-00002201,2201,12|; 12|34; 13|; 13|24; 14|23,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/36,rational_weights,5,Intersection,Intersection (2.4),true
+38,,B4-00002252,2252,12|4; 12|34; 13|4; 13|24; 14|23,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/37,rational_weights,4,Intersection,Intersection (2.4),true
+39,29,B4-00004095,4095,12|; 12|3; 12|4; 12|34; 13|; 13|2; 13|4; 13|24; 14|; 14|2; 14|3; 14|23,12,True,True,True,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/13,rational_weights,16,,,
+40,30,B4-00004113,4113,12|; 13|; 23|,3,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/29,rational_weights,16,,,
+41,31,B4-00004116,4116,12|4; 13|; 23|,3,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/30,rational_weights,16,,,
+42,32,B4-00004120,4120,12|34; 13|; 23|,3,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/31,rational_weights,16,,,
+43,33,B4-00004121,4121,12|; 12|34; 13|; 23|,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/32,rational_weights,16,,,
+44,34,B4-00004164,4164,12|4; 13|4; 23|,3,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/33,rational_weights,16,,,
+45,,B4-00004232,4232,12|34; 13|24; 23|,3,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/44,rational_weights,5,Intersection,Intersection (2.4),true
+46,,B4-00004233,4233,12|; 12|34; 13|24; 23|,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/45,rational_weights,6,Intersection,Intersection (2.4),true
+47,,B4-00004249,4249,12|; 12|34; 13|; 13|24; 23|,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/46,rational_weights,6,Intersection,Intersection (2.4),true
+48,35,B4-00004300,4300,12|4; 12|34; 13|4; 13|24; 23|,5,True,True,False,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/14,rational_weights,16,,,
+49,36,B4-00004352,4352,14|; 23|,2,True,True,False,False,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/15,rational_weights,16,,,
+50,37,B4-00004353,4353,12|; 14|; 23|,3,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/36,rational_weights,16,,,
+51,38,B4-00004360,4360,12|34; 14|; 23|,3,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/16,rational_weights,16,,,
+52,39,B4-00004361,4361,12|; 12|34; 14|; 23|,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/38,rational_weights,16,,,
+53,40,B4-00004369,4369,12|; 13|; 14|; 23|,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/39,rational_weights,16,,,
+54,41,B4-00004376,4376,12|34; 13|; 14|; 23|,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/40,rational_weights,16,,,
+55,42,B4-00004377,4377,12|; 12|34; 13|; 14|; 23|,5,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/41,rational_weights,16,,,
+56,,B4-00004488,4488,12|34; 13|24; 14|; 23|,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/55,rational_weights,8,Intersection,Intersection (2.4),true
+57,43,B4-00004608,4608,14|2; 23|,2,True,True,False,False,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/17,rational_weights,16,,,
+58,44,B4-00004616,4616,12|34; 14|2; 23|,3,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/18,rational_weights,16,,,
+59,45,B4-00004624,4624,13|; 14|2; 23|,3,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/44,rational_weights,16,,,
+60,46,B4-00004632,4632,12|34; 13|; 14|2; 23|,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/45,real_algebraic_weights,16,,,
+61,47,B4-00004672,4672,13|4; 14|2; 23|,3,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/19,rational_weights,16,,,
+62,48,B4-00004869,4869,12|; 12|4; 14|; 14|2; 23|,5,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/47,rational_weights,16,,,
+63,49,B4-00004877,4877,12|; 12|4; 12|34; 14|; 14|2; 23|,6,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/48,rational_weights,16,,,
+64,50,B4-00004885,4885,12|; 12|4; 13|; 14|; 14|2; 23|,6,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/49,rational_weights,16,,,
+65,51,B4-00005632,5632,14|2; 14|3; 23|,3,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/20,rational_weights,16,,,
+66,52,B4-00005973,5973,12|; 12|4; 13|; 13|4; 14|; 14|2; 14|3; 23|,8,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/51,rational_weights,16,,,
+67,53,B4-00006144,6144,14|23; 23|,2,True,True,False,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/21,rational_weights,16,,,
+68,54,B4-00006145,6145,12|; 14|23; 23|,3,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/53,rational_weights,16,,,
+69,55,B4-00006148,6148,12|4; 14|23; 23|,3,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/22,rational_weights,16,,,
+70,,B4-00006152,6152,12|34; 14|23; 23|,3,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/69,rational_weights,6,Intersection,Intersection (2.4),true
+71,,B4-00006156,6156,12|4; 12|34; 14|23; 23|,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/70,rational_weights,6,Intersection,Intersection (2.4),true
+72,56,B4-00006161,6161,12|; 13|; 14|23; 23|,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/55,rational_weights,16,,,
+73,57,B4-00006164,6164,12|4; 13|; 14|23; 23|,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/56,real_algebraic_weights,16,,,
+74,,B4-00006168,6168,12|34; 13|; 14|23; 23|,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/73,rational_weights,8,Intersection,Intersection (2.4),true
+75,58,B4-00006212,6212,12|4; 13|4; 14|23; 23|,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/57,real_algebraic_weights,16,,,
+76,,B4-00006280,6280,12|34; 13|24; 14|23; 23|,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/75,rational_weights,5,Intersection,Intersection (2.4),true
+77,,B4-00006281,6281,12|; 12|34; 13|24; 14|23; 23|,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/76,rational_weights,5,Intersection,Intersection (2.4),true
+78,,B4-00006297,6297,12|; 12|34; 13|; 13|24; 14|23; 23|,6,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/77,rational_weights,5,Intersection,Intersection (2.4),true
+79,,B4-00006348,6348,12|4; 12|34; 13|4; 13|24; 14|23; 23|,6,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/78,rational_weights,5,Intersection,Intersection (2.4),true
+80,59,B4-00006400,6400,14|; 14|23; 23|,3,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/23,rational_weights,16,,,
+81,60,B4-00006401,6401,12|; 14|; 14|23; 23|,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/59,rational_weights,16,,,
+82,,B4-00006408,6408,12|34; 14|; 14|23; 23|,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/81,rational_weights,7,Intersection,Intersection (2.4),true
+83,61,B4-00006417,6417,12|; 13|; 14|; 14|23; 23|,5,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/60,rational_weights,16,,,
+84,,B4-00006536,6536,12|34; 13|24; 14|; 14|23; 23|,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/83,rational_weights,8,Intersection,Intersection (2.4),true
+85,,B4-00006537,6537,12|; 12|34; 13|24; 14|; 14|23; 23|,6,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/84,rational_weights,6,Intersection,Intersection (2.4),true
+86,62,B4-00006656,6656,14|2; 14|23; 23|,3,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/61,rational_weights,16,,,
+87,,B4-00006664,6664,12|34; 14|2; 14|23; 23|,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/86,rational_weights,5,Intersection,Intersection (2.4),true
+88,,B4-00006720,6720,13|4; 14|2; 14|23; 23|,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/87,rational_weights,5,Switching with a side CI,Proposition 3.7,"[{""rule"":""switch_with_side_ci"",""a"":1,""b"":4,""c"":3,""d"":2}]"
+89,63,B4-00006917,6917,12|; 12|4; 14|; 14|2; 14|23; 23|,6,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/62,rational_weights,16,,,
+90,64,B4-00007680,7680,14|2; 14|3; 14|23; 23|,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/63,rational_weights,16,,,
+91,65,B4-00008260,8260,12|4; 13|4; 23|1,3,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/64,real_algebraic_weights,16,,,
+92,,B4-00008328,8328,12|34; 13|24; 23|1,3,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/91,rational_weights,5,Intersection,Intersection (2.4),true
+93,66,B4-00008396,8396,12|4; 12|34; 13|4; 13|24; 23|1,5,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/24,rational_weights,16,,,
+94,,B4-00008584,8584,12|34; 13|24; 14|; 23|1,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/93,rational_weights,9,Intersection,Intersection (2.4),true
+95,67,B4-00008704,8704,14|2; 23|1,2,True,True,False,False,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/25,rational_weights,16,,,
+96,68,B4-00008712,8712,12|34; 14|2; 23|1,3,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/26,rational_weights,16,,,
+97,69,B4-00008768,8768,13|4; 14|2; 23|1,3,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/27,rational_weights,16,,,
+98,70,B4-00009728,9728,14|2; 14|3; 23|1,3,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/28,rational_weights,16,,,
+99,71,B4-00010240,10240,14|23; 23|1,2,True,True,False,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/29,rational_weights,16,,,
+100,72,B4-00010244,10244,12|4; 14|23; 23|1,3,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/30,rational_weights,16,,,
+101,,B4-00010248,10248,12|34; 14|23; 23|1,3,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/100,rational_weights,6,Intersection,Intersection (2.4),true
+102,,B4-00010252,10252,12|4; 12|34; 14|23; 23|1,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/101,rational_weights,6,Intersection,Intersection (2.4),true
+103,,B4-00010376,10376,12|34; 13|24; 14|23; 23|1,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/102,rational_weights,6,Intersection,Intersection (2.4),true
+104,,B4-00010444,10444,12|4; 12|34; 13|4; 13|24; 14|23; 23|1,6,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/103,rational_weights,5,Intersection,Intersection (2.4),true
+105,73,B4-00010496,10496,14|; 14|23; 23|1,3,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/31,rational_weights,16,,,
+106,,B4-00010504,10504,12|34; 14|; 14|23; 23|1,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/105,rational_weights,7,Intersection,Intersection (2.4),true
+107,,B4-00010632,10632,12|34; 13|24; 14|; 14|23; 23|1,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/106,rational_weights,6,Intersection,Intersection (2.4),true
+108,,B4-00010752,10752,14|2; 14|23; 23|1,3,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/107,rational_weights,6,Guarded conditional weak transitivity,Proposition 3.2,"{""i"":1,""j"":4,""k"":3,""l"":2}"
+109,,B4-00010760,10760,12|34; 14|2; 14|23; 23|1,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/108,rational_weights,5,Intersection,Intersection (2.4),true
+110,,B4-00010816,10816,13|4; 14|2; 14|23; 23|1,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/109,rational_weights,6,Guarded conditional weak transitivity,Proposition 3.2,"{""i"":1,""j"":4,""k"":3,""l"":2}"
+111,,B4-00011776,11776,14|2; 14|3; 14|23; 23|1,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/110,rational_weights,5,Guarded conditional weak transitivity,Proposition 3.2,"{""i"":1,""j"":4,""k"":2,""l"":3}"
+112,74,B4-00012339,12339,12|; 12|3; 13|; 13|2; 23|; 23|1,6,True,True,False,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/32,rational_weights,16,,,
+113,75,B4-00012340,12340,12|4; 13|; 13|2; 23|; 23|1,5,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/33,rational_weights,16,,,
+114,76,B4-00012344,12344,12|34; 13|; 13|2; 23|; 23|1,5,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/34,rational_weights,16,,,
+115,77,B4-00012347,12347,12|; 12|3; 12|34; 13|; 13|2; 23|; 23|1,7,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/76,rational_weights,16,,,
+116,78,B4-00012348,12348,12|4; 12|34; 13|; 13|2; 23|; 23|1,6,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/77,rational_weights,16,,,
+117,79,B4-00012595,12595,12|; 12|3; 13|; 13|2; 14|; 23|; 23|1,7,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/78,rational_weights,16,,,
+118,80,B4-00012600,12600,12|34; 13|; 13|2; 14|; 23|; 23|1,6,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/79,rational_weights,16,,,
+119,81,B4-00012848,12848,13|; 13|2; 14|2; 23|; 23|1,5,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/80,rational_weights,16,,,
+120,82,B4-00012856,12856,12|34; 13|; 13|2; 14|2; 23|; 23|1,6,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/81,rational_weights,16,,,
+121,83,B4-00013063,13063,12|; 12|3; 12|4; 14|; 14|2; 23|; 23|1,7,True,True,False,False,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/35,rational_weights,16,,,
+122,84,B4-00013111,13111,12|; 12|3; 12|4; 13|; 13|2; 14|; 14|2; 23|; 23|1,9,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/83,rational_weights,16,,,
+123,85,B4-00014199,14199,12|; 12|3; 12|4; 13|; 13|2; 13|4; 14|; 14|2; 14|3; 23|; 23|1,11,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/84,rational_weights,16,,,
+124,86,B4-00015024,15024,13|; 13|2; 13|24; 14|2; 14|23; 23|; 23|1,7,True,True,False,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/36,rational_weights,16,,,
+125,,B4-00015032,15032,12|34; 13|; 13|2; 13|24; 14|2; 14|23; 23|; 23|1,8,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/124,rational_weights,6,Intersection,Intersection (2.4),true
+126,87,B4-00016383,16383,12|; 12|3; 12|4; 12|34; 13|; 13|2; 13|4; 13|24; 14|; 14|2; 14|3; 14|23; 23|; 23|1,14,True,True,False,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/37,rational_weights,16,,,
+127,88,B4-00016452,16452,12|4; 13|4; 23|4,3,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/87,rational_weights,16,,,
+128,89,B4-00016657,16657,12|; 13|; 14|; 23|4,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/88,rational_weights,16,,,
+129,90,B4-00016691,16691,12|; 12|3; 13|; 13|2; 14|; 23|4,6,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/89,rational_weights,16,,,
+130,91,B4-00016912,16912,13|; 14|2; 23|4,3,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/38,rational_weights,16,,,
+131,92,B4-00016928,16928,13|2; 14|2; 23|4,3,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/91,rational_weights,16,,,
+132,93,B4-00016992,16992,13|2; 13|4; 14|2; 23|4,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/92,rational_weights,16,,,
+133,94,B4-00017173,17173,12|; 12|4; 13|; 14|; 14|2; 23|4,6,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/93,rational_weights,16,,,
+134,95,B4-00017207,17207,12|; 12|3; 12|4; 13|; 13|2; 14|; 14|2; 23|4,8,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/94,rational_weights,16,,,
+135,96,B4-00018261,18261,12|; 12|4; 13|; 13|4; 14|; 14|2; 14|3; 23|4,8,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/95,rational_weights,16,,,
+136,97,B4-00018295,18295,12|; 12|3; 12|4; 13|; 13|2; 13|4; 14|; 14|2; 14|3; 23|4,10,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/96,rational_weights,16,,,
+137,98,B4-00018433,18433,12|; 14|23; 23|4,3,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/39,rational_weights,16,,,
+138,,B4-00018436,18436,12|4; 14|23; 23|4,3,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/137,rational_weights,7,Compatible means,"Propositions 3.4, 4.1, and 3.8","[{""rule"":""iv"",""a"":1,""b"":4,""c"":3,""d"":2}]"
+139,99,B4-00018449,18449,12|; 13|; 14|23; 23|4,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/98,real_algebraic_weights,16,,,
+140,,B4-00018452,18452,12|4; 13|; 14|23; 23|4,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/139,rational_weights,10,Compatible means,"Propositions 3.4, 4.1, and 3.8","[{""rule"":""iv"",""a"":1,""b"":4,""c"":3,""d"":2}]"
+141,,B4-00018500,18500,12|4; 13|4; 14|23; 23|4,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/140,rational_weights,7,Compatible means,"Propositions 3.4, 4.1, and 3.8","[{""rule"":""iv"",""a"":1,""b"":4,""c"":2,""d"":3},{""rule"":""iv"",""a"":1,""b"":4,""c"":3,""d"":2}]"
+142,100,B4-00018689,18689,12|; 14|; 14|23; 23|4,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/99,rational_weights,16,,,
+143,101,B4-00018705,18705,12|; 13|; 14|; 14|23; 23|4,5,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/100,rational_weights,16,,,
+144,,B4-00018960,18960,13|; 14|2; 14|23; 23|4,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/143,rational_weights,10,Guarded conditional weak transitivity,Proposition 3.2,"{""i"":1,""j"":4,""k"":3,""l"":2}"
+145,,B4-00019205,19205,12|; 12|4; 14|; 14|2; 14|23; 23|4,6,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/144,rational_weights,8,Guarded conditional weak transitivity,Proposition 3.2,"{""i"":1,""j"":4,""k"":3,""l"":2}"
+146,102,B4-00026112,26112,14|2; 14|3; 23|1; 23|4,4,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/40,rational_weights,16,,,
+147,103,B4-00026624,26624,14|23; 23|1; 23|4,3,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/41,rational_weights,16,,,
+148,,B4-00027136,27136,14|2; 14|23; 23|1; 23|4,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/147,rational_weights,7,Guarded conditional weak transitivity,Proposition 3.2,"{""i"":1,""j"":4,""k"":3,""l"":2}"
+149,,B4-00028160,28160,14|2; 14|3; 14|23; 23|1; 23|4,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/148,rational_weights,6,Guarded conditional weak transitivity,Proposition 3.2,"{""i"":1,""j"":4,""k"":2,""l"":3}"
+150,,B4-00032904,32904,12|34; 13|24; 23|14,3,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/149,rational_weights,6,Intersection,Intersection (2.4),true
+151,104,B4-00033041,33041,12|; 13|; 14|; 23|14,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/103,rational_weights,16,,,
+152,,B4-00033048,33048,12|34; 13|; 14|; 23|14,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/151,rational_weights,5,Intersection,Intersection (2.4),true
+153,,B4-00033064,33064,12|34; 13|2; 14|; 23|14,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/152,rational_weights,5,Intersection,Intersection (2.4),true
+154,105,B4-00033075,33075,12|; 12|3; 13|; 13|2; 14|; 23|14,6,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/104,rational_weights,16,,,
+155,,B4-00033160,33160,12|34; 13|24; 14|; 23|14,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/154,rational_weights,6,Intersection,Intersection (2.4),true
+156,,B4-00033304,33304,12|34; 13|; 14|2; 23|14,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/155,rational_weights,7,Intersection,Intersection (2.4),true
+157,,B4-00033320,33320,12|34; 13|2; 14|2; 23|14,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/156,rational_weights,6,Intersection,Intersection (2.4),true
+158,106,B4-00034816,34816,14|23; 23|14,2,True,True,True,False,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/42,rational_weights,16,,,
+159,107,B4-00034817,34817,12|; 14|23; 23|14,3,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/43,rational_weights,16,,,
+160,,B4-00034824,34824,12|34; 14|23; 23|14,3,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/159,rational_weights,5,Intersection,Intersection (2.4),true
+161,,B4-00034825,34825,12|; 12|34; 14|23; 23|14,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/160,rational_weights,5,Intersection,Intersection (2.4),true
+162,108,B4-00035072,35072,14|; 14|23; 23|14,3,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/44,rational_weights,16,,,
+163,,B4-00035080,35080,12|34; 14|; 14|23; 23|14,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/162,rational_weights,5,Intersection,Intersection (2.4),true
+164,,B4-00035328,35328,14|2; 14|23; 23|14,3,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/163,rational_weights,6,Two missing edges,Proposition 4.4,"{""i"":1,""j"":4,""k"":3,""l"":2}"
+165,,B4-00035336,35336,12|34; 14|2; 14|23; 23|14,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/164,rational_weights,5,Intersection,Intersection (2.4),true
+166,,B4-00035344,35344,13|; 14|2; 14|23; 23|14,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/165,rational_weights,6,Two missing edges,Proposition 4.4,"{""i"":1,""j"":4,""k"":3,""l"":2}"
+167,,B4-00036352,36352,14|2; 14|3; 14|23; 23|14,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/166,rational_weights,6,Two missing edges,Proposition 4.4,"{""i"":1,""j"":4,""k"":2,""l"":3}"
+168,109,B4-00037137,37137,12|; 13|; 14|; 23|; 23|14,5,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/108,rational_weights,16,,,
+169,,B4-00037144,37144,12|34; 13|; 14|; 23|; 23|14,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/168,rational_weights,6,Intersection,Intersection (2.4),true
+170,,B4-00037400,37400,12|34; 13|; 14|2; 23|; 23|14,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/169,rational_weights,7,Intersection,Intersection (2.4),true
+171,110,B4-00039168,39168,14|; 14|23; 23|; 23|14,4,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/45,rational_weights,16,,,
+172,,B4-00039176,39176,12|34; 14|; 14|23; 23|; 23|14,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/171,rational_weights,6,Intersection,Intersection (2.4),true
+173,,B4-00039424,39424,14|2; 14|23; 23|; 23|14,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/172,rational_weights,6,Two missing edges,Proposition 4.4,"{""i"":1,""j"":4,""k"":3,""l"":2}"
+174,,B4-00039432,39432,12|34; 14|2; 14|23; 23|; 23|14,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/173,rational_weights,5,Intersection,Intersection (2.4),true
+175,,B4-00043144,43144,12|34; 13|24; 14|23; 23|1; 23|14,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/174,rational_weights,4,Intersection,Intersection (2.4),true
+176,,B4-00043400,43400,12|34; 13|24; 14|; 14|23; 23|1; 23|14,6,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/175,rational_weights,4,Intersection,Intersection (2.4),true
+177,111,B4-00045363,45363,12|; 12|3; 13|; 13|2; 14|; 23|; 23|1; 23|14,8,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/110,rational_weights,16,,,
+178,112,B4-00049356,49356,12|4; 12|34; 13|4; 13|24; 23|4; 23|14,6,True,True,True,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/46,rational_weights,16,,,
+179,113,B4-00049949,49949,12|; 12|4; 12|34; 13|; 14|; 14|2; 23|4; 23|14,8,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/112,rational_weights,16,,,
+180,114,B4-00051936,51936,13|2; 13|4; 13|24; 14|2; 14|23; 23|4; 23|14,7,True,True,True,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/47,rational_weights,16,,,
+181,115,B4-00053247,53247,12|; 12|3; 12|4; 12|34; 13|; 13|2; 13|4; 13|24; 14|; 14|2; 14|3; 14|23; 23|4; 23|14,14,True,True,True,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/48,rational_weights,16,,,
+182,116,B4-00069904,69904,13|; 14|; 23|; 24|,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/115,rational_weights,16,,,
+183,117,B4-00069905,69905,12|; 13|; 14|; 23|; 24|,5,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/116,rational_weights,16,,,
+184,118,B4-00069912,69912,12|34; 13|; 14|; 23|; 24|,5,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/117,rational_weights,16,,,
+185,119,B4-00070016,70016,13|24; 14|; 23|; 24|,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/118,rational_weights,16,,,
+186,120,B4-00070017,70017,12|; 13|24; 14|; 23|; 24|,5,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/119,rational_weights,16,,,
+187,,B4-00070024,70024,12|34; 13|24; 14|; 23|; 24|,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/186,rational_weights,8,Intersection,Intersection (2.4),true
+188,121,B4-00070784,70784,13|24; 14|3; 23|; 24|,4,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/120,real_algebraic_weights,16,,,
+189,122,B4-00070785,70785,12|; 13|24; 14|3; 23|; 24|,5,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/121,rational_weights,16,,,
+190,123,B4-00070992,70992,13|; 13|4; 14|; 14|3; 23|; 24|,6,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/122,rational_weights,16,,,
+191,124,B4-00070993,70993,12|; 13|; 13|4; 14|; 14|3; 23|; 24|,7,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/123,rational_weights,16,,,
+192,,B4-00071808,71808,13|24; 14|23; 23|; 24|,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/191,rational_weights,6,Intersection,Intersection (2.4),true
+193,,B4-00071809,71809,12|; 13|24; 14|23; 23|; 24|,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/192,rational_weights,8,Intersection,Intersection (2.4),true
+194,,B4-00071816,71816,12|34; 13|24; 14|23; 23|; 24|,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/193,rational_weights,4,Intersection,Intersection (2.4),true
+195,,B4-00071817,71817,12|; 12|34; 13|24; 14|23; 23|; 24|,6,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/194,rational_weights,6,Intersection,Intersection (2.4),true
+196,,B4-00071832,71832,12|34; 13|; 13|24; 14|23; 23|; 24|,6,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/195,rational_weights,5,Intersection,Intersection (2.4),true
+197,,B4-00071833,71833,12|; 12|34; 13|; 13|24; 14|23; 23|; 24|,7,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/196,rational_weights,6,Intersection,Intersection (2.4),true
+198,,B4-00074120,74120,12|34; 13|24; 14|; 23|1; 24|,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/197,rational_weights,10,Intersection,Intersection (2.4),true
+199,125,B4-00074880,74880,13|24; 14|3; 23|1; 24|,4,True,True,False,False,False,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/49,rational_weights,16,,,
+200,,B4-00075904,75904,13|24; 14|23; 23|1; 24|,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/199,rational_weights,7,Intersection,Intersection (2.4),true
+201,,B4-00075912,75912,12|34; 13|24; 14|23; 23|1; 24|,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/200,rational_weights,6,Intersection,Intersection (2.4),true
+202,,B4-00076168,76168,12|34; 13|24; 14|; 14|23; 23|1; 24|,6,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/201,rational_weights,6,Intersection,Intersection (2.4),true
+203,,B4-00076928,76928,13|24; 14|3; 14|23; 23|1; 24|,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/202,rational_weights,6,Intersection,Intersection (2.4),true
+204,126,B4-00078131,78131,12|; 12|3; 13|; 13|2; 14|; 23|; 23|1; 24|,8,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/125,rational_weights,16,,,
+205,127,B4-00078136,78136,12|34; 13|; 13|2; 14|; 23|; 23|1; 24|,7,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/126,rational_weights,16,,,
+206,128,B4-00078211,78211,12|; 12|3; 13|24; 14|; 23|; 23|1; 24|,7,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/127,real_algebraic_weights,16,,,
+207,129,B4-00078979,78979,12|; 12|3; 13|24; 14|3; 23|; 23|1; 24|,7,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/128,rational_weights,16,,,
+208,130,B4-00079216,79216,13|; 13|2; 13|4; 14|; 14|3; 23|; 23|1; 24|,8,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/129,rational_weights,16,,,
+209,131,B4-00079219,79219,12|; 12|3; 13|; 13|2; 13|4; 14|; 14|3; 23|; 23|1; 24|,10,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/130,rational_weights,16,,,
+210,,B4-00081035,81035,12|; 12|3; 12|34; 13|24; 14|3; 14|23; 23|; 23|1; 24|,9,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/209,rational_weights,6,Intersection,Intersection (2.4),true
+211,,B4-00098689,98689,12|; 13|24; 14|; 23|14; 24|,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/210,rational_weights,6,Intersection,Intersection (2.4),true
+212,,B4-00098690,98690,12|3; 13|24; 14|; 23|14; 24|,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/211,rational_weights,5,Intersection,Intersection (2.4),true
+213,,B4-00098696,98696,12|34; 13|24; 14|; 23|14; 24|,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/212,rational_weights,6,Intersection,Intersection (2.4),true
+214,,B4-00099457,99457,12|; 13|24; 14|3; 23|14; 24|,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/213,rational_weights,7,Intersection,Intersection (2.4),true
+215,,B4-00099458,99458,12|3; 13|24; 14|3; 23|14; 24|,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/214,rational_weights,6,Intersection,Intersection (2.4),true
+216,,B4-00100480,100480,13|24; 14|23; 23|14; 24|,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/215,rational_weights,6,Intersection,Intersection (2.4),true
+217,,B4-00101504,101504,13|24; 14|3; 14|23; 23|14; 24|,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/216,rational_weights,5,Intersection,Intersection (2.4),true
+218,,B4-00141440,141440,13|24; 14|23; 23|1; 24|1,4,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/217,rational_weights,7,Intersection,Intersection (2.4),true
+219,,B4-00141448,141448,12|34; 13|24; 14|23; 23|1; 24|1,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/218,rational_weights,5,Intersection,Intersection (2.4),true
+220,132,B4-00209712,209712,13|; 13|2; 14|; 14|2; 23|; 23|1; 24|; 24|1,8,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/131,rational_weights,16,,,
+221,133,B4-00209719,209719,12|; 12|3; 12|4; 13|; 13|2; 14|; 14|2; 23|; 23|1; 24|; 24|1,11,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/132,rational_weights,16,,,
+222,134,B4-00209720,209720,12|34; 13|; 13|2; 14|; 14|2; 23|; 23|1; 24|; 24|1,9,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/133,rational_weights,16,,,
+223,135,B4-00210800,210800,13|; 13|2; 13|4; 14|; 14|2; 14|3; 23|; 23|1; 24|; 24|1,10,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/134,rational_weights,16,,,
+224,136,B4-00210807,210807,12|; 12|3; 12|4; 13|; 13|2; 13|4; 14|; 14|2; 14|3; 23|; 23|1; 24|; 24|1,13,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/135,rational_weights,16,,,
+225,137,B4-00211888,211888,13|; 13|2; 13|24; 14|; 14|2; 14|23; 23|; 23|1; 24|; 24|1,10,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/136,rational_weights,16,,,
+226,,B4-00211896,211896,12|34; 13|; 13|2; 13|24; 14|; 14|2; 14|23; 23|; 23|1; 24|; 24|1,11,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/225,rational_weights,6,Intersection,Intersection (2.4),true
+227,138,B4-00212991,212991,12|; 12|3; 12|4; 12|34; 13|; 13|2; 13|4; 13|24; 14|; 14|2; 14|3; 14|23; 23|; 23|1; 24|; 24|1,16,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/137,rational_weights,16,,,
+228,,B4-00296065,296065,12|; 13|24; 14|3; 23|14; 24|3,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/227,rational_weights,7,Intersection,Intersection (2.4),true
+229,,B4-00296066,296066,12|3; 13|24; 14|3; 23|14; 24|3,5,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/228,rational_weights,7,Intersection,Intersection (2.4),true
+230,139,B4-00349521,349521,12|; 13|; 13|4; 14|; 14|3; 23|; 23|4; 24|; 24|3,9,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/138,rational_weights,16,,,
+231,140,B4-00357747,357747,12|; 12|3; 13|; 13|2; 13|4; 14|; 14|3; 23|; 23|1; 23|4; 24|; 24|3,12,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/139,rational_weights,16,,,
+232,141,B4-00382417,382417,12|; 13|; 13|4; 13|24; 14|; 14|3; 23|; 23|4; 23|14; 24|; 24|3,11,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/140,rational_weights,16,,,
+233,142,B4-00489328,489328,13|; 13|2; 13|4; 14|; 14|2; 14|3; 23|; 23|1; 23|4; 24|; 24|1; 24|3,12,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/141,rational_weights,16,,,
+234,143,B4-00489335,489335,12|; 12|3; 12|4; 13|; 13|2; 13|4; 14|; 14|2; 14|3; 23|; 23|1; 23|4; 24|; 24|1; 24|3,15,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/142,rational_weights,16,,,
+235,,B4-00699040,699040,13|2; 13|24; 14|2; 14|23; 23|1; 23|14; 24|1; 24|13,8,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/234,rational_weights,4,Intersection,Intersection (2.4),true
+236,,B4-00699048,699048,12|34; 13|2; 13|24; 14|2; 14|23; 23|1; 23|14; 24|1; 24|13,9,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/235,rational_weights,3,Intersection,Intersection (2.4),true
+237,,B4-00703152,703152,13|; 13|2; 13|24; 14|2; 14|23; 23|; 23|1; 23|14; 24|1; 24|13,10,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/236,rational_weights,4,Intersection,Intersection (2.4),true
+238,,B4-00703160,703160,12|34; 13|; 13|2; 13|24; 14|2; 14|23; 23|; 23|1; 23|14; 24|1; 24|13,11,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/237,rational_weights,4,Intersection,Intersection (2.4),true
+239,,B4-00715488,715488,13|2; 13|4; 13|24; 14|2; 14|23; 23|1; 23|4; 23|14; 24|1; 24|13,10,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/238,rational_weights,4,Intersection,Intersection (2.4),true
+240,,B4-00768944,768944,13|; 13|2; 13|24; 14|; 14|2; 14|23; 23|; 23|1; 23|14; 24|; 24|1; 24|13,12,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/239,rational_weights,6,Intersection,Intersection (2.4),true
+241,,B4-00768952,768952,12|34; 13|; 13|2; 13|24; 14|; 14|2; 14|23; 23|; 23|1; 23|14; 24|; 24|1; 24|13,13,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/240,rational_weights,4,Intersection,Intersection (2.4),true
+242,,B4-00838849,838849,12|; 13|4; 13|24; 14|3; 14|23; 23|4; 23|14; 24|3; 24|13,9,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/241,rational_weights,5,Intersection,Intersection (2.4),true
+243,,B4-00838862,838862,12|3; 12|4; 12|34; 13|4; 13|24; 14|3; 14|23; 23|4; 23|14; 24|3; 24|13,11,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/242,rational_weights,4,Intersection,Intersection (2.4),true
+244,,B4-00839121,839121,12|; 13|; 13|4; 13|24; 14|; 14|3; 14|23; 23|4; 23|14; 24|3; 24|13,11,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/243,rational_weights,6,Intersection,Intersection (2.4),true
+245,,B4-00839679,839679,12|; 12|3; 12|4; 12|34; 13|; 13|2; 13|4; 13|24; 14|; 14|2; 14|3; 14|23; 23|4; 23|14; 24|3; 24|13,16,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/244,rational_weights,3,Intersection,Intersection (2.4),true
+246,,B4-00908753,908753,12|; 13|; 13|4; 13|24; 14|; 14|3; 14|23; 23|; 23|4; 23|14; 24|; 24|3; 24|13,13,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/245,rational_weights,6,Intersection,Intersection (2.4),true
+247,,B4-00978656,978656,13|2; 13|4; 13|24; 14|2; 14|3; 14|23; 23|1; 23|4; 23|14; 24|1; 24|3; 24|13,12,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/246,rational_weights,3,Intersection,Intersection (2.4),true
+248,144,B4-01048560,1048560,13|; 13|2; 13|4; 13|24; 14|; 14|2; 14|3; 14|23; 23|; 23|1; 23|4; 23|14; 24|; 24|1; 24|3; 24|13,16,True,True,True,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/50,rational_weights,16,,,
+249,145,B4-01048575,1048575,12|; 12|3; 12|4; 12|34; 13|; 13|2; 13|4; 13|24; 14|; 14|2; 14|3; 14|23; 23|; 23|1; 23|4; 23|14; 24|; 24|1; 24|3; 24|13,20,True,True,True,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/51,rational_weights,16,,,
+250,146,B4-01118481,1118481,12|; 13|; 14|; 23|; 24|; 34|,6,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/145,rational_weights,16,,,
+251,147,B4-01118488,1118488,12|34; 13|; 14|; 23|; 24|; 34|,6,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/146,rational_weights,16,,,
+252,,B4-01118600,1118600,12|34; 13|24; 14|; 23|; 24|; 34|,6,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/251,rational_weights,10,Intersection,Intersection (2.4),true
+253,,B4-01120392,1120392,12|34; 13|24; 14|23; 23|; 24|; 34|,6,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/252,rational_weights,4,Intersection,Intersection (2.4),true
+254,,B4-01120393,1120393,12|; 12|34; 13|24; 14|23; 23|; 24|; 34|,7,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/253,rational_weights,6,Intersection,Intersection (2.4),true
+255,,B4-01122696,1122696,12|34; 13|24; 14|; 23|1; 24|; 34|,6,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/254,rational_weights,10,Intersection,Intersection (2.4),true
+256,,B4-01124488,1124488,12|34; 13|24; 14|23; 23|1; 24|; 34|,6,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/255,rational_weights,6,Intersection,Intersection (2.4),true
+257,,B4-01124744,1124744,12|34; 13|24; 14|; 14|23; 23|1; 24|; 34|,7,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/256,rational_weights,8,Intersection,Intersection (2.4),true
+258,148,B4-01126707,1126707,12|; 12|3; 13|; 13|2; 14|; 23|; 23|1; 24|; 34|,9,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/147,rational_weights,16,,,
+259,149,B4-01126712,1126712,12|34; 13|; 13|2; 14|; 23|; 23|1; 24|; 34|,8,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/148,rational_weights,16,,,
+260,,B4-01147272,1147272,12|34; 13|24; 14|; 23|14; 24|; 34|,6,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/259,rational_weights,10,Intersection,Intersection (2.4),true
+261,,B4-01190024,1190024,12|34; 13|24; 14|23; 23|1; 24|1; 34|,6,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/260,rational_weights,6,Intersection,Intersection (2.4),true
+262,150,B4-01258295,1258295,12|; 12|3; 12|4; 13|; 13|2; 14|; 14|2; 23|; 23|1; 24|; 24|1; 34|,12,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/149,rational_weights,16,,,
+263,151,B4-01258296,1258296,12|34; 13|; 13|2; 14|; 14|2; 23|; 23|1; 24|; 24|1; 34|,10,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/150,rational_weights,16,,,
+264,,B4-01260472,1260472,12|34; 13|; 13|2; 13|24; 14|; 14|2; 14|23; 23|; 23|1; 24|; 24|1; 34|,12,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/263,rational_weights,6,Intersection,Intersection (2.4),true
+265,,B4-01747624,1747624,12|34; 13|2; 13|24; 14|2; 14|23; 23|1; 23|14; 24|1; 24|13; 34|,10,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/264,rational_weights,4,Intersection,Intersection (2.4),true
+266,,B4-01751736,1751736,12|34; 13|; 13|2; 13|24; 14|2; 14|23; 23|; 23|1; 23|14; 24|1; 24|13; 34|,12,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/265,rational_weights,4,Intersection,Intersection (2.4),true
+267,,B4-01817528,1817528,12|34; 13|; 13|2; 13|24; 14|; 14|2; 14|23; 23|; 23|1; 23|14; 24|; 24|1; 24|13; 34|,14,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/266,rational_weights,4,Intersection,Intersection (2.4),true
+268,,B4-02238600,2238600,12|34; 13|24; 14|23; 23|1; 24|1; 34|1,6,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/267,rational_weights,5,Intersection,Intersection (2.4),true
+269,152,B4-03356535,3356535,12|; 12|3; 12|4; 13|; 13|2; 13|4; 14|; 14|2; 14|3; 23|; 23|1; 24|; 24|1; 34|; 34|1,15,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/151,rational_weights,16,,,
+270,153,B4-03358719,3358719,12|; 12|3; 12|4; 12|34; 13|; 13|2; 13|4; 13|24; 14|; 14|2; 14|3; 14|23; 23|; 23|1; 24|; 24|1; 34|; 34|1,18,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/152,rational_weights,16,,,
+271,154,B4-07829367,7829367,12|; 12|3; 12|4; 13|; 13|2; 13|4; 14|; 14|2; 14|3; 23|; 23|1; 23|4; 24|; 24|1; 24|3; 34|; 34|1; 34|2,18,True,False,False,False,False,data/positive_binary_ci4_representations.json,/types/153,rational_weights,16,,,
+272,,B4-11463886,11463886,12|3; 12|4; 12|34; 13|4; 13|24; 14|3; 14|23; 23|1; 23|4; 23|14; 24|1; 24|3; 24|13; 34|1; 34|12,15,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/271,rational_weights,3,Intersection,Intersection (2.4),true
+273,,B4-11533519,11533519,12|; 12|3; 12|4; 12|34; 13|4; 13|24; 14|3; 14|23; 23|; 23|1; 23|4; 23|14; 24|; 24|1; 24|3; 24|13; 34|1; 34|12,18,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/272,rational_weights,2,Intersection,Intersection (2.4),true
+274,,B4-15658734,15658734,12|3; 12|4; 12|34; 13|2; 13|4; 13|24; 14|2; 14|3; 14|23; 23|1; 23|4; 23|14; 24|1; 24|3; 24|13; 34|1; 34|2; 34|12,18,False,False,False,False,False,data/general_binary_ci4_rational_representations.json,/types/273,rational_weights,2,Intersection,Intersection (2.4),true
+275,155,B4-16777215,16777215,12|; 12|3; 12|4; 12|34; 13|; 13|2; 13|4; 13|24; 14|; 14|2; 14|3; 14|23; 23|; 23|1; 23|4; 23|14; 24|; 24|1; 24|3; 24|13; 34|; 34|1; 34|2; 34|12,24,True,True,True,True,True,code/gaussian/four_variable/gaussian_binary_ci4_rational_representations.json,/types/52,rational_weights,16,,,

@@ -1,0 +1,432 @@
+\section{Positive discrete types}\label{s:posdiscrete}
+
+This section proves Theorem 9 of the main text. The variables are
+discrete, with any finite number of values.
+
+\begin{lemma}[{\citealp[Lemma~1]{simecekPgm2006}}]\label{s:productlemma}
+If two sets of statements about the same variables are CI structures of
+positive discrete distributions, then so is the set of the statements that
+they have in common.
+\end{lemma}
+\begin{proof}
+Let $X_1,X_2,\dots$ have the first distribution and $X'_1,X'_2,\dots$ the
+second, and let the two families be independent of each other. The new
+variable $Y_i$ is the pair $(X_i,X'_i)$. The distribution of the $Y_i$ is
+positive.
+
+Fix $i$, $j$ and $K$, and suppose that $Y_K$ is known. This means that both
+$X_K$ and $X'_K$ are known. The pair $(X_i,X_j)$ and the pair
+$(X'_i,X'_j)$ are still independent of each other.
+\begin{itemize}
+\item If $X_i,X_j$ are independent and $X'_i,X'_j$ are independent, then
+all four variables are independent, and so are $Y_i$ and $Y_j$.
+\item If $Y_i$ and $Y_j$ are independent, then so are their first
+components $X_i,X_j$ and their second components $X'_i,X'_j$.
+\end{itemize}
+This is true for all values of $Y_K$. So $\ci{ij}{K}$ holds for the new
+variables exactly when it holds for both given distributions.
+\end{proof}
+
+\begin{proof}[Proof of Theorem 9]
+Every positive binary CI structure is positive discrete. By
+Lemma~\ref{s:productlemma} we may form intersections. Start with the
+$2045$ positive binary CI structures of Theorem 1\,(b) and add
+intersections until nothing new appears. This gives $4901$ CI structures of
+$315$ types; the computation is done by the program
+\texttt{paper/representations.py}. So there are at least $315$ positive
+discrete types. That there are at most $356$ is proved in
+\citet{simecekPgm2006}.
+\end{proof}
+
+\section{Bridges}\label{s:bridges}
+
+This section proves Theorem 10 of the main text. A bridge joins two groups
+of variables through one variable in each group:
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+\draw[line width=0.5pt] (0,0) ellipse [x radius=1.7,y radius=0.95];
+\draw[line width=0.5pt] (6,0) ellipse [x radius=1.7,y radius=0.95];
+\fill (1.1,0) circle[radius=2pt]; \fill (4.9,0) circle[radius=2pt];
+\foreach \x/\y in {-0.9/0.3,-0.2/-0.45,0.1/0.45} {\fill (\x,\y) circle[radius=1.3pt];}
+\foreach \x/\y in {6.9/0.3,6.2/-0.45,5.9/0.45} {\fill (\x,\y) circle[radius=1.3pt];}
+\draw[line width=1pt] (1.1,0)--(4.9,0);
+\node[anchor=north] at (1.1,-0.05) {$s$};
+\node[anchor=north] at (4.9,-0.05) {$t$};
+\node at (0,-1.3) {first group $U$}; \node at (6,-1.3) {second group $V$};
+\node[anchor=south] at (3,0.03) {strength $\lambda$ or $\varepsilon$};
+\end{tikzpicture}
+\end{center}
+We have to show that the Gaussian and the binary bridge have the same CI
+structure. The plan is simple. We describe the CI structure of a bridge by
+rules that use only the CI structures of the two groups. The rules turn out
+to be the same on both sides.
+
+\subsection{The two bridges}
+
+Let $U$ and $V$ be the sets of indices of the two groups, with $s\in U$ and
+$t\in V$.
+
+\paragraph{The Gaussian bridge.} The two groups have positive definite covariance matrices $A$ and $B$. The
+bridge has the covariance matrix
+\begin{equation}\label{s:gbridge}
+ \Sigma_\lambda=\begin{pmatrix}A&\lambda\,A_{Us}B_{tV}\\
+ \lambda\,B_{Vt}A_{sU}&B\end{pmatrix},
+ \qquad0<|\lambda|<\frac1{\sqrt{A_{ss}B_{tt}}} .
+\end{equation}
+Here $A_{Us}$ is the column $s$ of $A$ and $B_{tV}$ is the row $t$ of $B$.
+So the covariance of $X_i$, $i\in U$, and $X_j$, $j\in V$, is
+$\lambda A_{is}B_{tj}$. The condition on $\lambda$ describes exactly the values
+$\lambda\ne0$ for which $\Sigma_\lambda$ is positive definite; see
+Lemma~\ref{s:gformulas}.
+
+\paragraph{The binary bridge.} The two groups have positive binary
+distributions $p$ and $q$, with values $0$ and $1$. Let $\mu$ be the
+probability of $x_s=1$ under $p$, and $\nu$ the probability of $y_t=1$
+under $q$. The bridge is
+\begin{equation}\label{s:bbridge}
+ p_\varepsilon(x,y)=p(x)\,q(y)\,\bigl(1+\varepsilon\,(x_s-\mu)(y_t-\nu)\bigr),
+ \qquad0<|\varepsilon|<1 .
+\end{equation}
+All values are positive, because $|x_s-\mu|<1$ and $|y_t-\nu|<1$. The
+means of $x_s-\mu$ under $p$ and of $y_t-\nu$ under $q$ are zero. So adding
+up over $y$ gives $p(x)$, and adding up over $x$ gives $q(y)$: the two
+groups keep their distributions.
+
+\paragraph{The assumption.} The distribution $p$ has the same CI structure
+as the Gaussian distribution with covariance matrix $A$, and $q$ the same
+as the one with $B$. When we say that a statement holds \emph{in the
+group}, we mean these CI structures.
+
+\subsection{The rules}
+
+Every conditioning set consists of a part in each group,
+$K=K_U\cup K_V$. In the rules a statement $\ci{is}{K_U}$ may appear in
+which $s$ is not a proper partner of $i$. We agree that it is true if
+$s\in K_U$, since a known variable is independent of everything, and false
+if $i=s\notin K_U$, since a variable is not independent of itself. The same
+applies to $\ci{tj}{K_V}$. The statement $t\CI K_V$ means that $X_t$ is
+independent of the group $X_{K_V}$. It is true if $K_V$ is empty and false
+if $t\in K_V$. By Lemma~\ref{s:pairs} it is determined by the CI structure
+of the group $V$. For example, if $i=s$ and $K_U$ is empty, rule (i) below says
+that $\ci{sj}{K}$ holds exactly when $\ci{tj}{K_V}$ holds.
+
+\begin{theorem}\label{s:bridgerules}
+For the Gaussian bridge \eqref{s:gbridge} and for the binary bridge
+\eqref{s:bbridge} the following rules hold.
+\begin{enumerate}
+\item[(i)] \emph{Variables in different groups.} For $i\in U$ and $j\in V$:
+$\ci{ij}{K}$ holds if and only if $\ci{is}{K_U}$ or $\ci{tj}{K_V}$ holds in
+its group.
+\item[(ii)] \emph{Variables in the same group, and $s$ is one of them or is
+known.} For $i,j\in U$ with $s\in K_U\cup\{i,j\}$: $\ci{ij}{K}$ holds if
+and only if $\ci{ij}{K_U}$ holds in the group.
+\item[(iii)] \emph{Variables in the same group, and $s$ is a different and
+unknown variable.} For $i,j\in U$ with $s\notin K_U\cup\{i,j\}$, and for
+all but finitely many values of $\lambda$ or $\varepsilon$:
+\begin{itemize}
+\item if $t\CI K_V$ holds, then $\ci{ij}{K}$ holds if and only if
+$\ci{ij}{K_U}$ holds in the group;
+\item if $t\CI K_V$ fails, then $\ci{ij}{K}$ holds if and only if both
+$\ci{ij}{K_U}$ and $\ci{ij}{K_Us}$ hold in the group.
+\end{itemize}
+\end{enumerate}
+For $i,j\in V$ the rules (ii) and (iii) hold with the two groups
+exchanged.
+\end{theorem}
+
+In words, rule (iii) says the following. If the known variables of the
+second group tell us something about $X_t$, they also tell us a little
+about $X_s$. So the statement is tested in a situation between ``$X_s$
+unknown'' and ``$X_s$ known''. It holds only if it holds at both ends,
+except for finitely many unlucky strengths of the bridge.
+
+\begin{proof}[Proof of Theorem 10]
+The rules use only the CI structures of the two groups, and these are the
+same on the Gaussian and on the binary side. There are finitely many
+statements, and each excludes finitely many values of $\lambda$ and of
+$\varepsilon$. For all other values all rules are valid, and the two bridges
+have the same CI structure. If $p$ and $q$ have rational probabilities,
+then $\mu$ and $\nu$ are rational, and we can choose a rational
+$\varepsilon$ between $0$ and $1$ that is not excluded. Then $p_\varepsilon$
+has rational probabilities.
+\end{proof}
+
+It remains to prove Theorem~\ref{s:bridgerules}, first for the binary
+bridge, where the calculation is easier.
+
+\subsection{Proof of the rules for the binary bridge}
+
+\emph{Rule (i).} Let $i\in U$ and $j\in V$, and fix values of $X_{K_U}$ and
+$X_{K_V}$. We need the $2\times2$ table for $X_i$ and $X_j$. Adding up
+\eqref{s:bbridge} over all other variables gives the entries
+\[
+ u_x\,v_y\,(1+\varepsilon\,f_x\,g_y),\qquad x,y\in\{0,1\}.
+\]
+Here $u_x>0$ is the probability under $p$ of $X_i=x$ together with the
+fixed values of $X_{K_U}$, and $f_x$ is the mean of $X_s-\mu$ under $p$ in
+these cases. The numbers $v_y$ and $g_y$ are defined in the same way for
+$q$, $X_j$ and $X_t-\nu$. The determinant of this table is
+\[
+ u_0u_1v_0v_1\;\varepsilon\,(f_0-f_1)(g_0-g_1).
+\]
+It is zero exactly when $f_0=f_1$ or $g_0=g_1$. The first equation says that
+knowing $X_i$ does not change the probability of $X_s=1$, for the fixed
+values of $X_{K_U}$. The second says the same about $X_j$ and $X_t$. The
+fixed values in the two groups can be chosen freely. So all determinants
+are zero exactly when the first equation holds for all values of
+$X_{K_U}$, or the second for all values of $X_{K_V}$. This is rule (i).
+
+\emph{Preparation for rules (ii) and (iii).} Let $i,j\in U$, and fix values
+of $X_{K_U}$ and $X_{K_V}$. Adding up \eqref{s:bbridge} over the variables
+of the second group that are not in $K_V$ gives $p(x)$ times a positive
+constant times the factor
+\[
+ 1+\varepsilon\,h\,(x_s-\mu),
+\]
+where $h$ is the mean of $X_t-\nu$ under $q$, given the fixed values of
+$X_{K_V}$.
+
+\emph{Rule (ii).} If $s\in K_U$, the factor is the same for all entries of
+the table for $X_i$ and $X_j$. If $s=i$, it multiplies the rows of the
+table by positive numbers, and if $s=j$, the columns. In all three
+situations the determinant is zero exactly when it is zero for $p$.
+
+\emph{Rule (iii).} Let $M_0$ and $M_1$ be the tables for $X_i$ and $X_j$
+formed from $p$ with the fixed values of $X_{K_U}$ and with $x_s=0$ and
+$x_s=1$. The table for the bridge is
+\begin{equation}\label{s:pencil2}
+ (1-\varepsilon h\mu)\,M_0+\bigl(1+\varepsilon h(1-\mu)\bigr)\,M_1 .
+\end{equation}
+Since $X_t$ is binary, $t\CI K_V$ holds exactly when $h=0$ for all values
+of $X_{K_V}$. In this case the table is always $M_0+M_1$, which is the
+table of $\ci{ij}{K_U}$ in the group. This proves the first half of the
+rule.
+
+Now suppose that $t\CI K_V$ fails. Then $h\ne0$ for some values of
+$X_{K_V}$; we use these. Write the determinant of $zM_0+z'M_1$ as
+\[
+ z^2\det M_0+zz'\,m+z'^2\det M_1 .
+\]
+When all of $\det M_0$, $m$, $\det M_1$ are zero, the determinant of
+\eqref{s:pencil2} is zero for all $\varepsilon$. When they are not all zero,
+the determinant is zero for at most two ratios $z:z'$, and hence for at most
+two values of $\varepsilon$, because different $\varepsilon$ give different
+ratios when $h\ne0$. We exclude these values. The three numbers are all zero exactly
+when
+\[
+ \det M_0=0,\qquad\det M_1=0,\qquad\det(M_0+M_1)=0 .
+\]
+For all values of $X_{K_U}$ together, the first two equations say that
+$\ci{ij}{K_Us}$ holds in the group, and the third says that $\ci{ij}{K_U}$
+does. If they hold, the determinants are also zero for those values of
+$X_{K_V}$ for which $h=0$. This proves the second half of the rule.
+
+\subsection{Proof of the rules for the Gaussian bridge}
+
+\emph{Notation.} For $i,j\in U$ write $A_{ij\cdot K_U}$ for the covariance
+of $X_i$ and $X_j$ in the first group when $X_{K_U}$ is known, that is, the
+left side of \eqref{s:gausstest} formed with $A$. For $i=j$ it is the
+variance. If $i$ or $j$ is in $K_U$, it is zero. We use $B_{ij\cdot K_V}$
+in the same way. The numbers
+\[
+ c_U=A_{ss}-A_{ss\cdot K_U}\qquad\text{and}\qquad
+ c_V=B_{tt}-B_{tt\cdot K_V}
+\]
+say how much of the variance of $X_s$ is explained by $X_{K_U}$, and how
+much of the variance of $X_t$ by $X_{K_V}$. So $0\le c_U\le A_{ss}$ and
+$0\le c_V\le B_{tt}$, and $\lambda^2c_Uc_V<1$ by the condition on
+$\lambda$.
+
+\begin{lemma}\label{s:gformulas}
+The matrix \eqref{s:gbridge} with $\lambda\neq0$ is positive definite exactly
+when $|\lambda|<1/\sqrt{A_{ss}B_{tt}}$. In this case, when $X_{K_U}$ and
+$X_{K_V}$ are known, the covariances in the bridge are
+\begin{align}
+ \text{for }i\in U,\ j\in V:\qquad&
+ \frac{\lambda\,A_{is\cdot K_U}\,B_{tj\cdot K_V}}{1-\lambda^2c_Uc_V},
+ \label{s:gcross}\\
+ \text{for }i,j\in U:\qquad&
+ A_{ij\cdot K_U}
+ -\frac{\lambda^2\,c_V\,A_{is\cdot K_U}\,A_{js\cdot K_U}}
+       {1-\lambda^2c_Uc_V}.\label{s:gwithin}
+\end{align}
+\end{lemma}
+\begin{proof}
+\emph{First step: $X_{K_U}$ becomes known.} By \eqref{s:gausstest} the new
+covariances are
+\[
+ \begin{array}{ll}
+ A_{ij\cdot K_U} & \text{for }i,j\in U,\\[2pt]
+ \lambda\,A_{is\cdot K_U}\,B_{tj} & \text{for }i\in U,\ j\in V,\\[2pt]
+ B_{jk}-\lambda^2c_U\,B_{jt}B_{tk} & \text{for }j,k\in V,
+ \end{array}
+\]
+because the covariances between the groups contain the first group only
+through the column $s$ of $A$, and
+$A_{sK_U}A_{K_UK_U}^{-1}A_{K_Us}=c_U$.
+
+\emph{Positive definite.} The matrix $A$ is positive definite. So
+$\Sigma_\lambda$ is positive definite exactly when the covariance matrix of the
+second group is, once the whole first group is known. By the first step with
+$K_U=U$, this matrix is $B-\lambda^2A_{ss}\,B_{Vt}B_{tV}$. For a vector $z\neq0$
+the Cauchy--Schwarz inequality gives $(B_{tV}z)^2\le B_{tt}\,z^{\top}Bz$. So, if
+$\lambda^2A_{ss}B_{tt}<1$,
+\[
+ z^{\top}\bigl(B-\lambda^2A_{ss}B_{Vt}B_{tV}\bigr)z
+ \ge(1-\lambda^2A_{ss}B_{tt})\,z^{\top}Bz>0 .
+\]
+Conversely, the diagonal entry of this matrix at $t$ is
+$B_{tt}(1-\lambda^2A_{ss}B_{tt})$, and it has to be positive.
+
+\emph{Second step: $X_{K_V}$ becomes known.} Let $C$ be the matrix
+$B_{K_VK_V}$ and $b$ the column $B_{K_Vt}$. Then $b^{\top}C^{-1}b=c_V$. In
+the second step we need the inverse of $D=C-\lambda^2c_U\,bb^{\top}$. We
+only need it multiplied by $b^{\top}$, and there
+\[
+ b^{\top}D^{-1}=\frac{b^{\top}C^{-1}}{1-\lambda^2c_Uc_V}.
+\]
+To check this, multiply both sides by $D$ from the right: on the right-hand
+side
+$b^{\top}C^{-1}(C-\lambda^2c_U\,bb^{\top})=(1-\lambda^2c_Uc_V)\,b^{\top}$.
+
+For $i,j\in U$ the second step subtracts
+$\lambda^2A_{is\cdot K_U}A_{js\cdot K_U}\,b^{\top}D^{-1}b$ from
+$A_{ij\cdot K_U}$. Since $b^{\top}D^{-1}b=c_V/(1-\lambda^2c_Uc_V)$, this is
+\eqref{s:gwithin}.
+
+For $i\in U$ and $j\in V$ let $b_j$ be the column $B_{K_Vj}$, and
+$\beta_j=b^{\top}C^{-1}b_j=B_{tj}-B_{tj\cdot K_V}$. The new covariance is
+$\lambda A_{is\cdot K_U}$ times
+\[
+ B_{tj}-b^{\top}D^{-1}\bigl(b_j-\lambda^2c_U\,b\,B_{tj}\bigr)
+ =B_{tj}-\frac{\beta_j-\lambda^2c_Uc_V\,B_{tj}}{1-\lambda^2c_Uc_V}
+ =\frac{B_{tj}-\beta_j}{1-\lambda^2c_Uc_V}.
+\]
+Since $B_{tj}-\beta_j=B_{tj\cdot K_V}$, this is \eqref{s:gcross}.
+\end{proof}
+
+\emph{Rule (i).} The covariance \eqref{s:gcross} is zero exactly when
+$A_{is\cdot K_U}=0$ or $B_{tj\cdot K_V}=0$. This is the rule. It includes
+the agreements made above: if $s\in K_U$, then $A_{is\cdot K_U}=0$, and if
+$i=s\notin K_U$, then $A_{ss\cdot K_U}>0$.
+
+\emph{Rule (ii).} If $s\in K_U$, then $A_{is\cdot K_U}=0$, and
+\eqref{s:gwithin} is $A_{ij\cdot K_U}$. If $s=i$, then
+$A_{is\cdot K_U}=A_{ss}-c_U$ and $A_{js\cdot K_U}=A_{ij\cdot K_U}$. So
+\eqref{s:gwithin} is
+\[
+ A_{ij\cdot K_U}\Bigl(1-\frac{\lambda^2c_V(A_{ss}-c_U)}{1-\lambda^2c_Uc_V}\Bigr)
+ =A_{ij\cdot K_U}\cdot\frac{1-\lambda^2A_{ss}c_V}{1-\lambda^2c_Uc_V}.
+\]
+The fraction is positive, so this is zero exactly when
+$A_{ij\cdot K_U}=0$. For $s=j$ exchange $i$ and $j$.
+
+\emph{Rule (iii).} The number $c_V$ is zero exactly when $X_{K_V}$ explains
+nothing of $X_t$, that is, when $t\CI K_V$ holds. Then \eqref{s:gwithin} is
+$A_{ij\cdot K_U}$, which proves the first half.
+
+Now let $c_V>0$. Multiply \eqref{s:gwithin} by its denominator. The result
+is
+\[
+ A_{ij\cdot K_U}
+ -\lambda^2c_V\bigl(c_U\,A_{ij\cdot K_U}
+ +A_{is\cdot K_U}A_{js\cdot K_U}\bigr).
+\]
+If this is not zero for all $\lambda$, it is zero for at most two values of
+$\lambda$, and we exclude them. It is zero for all $\lambda$ exactly when
+\[
+ A_{ij\cdot K_U}=0\qquad\text{and}\qquad
+ A_{is\cdot K_U}\,A_{js\cdot K_U}=0 .
+\]
+The first equation is $\ci{ij}{K_U}$. When $X_s$ becomes known as well, the
+covariance of $X_i$ and $X_j$ is
+$A_{ij\cdot K_U}-A_{is\cdot K_U}A_{js\cdot K_U}/A_{ss\cdot K_U}$. So the two
+equations together say that $\ci{ij}{K_U}$ and $\ci{ij}{K_Us}$ hold. This
+proves the second half.\hfill\qedsymbol
+
+The program \texttt{paper/representations.py} confirms \eqref{s:gcross}
+and \eqref{s:gwithin} in exact arithmetic on random examples.
+
+\section{Computations and data}\label{s:computations}
+
+Several results of the paper are finite computations. This section says
+where each number comes from and which program checks it. All programs
+use exact arithmetic with whole numbers or fractions. Paths are relative
+to the root of the repository \url{https://github.com/simecek/binary4}.
+The $275$ types with their statements and weights are in the file
+\texttt{paper/data/type\_tables.csv}. The directory \texttt{archived/paper}
+contains the programs and data of an earlier version of this work.
+
+\subsection{Which program checks what}
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.40\linewidth}>{\raggedright\arraybackslash}p{0.54\linewidth}@{}}
+\toprule
+Result & Checked by\\
+\midrule
+$18\,478$ discrete CI structures, $1098$ types &
+rebuilt in \texttt{archived/paper} from the list of \citet{studeny2021};
+identical to the 2006 data file of \citet{simecekPgm2006}\\
+$629$ regular Gaussian CI structures, $53$ types &
+rebuilt in \texttt{archived/paper} from the rules of
+\citet{lnenickaMatus2007}; identical to the 2006 data file of
+\citet{simecekCompstat2006}\\
+The elimination $1098\to155$ of Theorem~\ref{s:155} &
+\texttt{paper/rules.py}; independently
+\texttt{archived/paper/reproduce.py}\\
+The steps $1098\to741\to512$ of Section~\ref{s:zeros} & both programs of
+the previous row\\
+The steps $512\to417\to337$ of Section~\ref{s:zeros} and the list of the $475$
+remaining pairs of a type and a support &
+\texttt{paper/supports.py}; independently
+\texttt{archived/paper/reproduce.py -{}-full}\\
+The last step $337\to275$: no solution in any of the $475$ cases &
+\texttt{archived/paper/reproduce.py -{}-full} only (the solver Z3)\\
+One table for each of the $275$ types (Appendix B) &
+\texttt{paper/representations.py}; independently the archived programs, except
+for the types 72, 80, 82, 83, 88, 93 and 123, whose tables are newer\\
+The examples with five and seven variables &
+\texttt{paper/representations.py}; independently the archived programs\\
+The list of $4901$ CI structures of $315$ types &
+\texttt{paper/representations.py}; independently
+\texttt{archived/paper/code/verify\_containments.py}\\
+Theorem 4 covers $11$ types and Recipe 2 reaches $52$;
+Example~\ref{s:type37} &
+\texttt{paper/representations.py}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Steps 3 and 4 of Section~\ref{s:zeros} were programmed twice: once
+in the archived program, and once more, from the description in
+that section, in \texttt{paper/supports.py}. The two programs
+agree on every number and on the list of the $475$ remaining cases.
+
+\subsection{What is trusted}
+
+The rules and the examples with five and seven variables have written
+proofs in this supplement. The counts of types depend in addition on the
+published lists of discrete and of regular Gaussian CI structures and on
+programs that do exact arithmetic. Two more results are quoted and not proved
+here: Theorem~6.1 of \citet{fallat2017}, which is used for Recipe 1, and the
+upper bound $356$ of \citet{simecekPgm2006} for positive discrete types.
+
+Step 5 of Section~\ref{s:zeros} depends on more. The $475$ systems of
+polynomial conditions were shown to have no solution by the program Z3
+\citep{demoura2008,jovanovic2012}, version 5.1.0, which decides such
+questions over the real numbers without rounding. A type was removed only
+after Z3 had answered ``no solution'' for every one of its remaining
+supports; an unfinished or undecided run never removed anything. These
+answers can be reproduced by running the program again. They are not
+proofs that have been checked by an independent proof checker.
+
+The same $475$ systems were also given to a second program, cvc5,
+version 1.3.4. It answered ``no solution'' for $362$ of them and did not
+finish within its time limit for the other $113$. It never answered that
+a solution exists. This tests a second program on the same systems; it is
+not a second, independent way of setting the systems up.
+Examples~\ref{s:hand1}--\ref{s:hand3} settle four of the $475$ cases by hand.
+
+Programs that search for tables play no part in the proofs. A table is
+accepted only after all its $54$ determinants have been evaluated
+exactly.

@@ -1,0 +1,561 @@
+\section{Five and seven variables}\label{s:higher}
+
+This section proves Lemma 6 and Theorems 3, 7 and 8 of the main text.
+Throughout, $X_1,\dots,X_4$ are binary with values $0$ and $1$. We read
+their table as a $4\times4$ matrix $M$: the rows belong to the values of
+$(x_1,x_2)$ and the columns to the values of $(x_3,x_4)$.
+
+\subsection{Rows and columns as small tables}\label{s:kinds}
+
+A column of $M$ has four entries, one for each value of $(x_1,x_2)$. So we
+can also write it as a $2\times2$ table. In the same way a row of $M$ can be
+written as a $2\times2$ table for $(x_3,x_4)$. We call a $2\times2$ table
+without negative entries a \emph{product table} if its determinant is zero.
+A product table is a column times a row: its entries are $u(x_1)v(x_2)$. We
+write this as $u\otimes v$. By Definition~1 of the main text,
+\begin{equation}\label{s:rowscols}
+\begin{aligned}
+ \ci{12}{34}&\text{ holds when every column of $M$ is a product table},\\
+ \ci{34}{12}&\text{ holds when every row of $M$ is a product table}.
+\end{aligned}
+\end{equation}
+The next formula tells us when a sum of two product tables is again a
+product table. For numbers $z,z'$, multiplying out gives
+\begin{equation}\label{s:pencil}
+ \det\bigl(z\,u\otimes v+z'\,s\otimes t\bigr)
+ =z\,z'\,\bigl(u_0s_1-u_1s_0\bigr)\bigl(v_0t_1-v_1t_0\bigr).
+\end{equation}
+Here $u,v,s,t$ are nonzero vectors, and $u,s$ are proportional exactly when
+$u_0s_1=u_1s_0$. So the determinant is zero in three situations only: one of the numbers
+$z,z'$ is zero; or $u$ and $s$ are proportional; or $v$ and $t$ are
+proportional.
+
+The lemma below is the heart of this section. We say that two rows or two
+columns, not consisting of zeros only, are \emph{of the same kind} if they
+are proportional.
+
+\begin{lemma}[Two kinds]\label{s:kindslemma}
+Suppose that $\ci{12}{34}$ and $\ci{34}{12}$ hold and that $M$ has rank at
+most $2$. Zeros are allowed. Then one of the four variables is independent
+of the other three, or the following is true:
+\begin{enumerate}
+\item[(i)] The nonzero columns of $M$ are of exactly two kinds, those of
+$u\otimes v$ and of $s\otimes t$. Here $u$ and $s$ are not proportional,
+and $v$ and $t$ are not proportional.
+\item[(ii)] The same holds for the nonzero rows.
+\item[(iii)] There are positive numbers $g$ for the nonzero rows, positive
+numbers $h$ for the nonzero columns, and four numbers $m_{kl}\ge0$ with
+$m_{11}m_{22}\ne m_{12}m_{21}$, such that the entry of $M$ in a row of kind
+$k$ and a column of kind $l$ is $g\cdot h\cdot m_{kl}$.
+\end{enumerate}
+\end{lemma}
+
+Part (iii) says that, up to the factors $g$ and $h$, the matrix $M$
+consists of four constant blocks:
+\begin{center}
+\begin{tikzpicture}[x=1.75cm,y=0.75cm,font=\small]
+\draw[line width=0.6pt] (0,0) rectangle (4,3);
+\draw[line width=0.4pt] (2,0)--(2,3) (0,1.5)--(4,1.5);
+\node at (1,2.25) {$m_{11}$}; \node at (3,2.25) {$m_{12}$};
+\node at (1,0.75) {$m_{21}$}; \node at (3,0.75) {$m_{22}$};
+\node[anchor=south] at (1,3.05) {columns of kind 1};
+\node[anchor=south] at (3,3.05) {columns of kind 2};
+\node[anchor=east] at (-0.1,2.25) {rows of kind 1};
+\node[anchor=east] at (-0.1,0.75) {rows of kind 2};
+\end{tikzpicture}
+\end{center}
+Rows and columns that consist of zeros only are left out of this picture.
+
+\begin{proof}
+\emph{Rank one.} Then all nonzero columns are proportional to one column.
+By \eqref{s:rowscols} it is a product table $u\otimes v$. So the
+probability of a cell is $u(x_1)\,v(x_2)$ times a function of $(x_3,x_4)$.
+This means that $X_1$ is independent of the other three variables.
+
+\emph{Rank two, part (i).} Choose two columns that are not proportional.
+By \eqref{s:rowscols} they are product tables, $u\otimes v$ and
+$s\otimes t$. Because the rank is two, every column is a sum
+$z\,u\otimes v+z'\,s\otimes t$. It is a product table, too, so its
+determinant is zero. We use \eqref{s:pencil}.
+\begin{itemize}
+\item If $u$ and $s$ are proportional, every column has the form
+$u\otimes(\dots)$. So the probability of a cell is $u(x_1)$ times a
+function of the other variables, and $X_1$ is independent of the other
+three.
+\item If $v$ and $t$ are proportional, then in the same way $X_2$ is
+independent of the other three.
+\item Otherwise $z=0$ or $z'=0$ for every column. So every nonzero column
+is proportional to one of the two chosen columns.
+\end{itemize}
+
+\emph{Part (ii)} is part (i) for the matrix with rows and columns
+exchanged. If one of the first two situations occurs there, $X_3$ or $X_4$
+is independent of the other three variables.
+
+\emph{Part (iii).} The numbers $g$ and $h$ are the factors by which a row or
+column differs from a pattern of its kind. Write $U=u\otimes v$ and $V=s\otimes t$ for the two
+chosen columns, now again as columns with four entries. A column of kind 1
+is $h\,U$ and a column of kind 2 is $h\,V$ with positive numbers $h$. So
+the row number $r$ of $M$ has the entries $h\,U_r$ in the columns of kind 1
+and $h\,V_r$ in those of kind 2. Two rows are proportional exactly when
+their pairs $(U_r,V_r)$ are proportional. Since there are two kinds of
+rows, the pairs are positive multiples $g\cdot(m_{11},m_{12})$ for the rows
+of kind 1 and $g\cdot(m_{21},m_{22})$ for the rows of kind 2. These two
+pairs are not proportional, so $m_{11}m_{22}\ne m_{12}m_{21}$.
+\end{proof}
+
+In the block picture, $U_r=g\,m_{k1}$ and $V_r=g\,m_{k2}$ in a row $r$ of
+kind $k$. So the ratio $U_r/V_r=m_{k1}/m_{k2}$ depends only on the kind of
+the row. This simple remark is what we use now.
+
+\begin{lemma}[Lemma 6]\label{s:rank}
+Let the table of $X_1,\dots,X_4$ be positive and let $\ci{12}{34}$ and
+$\ci{34}{12}$ hold. If $M$ has rank at most $2$, then one of the four
+variables is independent of the other three.
+\end{lemma}
+\begin{proof}
+Suppose not. Then Lemma~\ref{s:kindslemma} gives two columns
+$U=u\otimes v$ and $V=s\otimes t$, and here all their entries are positive.
+Their ratio is a product:
+\[
+ \frac{U}{V}(x_1,x_2)=\rho(x_1)\,\sigma(x_2),
+ \qquad \rho=\frac us,\quad\sigma=\frac vt .
+\]
+Since $u,s$ are not proportional, $\rho(0)\neq\rho(1)$. Since $v,t$ are not
+proportional, $\sigma(0)\ne\sigma(1)$. So the ratio changes whenever one of
+$x_1,x_2$ changes. On the other hand, it takes only two values, one for
+each kind of rows. When we change first $x_1$ and then $x_2$, the ratio
+changes twice, so it returns to its first value. Hence
+\[
+ \rho(0)\sigma(0)=\rho(1)\sigma(1)\qquad\text{and}\qquad
+ \rho(1)\sigma(0)=\rho(0)\sigma(1).
+\]
+Dividing the two equations gives $\rho(0)/\rho(1)=\rho(1)/\rho(0)$, so
+$\rho(0)=\rho(1)$. This is a contradiction.
+\end{proof}
+
+\subsection{Five variables}\label{s:fivesection}
+
+\begin{theorem}[Theorem 7]\label{s:five}
+The matrix
+\[
+ \Sigma_5=\begin{pmatrix}
+ 7&1&2&2&2\\1&7&2&2&2\\2&2&7&1&2\\2&2&1&7&2\\2&2&2&2&2
+ \end{pmatrix}
+\]
+is positive definite. The CI structure of the Gaussian distribution with
+this covariance matrix consists of the $18$ statements
+\[
+ \ci{12}{34},\qquad\ci{34}{12},\qquad
+ \ci{xy}{5K}\quad\text{for }x\in\{1,2\},\ y\in\{3,4\},\
+ K\subseteq\{1,2,3,4\}\setminus\{x,y\}.
+\]
+It is not the CI structure of any binary distribution in which the table
+of $X_1,\dots,X_4$ is positive. It is the CI structure of the binary
+distribution with the weights
+\begin{center}\normalfont
+\begin{tabular}{@{}c@{\qquad}c@{\qquad}c@{}}
+\input{figures/five_slice0} & \input{figures/five_slice1} &
+\input{figures/five_margin}\\[2pt]
+\small $X_5=0$ & \small $X_5=1$ & \small sum
+\end{tabular}
+\end{center}
+\end{theorem}
+
+\begin{proof}[Proof that the $18$ statements hold for $\Sigma_5$]
+The covariance matrix of $X_1,\dots,X_4$ when $X_5$ is known is
+\[
+ \begin{pmatrix}7&1&2&2\\1&7&2&2\\2&2&7&1\\2&2&1&7\end{pmatrix}
+ -\begin{pmatrix}2&2&2&2\\2&2&2&2\\2&2&2&2\\2&2&2&2\end{pmatrix}
+ =\begin{pmatrix}5&-1&0&0\\-1&5&0&0\\0&0&5&-1\\0&0&-1&5\end{pmatrix}.
+\]
+It has the eigenvalues $4,4,6,6$, and the variance of $X_5$ is $2$. So
+$\Sigma_5$ is positive definite. The zeros show that $12\CI34\mid5$. By
+moving and dropping this gives the sixteen statements $\ci{xy}{5K}$.
+
+The covariance matrix of $X_1,\dots,X_4$ has the inverse
+\[
+ \frac1{24}\begin{pmatrix}4&0&-1&-1\\0&4&-1&-1\\-1&-1&4&0\\-1&-1&0&4
+ \end{pmatrix}.
+\]
+Its zeros in the places $12$ and $34$ are the statements $\ci{12}{34}$ and
+$\ci{34}{12}$.
+\end{proof}
+
+\begin{proof}[Proof that the table of $X_1,\dots,X_4$ cannot be positive]
+Let a binary distribution have this CI structure. Then $12\CI34\mid5$
+holds for it by Lemma~\ref{s:pairs}. So $X_5$ separates $(X_1,X_2)$ from
+$(X_3,X_4)$, and $M$ has rank at most $2$, as explained in Section 7.1 of
+the main text. If the table of $X_1,\dots,X_4$ were positive,
+Lemma~\ref{s:rank} would make one of these four variables independent of
+the other three. Then some statement $\ci{xy}{\0}$ with $x,y\le4$ would
+hold. But no such statement is among the $18$.
+\end{proof}
+
+\begin{proof}[Proof that the $18$ statements hold for the binary table]
+In the case $X_5=0$ the pair $(X_3,X_4)$ is constant, and in the case
+$X_5=1$ the pair $(X_1,X_2)$ is constant. So $12\CI34\mid5$. In the sum of
+the two parts, the first column consists of four equal weights, and every
+other column has only one positive entry. So every column is a product
+table, and $\ci{12}{34}$ holds. The same is true for the rows, which gives
+$\ci{34}{12}$.
+\end{proof}
+
+\begin{proof}[Proof that no other statement holds]
+This is a finite check for both distributions. It becomes short if we use
+symmetry. The matrix $\Sigma_5$ does not change when $1$ and $2$ are
+exchanged, when $3$ and $4$ are exchanged, or when the pair $12$ is
+exchanged with the pair $34$. The binary table has the same symmetries; for
+the last one, the values $0$ and $1$ of all five variables have to be
+exchanged as well. Up to these symmetries there are only $18$ of the $80$
+statements to test. Table~\ref{s:fivetable} lists them. The zeros in its
+last two columns are at the same places, and they belong to the statements
+of the theorem.
+\end{proof}
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}ccrr@{}}
+\toprule
+Pair $ij$ & $K$ & Gaussian determinant & largest binary determinant\\
+\midrule
+$12$&$\emptyset$&$1$&$12$\\
+&$3$&$3$&$4$\\
+&$34$&$0$&$0$\\
+&$5$&$-2$&$2$\\
+&$35$&$-10$&$2$\\
+&$345$&$-48$&$2$\\
+\addlinespace
+$13$&$\emptyset$&$2$&$16$\\
+&$2$&$12$&$8$\\
+&$24$&$72$&$4$\\
+&$5$&$0$&$0$\\
+&$25$&$0$&$0$\\
+&$245$&$0$&$0$\\
+\addlinespace
+$15$&$\emptyset$&$2$&$28$\\
+&$2$&$12$&$14$\\
+&$3$&$10$&$12$\\
+&$23$&$60$&$6$\\
+&$34$&$48$&$4$\\
+&$234$&$288$&$2$\\
+\bottomrule
+\end{tabular}
+\caption{The $18$ tests for the example with five variables. The third
+column is the determinant of the part of $\Sigma_5$ with the rows $i,K$ and
+the columns $j,K$; it is a positive multiple of the left side of
+\eqref{s:gausstest}, so the Gaussian statement $\ci{ij}{K}$ holds when it
+is zero. The last column is the largest absolute value of the determinants
+\eqref{s:det} of $\ci{ij}{K}$ for the binary table; the binary statement
+holds when it is zero.}
+\label{s:fivetable}
+\end{table}
+
+The program \texttt{paper/representations.py} computes both columns of
+Table~\ref{s:fivetable}. It also tests all $80$ statements for both
+distributions, without using symmetry.
+
+\subsection{Three lemmas for seven variables}
+
+The \emph{cross} is the set of the seven cells with $x_1x_2=11$ or
+$x_3x_4=00$. In the matrix $M$ it is one full row and one full column; it is
+the support of the third picture in Theorem~\ref{s:five}.
+
+\begin{lemma}[Step 1: the support is a cross]\label{s:cross}
+Let $X_1,\dots,X_4$ be binary, with zeros allowed, and suppose that their
+CI structure is exactly $\{\ci{12}{34},\ci{34}{12}\}$. If $M$ has rank at
+most $2$, then, after exchanging the values $0$ and $1$ of some of the
+variables, the support of their table is the cross.
+\end{lemma}
+\idea We use the block picture of Lemma~\ref{s:kindslemma} and ask which of
+the four numbers $m_{kl}$ are zero. Because $m_{11}m_{22}\neq m_{12}m_{21}$,
+there are three possibilities: none of them, two of them on a diagonal, or
+exactly one.
+\begin{center}
+\begin{tikzpicture}[x=0.85cm,y=0.85cm,font=\small]
+\foreach \s/\a/\b/\c/\d/\t in {0/1/1/1/1/no zero,4.2/1/0/0/1/zeros on a diagonal,
+ 8.4/1/0/1/1/one zero} {
+\begin{scope}[xshift=\s*0.85cm]
+\ifnum\a=1 \fill[black!18] (0,1) rectangle (1,2);\fi
+\ifnum\b=1 \fill[black!18] (1,1) rectangle (2,2);\fi
+\ifnum\c=1 \fill[black!18] (0,0) rectangle (1,1);\fi
+\ifnum\d=1 \fill[black!18] (1,0) rectangle (2,1);\fi
+\draw[line width=0.5pt,step=1] (0,0) grid (2,2);
+\node[anchor=north,text height=1.6ex,text depth=0.6ex] at (1,-0.1) {\t};
+\end{scope}}
+\end{tikzpicture}
+\end{center}
+The first two are impossible, and the third one gives the cross.
+
+\begin{proof}
+If one of the four variables were independent of the other three, some
+statement $\ci{xy}{\0}$ would hold. There is none in the CI structure. So
+Lemma~\ref{s:kindslemma} gives the block picture. As before,
+$U=u\otimes v$ and $V=s\otimes t$ are the two kinds of columns, read as
+$2\times2$ tables for $(x_1,x_2)$, and $U_r=g\,m_{k1}$, $V_r=g\,m_{k2}$ in
+a row $r$ of kind $k$.
+
+A remark on shapes: the positive entries of a product table fill a single
+place, a full row, a full column or all four places of the $2\times2$
+table.
+
+\emph{No zero is impossible.} In this case $U$ and $V$ are positive in the
+same places, namely in all nonzero rows of $M$.
+\begin{itemize}
+\item These places are at least two, since there are two kinds of rows.
+\item If they fill one row or one column of the $2\times2$ table, one of
+$x_1,x_2$ is fixed there, say $x_1$. Then $u$ and $s$ are both zero at the
+other value of $x_1$. So $u$ and $s$ are proportional, which contradicts
+Lemma~\ref{s:kindslemma}\,(i).
+\item If they are all four places, the proof of Lemma~\ref{s:rank} applies
+word for word and gives a contradiction.
+\end{itemize}
+
+\emph{Zeros on a diagonal are impossible.} In this case $U$ and $V$ are
+never positive in the same place. The positive places of a product table
+$u\otimes v$ are those where $x_1$ is a positive place of $u$ and $x_2$ is
+a positive place of $v$. For $U$ and $V$ to have no place in common, the
+positive places of $u$ and $s$, or those of $v$ and $t$, must have nothing
+in common. Say it is $u$ and $s$. Then the value of $x_1$ determines the
+kind of a nonzero row: all nonzero rows with the same $x_1$ are
+proportional. Adding them up for one value of $x_1$ gives a multiple of one
+row, and this is a product table by \eqref{s:rowscols}. So $\ci{34}{1}$
+holds. But it is not in the CI structure. If it is $v$ and $t$, we get
+$\ci{34}{2}$, which is not in the CI structure either.
+
+\emph{One zero.} After renaming the kinds we may assume that
+$m_{12}=0$ and the other three numbers are positive. So $U$ is positive in
+all nonzero rows, and $V$ only in the rows of kind 2. There $V/U$ is
+constant. The positive places of $V$ are thus some, but not all, of the
+positive places of $U$. Product tables have one, two or four positive
+places, so there are three possibilities.
+\begin{itemize}
+\item $U$ is positive in one row or one column of the $2\times2$ table, and
+$V$ in a single place of it. Then one of $x_1,x_2$ is fixed for both, and
+$u,s$ or $v,t$ are proportional, as above. This is impossible.
+\item $U$ is positive in all four places, and $V$ in one row or one column
+of the $2\times2$ table, say for one value of $x_1$. Along it, $V$ is
+proportional to $t$ and $U$ to $v$. Because $V/U$ is constant there, $t$ and
+$v$ are proportional. This is impossible, too.
+\item $U$ is positive in all four places, and $V$ in a single place.
+\end{itemize}
+Only the last possibility remains. So $M$ has a single row of kind 2, the
+other three rows are of kind 1, and no row is zero.
+
+Now exchange the roles of rows and columns: the row of kind 2 plays the part
+of $U$, and a row of kind 1 that of $V$. The number $m_{12}$ belongs to
+rows of kind 1 and columns of kind 2. So the row of kind 2 is positive in
+all nonzero columns, and the rows of kind 1 are positive only in the columns
+of kind 1. The same argument shows that $M$ has a single column of kind 1,
+that the other three columns are of kind 2, and that no column is zero.
+
+So $M$ is positive in one full row, the one of kind 2, and in one full
+column, the one of kind 1, and nowhere else. By exchanging the values $0$
+and $1$ of some variables we can move this row to $x_1x_2=11$ and this
+column to $x_3x_4=00$.
+\end{proof}
+
+\begin{lemma}[Step 2: a separator is forced]\label{s:separator}
+Suppose that the support of the table of $X_1,\dots,X_4$ is the cross, and
+that a binary variable $Y$ separates $(X_1,X_2)$ from $(X_3,X_4)$. Then,
+after exchanging the values of $Y$ if necessary,
+\[
+ Y=0\ \text{ whenever }x_1x_2\neq11,\qquad
+ Y=1\ \text{ whenever }x_3x_4\neq00 .
+\]
+Only in the cell $1100$ can $Y$ take both values.
+\end{lemma}
+\begin{proof}
+Without the cell $1100$ the cross consists of two arms: three cells of the
+column $x_3x_4=00$, and three cells of the row $x_1x_2=11$.
+
+Look at the cells that occur together with one value of $Y$. Because
+$(X_1,X_2)$ and $(X_3,X_4)$ are independent in this case, these cells form a
+rectangle: all combinations of some rows and some columns. If the rectangle
+contained a cell of the column arm, in the row $r\ne11$, and a cell of the
+row arm, in the column $c\neq00$, it would also contain the cell in the row
+$r$ and the column $c$. This cell is not in the cross. So one value of $Y$
+cannot occur in both arms.
+
+Every cell of the cross occurs with some value of $Y$. There are two arms
+and only two values. So one value belongs to the column arm and the other
+one to the row arm. Call the first one $0$ and the second one $1$.
+\end{proof}
+
+For the third step we need a fact about three binary variables. For a point
+$e=e_1e_2e_3$ of $\{0,1\}^3$, a \emph{product measure} is a function
+$c\,f_1(e_1)f_2(e_2)f_3(e_3)$ without negative values. The probabilities of
+three independent binary variables, multiplied by a constant, are of this
+form. The symbol $[e=111]$ stands for $1$ if $e=111$ and for $0$ otherwise.
+
+\begin{lemma}[Step 3: three bits]\label{s:threebit}
+Let $H\ge0$ be a function on $\{0,1\}^3$ that is not zero everywhere, and let
+$L,R>0$. Then the two functions
+\[
+ P=H+R\cdot[e=111]\qquad\text{and}\qquad Q=H+L\cdot[e=000]
+\]
+are not both product measures.
+\end{lemma}
+\begin{proof}
+Suppose that both are product measures. We show that they must then agree at
+$000$, because they agree at the six middle points. This is impossible, since
+$L>0$.
+
+Since $P(111)>0$, we may describe
+$P$ by its value at $111$ and by the factors $u_i\ge0$ by which it changes
+when $e_i$ is set from $1$ to $0$. Since $Q(000)>0$, we may describe $Q$ by
+its value at $000$ and by the factors $v_i\ge0$ by which it changes when
+$e_i$ is set from $0$ to $1$. So, for example,
+\[
+ P(100)=P(111)\,u_2u_3,\qquad Q(100)=Q(000)\,v_1 .
+\]
+
+At the six points other than $000$ and $111$ both functions are equal to
+$H$, so they are equal to each other. Put $\tau=P(111)/Q(000)$. The points
+$100,010,001$ give the left equations, and the points $011,101,110$ the
+right ones:
+\begin{align*}
+ v_1&=\tau u_2u_3,& \tau u_1&=v_2v_3,\\
+ v_2&=\tau u_1u_3,& \tau u_2&=v_1v_3,\\
+ v_3&=\tau u_1u_2,& \tau u_3&=v_1v_2 .
+\end{align*}
+Put the second and third equation on the left into the first one on the
+right: $\tau u_1=\tau^2u_1^2u_2u_3$, that is,
+\[
+ u_1\,(1-\tau u_1u_2u_3)=0 .
+\]
+In the same way we get this equation with $u_2$ or $u_3$ as the first
+factor.
+
+\emph{If some $u_i$ is not zero,} then $\tau u_1u_2u_3=1$. So
+$P(000)=P(111)\,u_1u_2u_3=P(111)/\tau=Q(000)$. But
+$Q(000)=H(000)+L>H(000)=P(000)$, a contradiction.
+
+\emph{If $u_1=u_2=u_3=0$,} then also $v_1=v_2=v_3=0$ by the equations on the
+left. So $P$ is positive only at $111$, and $Q$ only at $000$. Since $H$ is
+at most $P$ and at most $Q$, it is zero everywhere, a contradiction.
+\end{proof}
+
+\subsection{Seven variables}\label{s:sevensection}
+
+\begin{theorem}[Theorem 8]\label{s:seven}
+The matrix
+\[
+ \Sigma_7=\begin{pmatrix}
+ 17&1&3&3&3&3&3\\
+ 1&17&3&3&3&3&3\\
+ 3&3&17&1&3&3&3\\
+ 3&3&1&17&3&3&3\\
+ 3&3&3&3&3&1&1\\
+ 3&3&3&3&1&3&1\\
+ 3&3&3&3&1&1&3
+ \end{pmatrix}
+\]
+is positive definite. The CI structure of the Gaussian distribution
+with this covariance matrix is not the CI structure of any distribution
+of seven binary variables, with or without zero probabilities.
+\end{theorem}
+
+We first collect what we need about the Gaussian distribution.
+
+\begin{lemma}\label{s:sevenfacts}
+The matrix $\Sigma_7$ is positive definite, and the Gaussian distribution
+has the following properties.
+\begin{enumerate}
+\item[(P1)] Each of $X_5,X_6,X_7$ separates $(X_1,X_2)$ from $(X_3,X_4)$:
+$12\CI34\mid5$, $12\CI34\mid6$ and $12\CI34\mid7$.
+\item[(P2)] The variables $X_5,X_6,X_7$ are independent of each other given
+$(X_1,X_2)$, and also given $(X_3,X_4)$. As statements about groups this is
+$56\CI7\mid12$ and $5\CI6\mid12$, and the same with $34$ in place of
+$12$: together they say that the conditional probabilities of
+$(X_5,X_6,X_7)$ are products of three factors.
+\item[(P3)] Among the $24$ statements about $X_1,\dots,X_4$, exactly
+$\ci{12}{34}$ and $\ci{34}{12}$ hold.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(P1) The covariance matrix of $X_1,\dots,X_4$ when $X_5$ is known arises by
+subtracting $3\cdot3/3=3$ from all entries:
+\[
+ \begin{pmatrix}17&1&3&3\\1&17&3&3\\3&3&17&1\\3&3&1&17\end{pmatrix}
+ -3\begin{pmatrix}1&1&1&1\\1&1&1&1\\1&1&1&1\\1&1&1&1\end{pmatrix}
+ =\begin{pmatrix}14&-2&0&0\\-2&14&0&0\\0&0&14&-2\\0&0&-2&14\end{pmatrix}.
+\]
+The zeros are the claim. For $X_6$ and $X_7$ the calculation is the same.
+
+(P2) Every variable of $X_5,X_6,X_7$ has the covariances $3,3$ with
+$(X_1,X_2)$, whose covariance matrix has the row sums $18$. So knowing
+$(X_1,X_2)$ subtracts $3\cdot(3+3)/18=1$ from all covariances of
+$X_5,X_6,X_7$:
+\[
+ \begin{pmatrix}3&1&1\\1&3&1\\1&1&3\end{pmatrix}
+ -\begin{pmatrix}1&1&1\\1&1&1\\1&1&1\end{pmatrix}
+ =\begin{pmatrix}2&0&0\\0&2&0\\0&0&2\end{pmatrix}.
+\]
+For $(X_3,X_4)$ the numbers are the same.
+
+(P3) By symmetry, as for $\Sigma_5$, it is enough to test six statements.
+The left sides of \eqref{s:gausstest} are
+\begin{center}
+\begin{tabular}{@{}cccccc@{}}
+$\ci{12}{\0}$&$\ci{12}{3}$&$\ci{12}{34}$&$\ci{13}{\0}$&$\ci{13}{2}$&
+$\ci{13}{24}$\\
+\midrule
+$1$&$\frac8{17}$&$0$&$3$&$\frac{48}{17}$&$\frac{96}{35}$
+\end{tabular}
+\end{center}
+
+\emph{Positive definite.} The covariance matrix of $X_1,\dots,X_4$ has the
+eigenvalues $16,16,12,24$, and its row sums are $24$. Knowing all four
+variables subtracts $3\cdot(3+3+3+3)/24=\frac32$ from the covariances of
+$X_5,X_6,X_7$. The result has $\frac32$ on the diagonal and $-\frac12$ off
+it, with eigenvalues $2,2,\frac12$. So both parts are positive definite, and
+with them $\Sigma_7$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{s:seven}]
+Suppose that seven binary variables have the same CI structure. Their
+statements about groups are the same, too, by Lemma~\ref{s:pairs}. So (P1),
+(P2) and (P3) hold for them.
+
+\emph{Step 1.} By (P1), $X_5$ separates $(X_1,X_2)$ from $(X_3,X_4)$. So $M$
+has rank at most $2$. By (P3) and Lemma~\ref{s:cross} we may assume that
+the support of the table of $X_1,\dots,X_4$ is the cross.
+
+\emph{Step 2.} By (P1), Lemma~\ref{s:separator} can be used for each of
+$X_5,X_6,X_7$. So we may assume that all three variables are $0$ in the
+column arm of the cross and $1$ in the row arm. Only in the cell $1100$ can
+they take different values.
+
+\emph{Step 3.} For $e\in\{0,1\}^3$ let $H(e)$ be the probability that
+$(X_1,X_2,X_3,X_4)=(1,1,0,0)$ and $(X_5,X_6,X_7)=e$. The function $H$ is not
+zero everywhere, because the cell $1100$ occurs. Let $R>0$ be the total
+probability of the row arm and $L>0$ that of the column arm.
+
+Look at the cases with $(X_1,X_2)=(1,1)$. They are the row arm, where
+$(X_5,X_6,X_7)=111$, and the cell $1100$. So the probability that
+$(X_1,X_2)=(1,1)$ and $(X_5,X_6,X_7)=e$ is
+\[
+ P(e)=H(e)+R\cdot[e=111].
+\]
+In the same way the probability that $(X_3,X_4)=(0,0)$ and
+$(X_5,X_6,X_7)=e$ is
+\[
+ Q(e)=H(e)+L\cdot[e=000].
+\]
+By (P2) the three variables are independent of each other in both
+situations. So $P$ and $Q$ are product measures. This contradicts
+Lemma~\ref{s:threebit}.
+\end{proof}
+
+\begin{remark}
+Three separators are needed for Step 3. For two bits instead of three the
+analogue of Lemma~\ref{s:threebit} is false. For example,
+\[
+ H=\begin{pmatrix}1&3\\3&1\end{pmatrix},\qquad
+ H+8\cdot[e=11]=\begin{pmatrix}1&3\\3&9\end{pmatrix},\qquad
+ H+8\cdot[e=00]=\begin{pmatrix}9&3\\3&1\end{pmatrix},
+\]
+and the last two are product measures. So the argument does not decide
+whether there is an example with six variables.
+\end{remark}

@@ -1,0 +1,14 @@
+{
+  "solver": "cvc5",
+  "version": "1.3.4",
+  "expected_cases": 475,
+  "completed_cases": 475,
+  "status_counts": {
+    "unsat": 362,
+    "timeout": 113
+  },
+  "resumed_verified": 167,
+  "hard_limit_seconds": 3,
+  "seconds": 102.55,
+  "all_independently_unsat": false
+}

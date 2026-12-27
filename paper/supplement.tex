@@ -1,0 +1,156 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=31mm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,array}
+\usepackage{float}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{decorations.pathreplacing}
+\usepackage{tocloft}
+\setlength{\cftsecnumwidth}{2.8em}
+\usepackage[round]{natbib}
+\usepackage{xcolor}
+\definecolor{linkblue}{RGB}{25,61,93}
+\definecolor{forced}{RGB}{178,34,34}
+\definecolor{second}{RGB}{20,90,160}
+\usepackage[colorlinks=true,allcolors=linkblue,breaklinks=true]{hyperref}
+\linespread{1.08}
+\widowpenalty=10000
+\clubpenalty=10000
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+
+\newcommand{\CI}{\mathrel{\perp\!\!\!\perp}}
+\newcommand{\ci}[2]{(#1\,|\,#2)}
+\newcommand{\0}{\emptyset}
+\newcommand{\E}{\mathbb E}
+\newcommand{\idea}{\par\smallskip\noindent\emph{Idea.}\ }
+\newcommand{\rulepicture}[1]{\begin{center}\input{figures/supp_rule_#1}\end{center}}
+\numberwithin{equation}{section}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\setlength{\emergencystretch}{2em}
+
+\title{Supplement to\par\medskip
+Conditional-independence structures of four binary variables}
+\author{Petr \v{S}ime\v{c}ek}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent This supplement contains the proofs that the main text leaves out.
+It uses the notation and the words of the main text: a \emph{statement}
+is written $\ci{ab}{c}$, the \emph{CI structure} of a distribution is the
+set of the statements that hold, and a \emph{type} is a CI structure up
+to renaming the variables.
+
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\section{How to read this supplement}\label{s:guide}
+
+\paragraph{What can be checked how.}
+The proofs are of three kinds.
+\begin{itemize}
+\item \emph{Written proofs.} All rules, the recipes for Gaussian
+distributions, the examples with five and seven variables and the bridges
+are proved on paper. The longer proofs start with a paragraph that explains
+the idea.
+\item \emph{Bookkeeping.} Trying a list of rules on a list of types, or
+testing a given table, is simple arithmetic, but there is too much of it
+to do by hand. Short programs do it with whole numbers and fractions,
+without rounding.
+\item \emph{One computation that has to be trusted.} The last step for
+tables with zeros, which removes the last $62$ types, was done by the
+solver Z3.
+\end{itemize}
+The proofs also use a few published results: the lists of discrete and of
+regular Gaussian CI structures on four variables, one theorem on graphs, and
+one upper bound.
+Section~\ref{s:computations} names them and says which program does what.
+
+\paragraph{What depends on what.}
+Section~\ref{s:basics} collects facts that are used everywhere. After it,
+the other sections can be read in any order, with one exception:
+Section~\ref{s:zeros} on zero probabilities uses the proofs of
+Section~\ref{s:positive}. Table~\ref{s:guidetable} shows where each result
+of the main text is proved. Numbers without the letter S, such as
+Theorem~1, Lemma~1 and Section~5.1, belong to the main text.
+
+\begin{table}[p]
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.55\linewidth}>{\raggedright\arraybackslash}p{0.39\linewidth}@{}}
+\toprule
+Main text & Proof\\
+\midrule
+Section 2.4, remark: statements about pairs determine statements about
+groups & Lemma~\ref{s:pairs}\\
+\addlinespace
+Lemma 1 (exchange) & Lemma~\ref{s:exchange}\\
+Lemma 2 (intersection), row 1 & Lemma~\ref{s:intersection}\\
+Lemma 3 (weak transitivity), row 2 & Lemma~\ref{s:wt}\\
+Lemma 4 (guarded weak transitivity), row 3 & Lemma~\ref{s:guards},
+Proposition~\ref{s:guarded}\\
+Table 2, row 4 & Proposition~\ref{s:row4}\\
+Table 2, row 5 & Proposition~\ref{s:row5}\\
+Table 2, row 6 & Proposition~\ref{s:row6}\\
+Table 2, row 7 & Proposition~\ref{s:row7}\\
+Table 2, row 8 & Proposition~\ref{s:row8}\\
+Table 2, row 9 & Proposition~\ref{s:row9}\\
+Table 2, row 10 & Proposition~\ref{s:row10}\\
+Table 2, row 11 & Proposition~\ref{s:row11}\\
+Table 2, row 12 & Proposition~\ref{s:row12}\\
+Theorem 1\,(b): the $155$ positive binary types &
+Section~\ref{s:elimination}\\
+\addlinespace
+Section 5.1: what the support decides & Lemma~\ref{s:test},
+Section~\ref{s:supports}\\
+Section 5.1: the rows that hold with zeros & Lemma~\ref{s:wt},
+Propositions~\ref{s:b-always} and~\ref{s:b-row5}\\
+Lemma 5 (intersection or copy) & Lemma~\ref{s:copy}\\
+Section 5.3: one support at a time & Sections~\ref{s:supports}
+and~\ref{s:partial}\\
+Section 5.4: the last $62$ types & Section~\ref{s:laststep}\\
+Theorem 1\,(a), (c), (d) & Section~\ref{s:thmone}\\
+\addlinespace
+Theorem 2 & Section~\ref{s:thmtwo}\\
+Theorem 4 (Recipe 1) & Theorem~\ref{s:signed}\\
+Section 6.2: Recipe 1 for type 37 & Example~\ref{s:type37}\\
+Theorem 5 (Recipe 2) & Theorem~\ref{s:symmetric}\\
+Theorem 6 (no symmetric table for type 17) &
+Theorem~\ref{s:asymmetric}\\
+\addlinespace
+Lemma 6 (rank) & Lemma~\ref{s:rank}\\
+Theorems 3\,(a) and 7 (five variables) & Section~\ref{s:fivesection}\\
+Theorems 3\,(b) and 8 (seven variables) & Section~\ref{s:sevensection}\\
+\addlinespace
+Theorem 9 (positive discrete types) & Section~\ref{s:posdiscrete}\\
+Theorem 10 (bridges) & Section~\ref{s:bridges}\\
+\bottomrule
+\end{tabular}
+\caption{Where the results of the main text are proved.}
+\label{s:guidetable}
+\end{table}
+
+\input{supp/basics}
+\input{supp/positive}
+\input{supp/zeros}
+\input{supp/gaussian}
+\input{supp/higher}
+\input{supp/further}
+
+\setlength{\bibsep}{4pt}
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,9782 @@
+{
+  "description": "Exact complete CI structures of four binary variables, allowing zero cells.",
+  "variables": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "states": [
+    "0000",
+    "0001",
+    "0010",
+    "0011",
+    "0100",
+    "0101",
+    "0110",
+    "0111",
+    "1000",
+    "1001",
+    "1010",
+    "1011",
+    "1100",
+    "1101",
+    "1110",
+    "1111"
+  ],
+  "equivalence": "Variable permutations only; bit flips preserve the CI mask.",
+  "normalization": "Divide the sixteen weights by their sum.",
+  "number_of_types": 275,
+  "counts_by_encoding": {
+    "rational_weights": 272,
+    "real_algebraic_weights": 3
+  },
+  "positive_representable_types": 155,
+  "zero_cells_required_types": 120,
+  "types": [
+    {
+      "canonical_mask": 0,
+      "ci_labels": [],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "4"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 1,
+      "ci_labels": [
+        "12|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 2,
+      "ci_labels": [
+        "12|3"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 6,
+      "ci_labels": [
+        "12|3",
+        "12|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "5"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 8,
+      "ci_labels": [
+        "12|34"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "5"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 9,
+      "ci_labels": [
+        "12|",
+        "12|34"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 10,
+      "ci_labels": [
+        "12|3",
+        "12|34"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "2",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 14,
+      "ci_labels": [
+        "12|3",
+        "12|4",
+        "12|34"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "5"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 17,
+      "ci_labels": [
+        "12|",
+        "13|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 20,
+      "ci_labels": [
+        "12|4",
+        "13|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 24,
+      "ci_labels": [
+        "12|34",
+        "13|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 25,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "1",
+          "2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 28,
+      "ci_labels": [
+        "12|4",
+        "12|34",
+        "13|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 36,
+      "ci_labels": [
+        "12|4",
+        "13|2"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "7"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 40,
+      "ci_labels": [
+        "12|34",
+        "13|2"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        "weight_sum": "7"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 44,
+      "ci_labels": [
+        "12|4",
+        "12|34",
+        "13|2"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "5"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 51,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 59,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|34",
+        "13|",
+        "13|2"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 68,
+      "ci_labels": [
+        "12|4",
+        "13|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "7"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 70,
+      "ci_labels": [
+        "12|3",
+        "12|4",
+        "13|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "0",
+          "2",
+          "2",
+          "0",
+          "1",
+          "1",
+          "0",
+          "2",
+          "0",
+          "2",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "15"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 136,
+      "ci_labels": [
+        "12|34",
+        "13|24"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 137,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|24"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 138,
+      "ci_labels": [
+        "12|3",
+        "12|34",
+        "13|24"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "2",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 153,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|",
+        "13|24"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 204,
+      "ci_labels": [
+        "12|4",
+        "12|34",
+        "13|4",
+        "13|24"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "5"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 273,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 280,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "14|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 281,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|",
+        "14|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 296,
+      "ci_labels": [
+        "12|34",
+        "13|2",
+        "14|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "1",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 307,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "14|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 392,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 552,
+      "ci_labels": [
+        "12|34",
+        "13|2",
+        "14|2"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "7"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 823,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "14|",
+        "14|2"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 1911,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 2184,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|23"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "5"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 2185,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|24",
+        "14|23"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 2201,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|",
+        "13|24",
+        "14|23"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 2252,
+      "ci_labels": [
+        "12|4",
+        "12|34",
+        "13|4",
+        "13|24",
+        "14|23"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "4"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 4095,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|",
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|3",
+        "14|23"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "3"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4113,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4116,
+      "ci_labels": [
+        "12|4",
+        "13|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "2",
+          "1",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4120,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "9"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4121,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4164,
+      "ci_labels": [
+        "12|4",
+        "13|4",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4232,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "2",
+          "2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 4233,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|24",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "0",
+          "1",
+          "2",
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 4249,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|",
+        "13|24",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 4300,
+      "ci_labels": [
+        "12|4",
+        "12|34",
+        "13|4",
+        "13|24",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "9"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4352,
+      "ci_labels": [
+        "14|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "2",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4353,
+      "ci_labels": [
+        "12|",
+        "14|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4360,
+      "ci_labels": [
+        "12|34",
+        "14|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "2",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4361,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "14|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "13",
+          "6",
+          "3",
+          "10",
+          "13",
+          "6",
+          "9",
+          "0",
+          "9",
+          "8",
+          "5",
+          "6",
+          "9",
+          "8",
+          "15"
+        ],
+        "weight_sum": "120"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4369,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4376,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "14|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "2",
+          "2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4377,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|",
+        "14|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "0",
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "1",
+          "2",
+          "0"
+        ],
+        "weight_sum": "16"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4488,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "real_algebraic_weights",
+        "algebraic_numbers": {
+          "a": {
+            "polynomial_coefficients_ascending": [
+              "-4",
+              "2",
+              "1"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "1",
+              "2"
+            ]
+          }
+        },
+        "weights": [
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          {
+            "root": "a"
+          },
+          "1",
+          {
+            "root": "a"
+          },
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "source": "new support-stratified search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 4608,
+      "ci_labels": [
+        "14|2",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4616,
+      "ci_labels": [
+        "12|34",
+        "14|2",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4624,
+      "ci_labels": [
+        "13|",
+        "14|2",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "2",
+          "0",
+          "2",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4632,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "14|2",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "1",
+          "2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4672,
+      "ci_labels": [
+        "13|4",
+        "14|2",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "2",
+          "0",
+          "1",
+          "0",
+          "1",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "9"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4869,
+      "ci_labels": [
+        "12|",
+        "12|4",
+        "14|",
+        "14|2",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "2",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4877,
+      "ci_labels": [
+        "12|",
+        "12|4",
+        "12|34",
+        "14|",
+        "14|2",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 4885,
+      "ci_labels": [
+        "12|",
+        "12|4",
+        "13|",
+        "14|",
+        "14|2",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 5632,
+      "ci_labels": [
+        "14|2",
+        "14|3",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "2",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 5973,
+      "ci_labels": [
+        "12|",
+        "12|4",
+        "13|",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 6144,
+      "ci_labels": [
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 6145,
+      "ci_labels": [
+        "12|",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 6148,
+      "ci_labels": [
+        "12|4",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 6152,
+      "ci_labels": [
+        "12|34",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 6156,
+      "ci_labels": [
+        "12|4",
+        "12|34",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 6161,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 6164,
+      "ci_labels": [
+        "12|4",
+        "13|",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 6168,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "2",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 6212,
+      "ci_labels": [
+        "12|4",
+        "13|4",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "3",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "9"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 6280,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "2",
+          "1",
+          "1",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 6281,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|24",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "0",
+          "0",
+          "3",
+          "0",
+          "0",
+          "3",
+          "0",
+          "0",
+          "1",
+          "0",
+          "3",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 6297,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|",
+        "13|24",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "9"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 6348,
+      "ci_labels": [
+        "12|4",
+        "12|34",
+        "13|4",
+        "13|24",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "2",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 6400,
+      "ci_labels": [
+        "14|",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "2",
+          "1",
+          "1",
+          "2",
+          "0",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 6401,
+      "ci_labels": [
+        "12|",
+        "14|",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 6408,
+      "ci_labels": [
+        "12|34",
+        "14|",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "2",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "2",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 6417,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 6536,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "3",
+          "0",
+          "9",
+          "0",
+          "0",
+          "18",
+          "0",
+          "2",
+          "9",
+          "0",
+          "3",
+          "0",
+          "0",
+          "18"
+        ],
+        "weight_sum": "64"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 6537,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|24",
+        "14|",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "6",
+          "6",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "12",
+          "6",
+          "0",
+          "3",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "35"
+      },
+      "source": "new support-stratified search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 6656,
+      "ci_labels": [
+        "14|2",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 6664,
+      "ci_labels": [
+        "12|34",
+        "14|2",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 6720,
+      "ci_labels": [
+        "13|4",
+        "14|2",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 6917,
+      "ci_labels": [
+        "12|",
+        "12|4",
+        "14|",
+        "14|2",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 7680,
+      "ci_labels": [
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "4"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 8260,
+      "ci_labels": [
+        "12|4",
+        "13|4",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "0",
+          "6"
+        ],
+        "weight_sum": "16"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 8328,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "5"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 8396,
+      "ci_labels": [
+        "12|4",
+        "12|34",
+        "13|4",
+        "13|24",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "7"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 8584,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "2",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "2",
+          "2",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 8704,
+      "ci_labels": [
+        "14|2",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 8712,
+      "ci_labels": [
+        "12|34",
+        "14|2",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "7"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 8768,
+      "ci_labels": [
+        "13|4",
+        "14|2",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "2",
+          "0",
+          "1",
+          "0",
+          "1",
+          "4",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 9728,
+      "ci_labels": [
+        "14|2",
+        "14|3",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "2",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 10240,
+      "ci_labels": [
+        "14|23",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 10244,
+      "ci_labels": [
+        "12|4",
+        "14|23",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "2",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 10248,
+      "ci_labels": [
+        "12|34",
+        "14|23",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "7"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 10252,
+      "ci_labels": [
+        "12|4",
+        "12|34",
+        "14|23",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "7"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 10376,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|23",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "0",
+          "2",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "9"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 10444,
+      "ci_labels": [
+        "12|4",
+        "12|34",
+        "13|4",
+        "13|24",
+        "14|23",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "5"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 10496,
+      "ci_labels": [
+        "14|",
+        "14|23",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 10504,
+      "ci_labels": [
+        "12|34",
+        "14|",
+        "14|23",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 10632,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|",
+        "14|23",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 10752,
+      "ci_labels": [
+        "14|2",
+        "14|23",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "7"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 10760,
+      "ci_labels": [
+        "12|34",
+        "14|2",
+        "14|23",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "5"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 10816,
+      "ci_labels": [
+        "13|4",
+        "14|2",
+        "14|23",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0"
+        ],
+        "weight_sum": "7"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 11776,
+      "ci_labels": [
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "5"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 12339,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 12340,
+      "ci_labels": [
+        "12|4",
+        "13|",
+        "13|2",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "2",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 12344,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 12347,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|34",
+        "13|",
+        "13|2",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "2",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 12348,
+      "ci_labels": [
+        "12|4",
+        "12|34",
+        "13|",
+        "13|2",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 12595,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "14|",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "2",
+          "0",
+          "0",
+          "1",
+          "2",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "2",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 12600,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "14|",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "0",
+          "1",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "4",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 12848,
+      "ci_labels": [
+        "13|",
+        "13|2",
+        "14|2",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 12856,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "14|2",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "9"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 13063,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "14|",
+        "14|2",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 13111,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "14|",
+        "14|2",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "2",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "2",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 14199,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "0",
+          "2",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "0"
+        ],
+        "weight_sum": "16"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 15024,
+      "ci_labels": [
+        "13|",
+        "13|2",
+        "13|24",
+        "14|2",
+        "14|23",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 15032,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "13|24",
+        "14|2",
+        "14|23",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "9"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 16383,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|",
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|",
+        "23|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "4"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 16452,
+      "ci_labels": [
+        "12|4",
+        "13|4",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "5"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 16657,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "0",
+          "1",
+          "2",
+          "0",
+          "1",
+          "1",
+          "0",
+          "2",
+          "1"
+        ],
+        "weight_sum": "18"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 16691,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "14|",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "7",
+          "5",
+          "3",
+          "3",
+          "4",
+          "6",
+          "2",
+          "2",
+          "8",
+          "4",
+          "6",
+          "0",
+          "1",
+          "9",
+          "1",
+          "3"
+        ],
+        "weight_sum": "64"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 16912,
+      "ci_labels": [
+        "13|",
+        "14|2",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "1",
+          "2",
+          "1",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 16928,
+      "ci_labels": [
+        "13|2",
+        "14|2",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 16992,
+      "ci_labels": [
+        "13|2",
+        "13|4",
+        "14|2",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "16",
+          "16",
+          "4",
+          "32",
+          "16",
+          "11",
+          "20",
+          "4",
+          "4",
+          "20",
+          "11",
+          "16",
+          "32",
+          "4",
+          "16",
+          "16"
+        ],
+        "weight_sum": "238"
+      },
+      "source": "positive binary certificate",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 17173,
+      "ci_labels": [
+        "12|",
+        "12|4",
+        "13|",
+        "14|",
+        "14|2",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "1",
+          "2",
+          "0",
+          "0",
+          "0",
+          "1",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 17207,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "14|",
+        "14|2",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 18261,
+      "ci_labels": [
+        "12|",
+        "12|4",
+        "13|",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 18295,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "0",
+          "1",
+          "2",
+          "0"
+        ],
+        "weight_sum": "16"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 18433,
+      "ci_labels": [
+        "12|",
+        "14|23",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "1",
+          "1",
+          "2",
+          "0",
+          "2",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 18436,
+      "ci_labels": [
+        "12|4",
+        "14|23",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 18449,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|23",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "4",
+          "3",
+          "0",
+          "3",
+          "0",
+          "15",
+          "0",
+          "1",
+          "2",
+          "6",
+          "0",
+          "6",
+          "0",
+          "12",
+          "0"
+        ],
+        "weight_sum": "54"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 18452,
+      "ci_labels": [
+        "12|4",
+        "13|",
+        "14|23",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "4",
+          "0",
+          "2",
+          "4",
+          "3",
+          "0",
+          "2",
+          "0",
+          "2",
+          "0",
+          "1",
+          "2",
+          "3",
+          "0"
+        ],
+        "weight_sum": "24"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 18500,
+      "ci_labels": [
+        "12|4",
+        "13|4",
+        "14|23",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "2",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0"
+        ],
+        "weight_sum": "9"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 18689,
+      "ci_labels": [
+        "12|",
+        "14|",
+        "14|23",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "8",
+          "5",
+          "0",
+          "6",
+          "4",
+          "5",
+          "0",
+          "1",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "5",
+          "0"
+        ],
+        "weight_sum": "40"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 18705,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|",
+        "14|23",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "9",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "9",
+          "9",
+          "1",
+          "5",
+          "5",
+          "5",
+          "5",
+          "1",
+          "9"
+        ],
+        "weight_sum": "64"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 18960,
+      "ci_labels": [
+        "13|",
+        "14|2",
+        "14|23",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "3",
+          "0",
+          "2",
+          "4",
+          "4",
+          "0",
+          "2",
+          "0",
+          "3",
+          "0",
+          "1",
+          "2",
+          "2",
+          "0"
+        ],
+        "weight_sum": "24"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 19205,
+      "ci_labels": [
+        "12|",
+        "12|4",
+        "14|",
+        "14|2",
+        "14|23",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 26112,
+      "ci_labels": [
+        "14|2",
+        "14|3",
+        "23|1",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 26624,
+      "ci_labels": [
+        "14|23",
+        "23|1",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 27136,
+      "ci_labels": [
+        "14|2",
+        "14|23",
+        "23|1",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "9"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 28160,
+      "ci_labels": [
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|1",
+        "23|4"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "7"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 32904,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "2",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "7"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 33041,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "2",
+          "2",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 33048,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "14|",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 33064,
+      "ci_labels": [
+        "12|34",
+        "13|2",
+        "14|",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 33075,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "14|",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 33160,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 33304,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "14|2",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "6",
+          "4",
+          "0",
+          "4",
+          "2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "3",
+          "12",
+          "0"
+        ],
+        "weight_sum": "32"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 33320,
+      "ci_labels": [
+        "12|34",
+        "13|2",
+        "14|2",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "7"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 34816,
+      "ci_labels": [
+        "14|23",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "7"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 34817,
+      "ci_labels": [
+        "12|",
+        "14|23",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 34824,
+      "ci_labels": [
+        "12|34",
+        "14|23",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "5"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 34825,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "14|23",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 35072,
+      "ci_labels": [
+        "14|",
+        "14|23",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 35080,
+      "ci_labels": [
+        "12|34",
+        "14|",
+        "14|23",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 35328,
+      "ci_labels": [
+        "14|2",
+        "14|23",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "7"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 35336,
+      "ci_labels": [
+        "12|34",
+        "14|2",
+        "14|23",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "5"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 35344,
+      "ci_labels": [
+        "13|",
+        "14|2",
+        "14|23",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0"
+        ],
+        "weight_sum": "9"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 36352,
+      "ci_labels": [
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 37137,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|",
+        "23|",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "1",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "2",
+          "2",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 37144,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "14|",
+        "23|",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "0",
+          "2",
+          "0",
+          "0",
+          "2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "4",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 37400,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "14|2",
+        "23|",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "3",
+          "2",
+          "0",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "3",
+          "12",
+          "0"
+        ],
+        "weight_sum": "24"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 39168,
+      "ci_labels": [
+        "14|",
+        "14|23",
+        "23|",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 39176,
+      "ci_labels": [
+        "12|34",
+        "14|",
+        "14|23",
+        "23|",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 39424,
+      "ci_labels": [
+        "14|2",
+        "14|23",
+        "23|",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 39432,
+      "ci_labels": [
+        "12|34",
+        "14|2",
+        "14|23",
+        "23|",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 43144,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|23",
+        "23|1",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "5"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 43400,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|",
+        "14|23",
+        "23|1",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "4"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 45363,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "14|",
+        "23|",
+        "23|1",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 49356,
+      "ci_labels": [
+        "12|4",
+        "12|34",
+        "13|4",
+        "13|24",
+        "23|4",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 49949,
+      "ci_labels": [
+        "12|",
+        "12|4",
+        "12|34",
+        "13|",
+        "14|",
+        "14|2",
+        "23|4",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 51936,
+      "ci_labels": [
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|2",
+        "14|23",
+        "23|4",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "5"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 53247,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|",
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|4",
+        "23|14"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "4"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 69904,
+      "ci_labels": [
+        "13|",
+        "14|",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 69905,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 69912,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "14|",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "real_algebraic_weights",
+        "algebraic_numbers": {
+          "a0": {
+            "polynomial_coefficients_ascending": [
+              "-87275633769",
+              "147348977132",
+              "118267218300"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "596434626124610766138980239218558547071380492380630518465567116607301/1361129467683753853853498429727072845824000000000000000000000000000000",
+              "596434626124610766138980239221280806006748000088337515325021262298949/1361129467683753853853498429727072845824000000000000000000000000000000"
+            ]
+          },
+          "a1": {
+            "polynomial_coefficients_ascending": [
+              "6194798137379514403",
+              "-21347333799023492540",
+              "11458622209074348000"
+            ],
+            "real_root_index_one_based": 1,
+            "isolating_interval": [
+              "1911976190730817797173965656396872286916714960220984049255216512321/5316911983139663491615228241121378304000000000000000000000000000000",
+              "1911976190730817797173965656407506110882994287204214505737459268929/5316911983139663491615228241121378304000000000000000000000000000000"
+            ]
+          },
+          "a2": {
+            "polynomial_coefficients_ascending": [
+              "-17248066641",
+              "1319342906",
+              "14242471320"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "1436162234658498040572585242222813072633568608342480207949209694732301/1361129467683753853853498429727072845824000000000000000000000000000000",
+              "1436162234658498040572585242225535331568936116050187204808663840423949/1361129467683753853853498429727072845824000000000000000000000000000000"
+            ]
+          }
+        },
+        "weights": [
+          "1",
+          {
+            "root": "a0"
+          },
+          "5/6",
+          "43407/35678",
+          "11/6",
+          "9/7",
+          "11/5",
+          "7/3",
+          "3673911/12110945",
+          {
+            "root": "a1"
+          },
+          "25/44",
+          "37206/89195",
+          "1224637/2201990",
+          {
+            "root": "a2"
+          },
+          "3/2",
+          "4/5"
+        ]
+      },
+      "source": "positive binary certificate",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 70016,
+      "ci_labels": [
+        "13|24",
+        "14|",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "3",
+          "1",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 70017,
+      "ci_labels": [
+        "12|",
+        "13|24",
+        "14|",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "3",
+          "0",
+          "2",
+          "1",
+          "4",
+          "2",
+          "0",
+          "4",
+          "3",
+          "2"
+        ],
+        "weight_sum": "24"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 70024,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "2",
+          "2",
+          "0",
+          "2",
+          "1",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 70784,
+      "ci_labels": [
+        "13|24",
+        "14|3",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "2",
+          "0",
+          "1",
+          "1",
+          "0",
+          "2",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 70785,
+      "ci_labels": [
+        "12|",
+        "13|24",
+        "14|3",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "9",
+          "3",
+          "1",
+          "27",
+          "9",
+          "3",
+          "9",
+          "3",
+          "27",
+          "1",
+          "3",
+          "9",
+          "3",
+          "9",
+          "3",
+          "9"
+        ],
+        "weight_sum": "128"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 70992,
+      "ci_labels": [
+        "13|",
+        "13|4",
+        "14|",
+        "14|3",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 70993,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "13|4",
+        "14|",
+        "14|3",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "2",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 71808,
+      "ci_labels": [
+        "13|24",
+        "14|23",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 71809,
+      "ci_labels": [
+        "12|",
+        "13|24",
+        "14|23",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "2",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 71816,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|23",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "2",
+          "2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 71817,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|24",
+        "14|23",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 71832,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|24",
+        "14|23",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 71833,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|",
+        "13|24",
+        "14|23",
+        "23|",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 74120,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "3",
+          "0",
+          "3",
+          "0",
+          "6",
+          "0",
+          "3",
+          "3",
+          "2",
+          "2",
+          "2",
+          "0",
+          "4",
+          "0",
+          "2",
+          "0"
+        ],
+        "weight_sum": "30"
+      },
+      "source": "new support-stratified search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 74880,
+      "ci_labels": [
+        "13|24",
+        "14|3",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1953",
+          "247",
+          "147",
+          "1653",
+          "522",
+          "28",
+          "78",
+          "372",
+          "372",
+          "78",
+          "28",
+          "522",
+          "1653",
+          "147",
+          "247",
+          "1953"
+        ],
+        "weight_sum": "10000"
+      },
+      "source": "rational Gaussian-to-binary four-variable supplement",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 75904,
+      "ci_labels": [
+        "13|24",
+        "14|23",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "2",
+          "1",
+          "2",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "9"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 75912,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|23",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "3",
+          "0",
+          "6",
+          "12",
+          "6",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "30"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 76168,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|",
+        "14|23",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "20",
+          "40",
+          "0",
+          "10",
+          "0",
+          "0",
+          "20",
+          "0",
+          "12",
+          "0",
+          "0",
+          "15",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "117"
+      },
+      "source": "new support-stratified search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 76928,
+      "ci_labels": [
+        "13|24",
+        "14|3",
+        "14|23",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "2",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 78131,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "14|",
+        "23|",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "2",
+          "1",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 78136,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "14|",
+        "23|",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "real_algebraic_weights",
+        "algebraic_numbers": {
+          "a0": {
+            "polynomial_coefficients_ascending": [
+              "-786644",
+              "-119616",
+              "259119"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "5412941785920087685890771442872099480924930917861492028771496782042727/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "5412941785920087685890771442877543998795665933276906022490405073426023/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a1": {
+            "polynomial_coefficients_ascending": [
+              "-1214256451071",
+              "3309662692700",
+              "860534199000"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "459110067719869564940896936318644525958631510731574441462088112701051/1361129467683753853853498429727072845824000000000000000000000000000000",
+              "459110067719869564940896936321366784893999018439281438321542258392699/1361129467683753853853498429727072845824000000000000000000000000000000"
+            ]
+          },
+          "a2": {
+            "polynomial_coefficients_ascending": [
+              "12511572820",
+              "-13182696660",
+              "3281223897"
+            ],
+            "real_root_index_one_based": 1,
+            "isolating_interval": [
+              "4185193591571950192768118017452450677290655248411551704941845903136477/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "4185193591571950192768118017457895195161390263826965698660754194519773/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a3": {
+            "polynomial_coefficients_ascending": [
+              "122496688244804",
+              "-865640061349200",
+              "250184951677125"
+            ],
+            "real_root_index_one_based": 1,
+            "isolating_interval": [
+              "50302475334458384742945947003515262457683616188773027427327753272919/340282366920938463463374607431768211456000000000000000000000000000000",
+              "50302475334458384742945947004195827191525493115699776642191289695831/340282366920938463463374607431768211456000000000000000000000000000000"
+            ]
+          },
+          "a4": {
+            "polynomial_coefficients_ascending": [
+              "2994747039",
+              "-2310779450",
+              "366140250"
+            ],
+            "real_root_index_one_based": 1,
+            "isolating_interval": [
+              "4959891138831433758206369043390140354049198798571333876191235551573977/2722258935367507707706996859454145691648000000000000000000000000000000",
+              "4959891138831433758206369043395584871919933813986747869910143842957273/2722258935367507707706996859454145691648000000000000000000000000000000"
+            ]
+          },
+          "a5": {
+            "polynomial_coefficients_ascending": [
+              "-254480",
+              "129360",
+              "113967"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "10962519994417809867132170732009271479560392370402378693450618571517/10633823966279326983230456482242756608000000000000000000000000000000",
+              "10962519994417809867132170732030539127492951024368839606415104084733/10633823966279326983230456482242756608000000000000000000000000000000"
+            ]
+          },
+          "a6": {
+            "polynomial_coefficients_ascending": [
+              "-134273884816",
+              "130380023200",
+              "47310550875"
+            ],
+            "real_root_index_one_based": 2,
+            "isolating_interval": [
+              "1086862690298913522289451713373741356515096728629242922335196022857301/1361129467683753853853498429727072845824000000000000000000000000000000",
+              "1086862690298913522289451713376463615450464236336949919194650168548949/1361129467683753853853498429727072845824000000000000000000000000000000"
+            ]
+          }
+        },
+        "weights": [
+          "1",
+          {
+            "root": "a0"
+          },
+          "16/5",
+          {
+            "root": "a1"
+          },
+          "14/27",
+          {
+            "root": "a2"
+          },
+          "16/7",
+          {
+            "root": "a3"
+          },
+          "18/7",
+          "4/3",
+          "14/5",
+          {
+            "root": "a4"
+          },
+          "4/3",
+          {
+            "root": "a5"
+          },
+          "2",
+          {
+            "root": "a6"
+          }
+        ]
+      },
+      "source": "positive binary certificate",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 78211,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|24",
+        "14|",
+        "23|",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "9"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 78979,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|24",
+        "14|3",
+        "23|",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "132407275",
+          "29244600",
+          "135985850",
+          "153534150",
+          "37668972",
+          "187216078",
+          "251697222",
+          "151073978",
+          "99073975",
+          "40055400",
+          "101751650",
+          "210290850",
+          "47306028",
+          "146246422",
+          "316090278",
+          "118013522"
+        ],
+        "weight_sum": "2157656250"
+      },
+      "source": "positive binary certificate",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 79216,
+      "ci_labels": [
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|3",
+        "23|",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "1",
+          "3",
+          "3",
+          "4",
+          "2",
+          "2",
+          "2",
+          "3",
+          "1",
+          "1",
+          "3",
+          "2",
+          "2"
+        ],
+        "weight_sum": "32"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 79219,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|3",
+        "23|",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 81035,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|34",
+        "13|24",
+        "14|3",
+        "14|23",
+        "23|",
+        "23|1",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "4",
+          "0",
+          "1",
+          "0",
+          "0",
+          "2",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 98689,
+      "ci_labels": [
+        "12|",
+        "13|24",
+        "14|",
+        "23|14",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 98690,
+      "ci_labels": [
+        "12|3",
+        "13|24",
+        "14|",
+        "23|14",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 98696,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|",
+        "23|14",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 99457,
+      "ci_labels": [
+        "12|",
+        "13|24",
+        "14|3",
+        "23|14",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "6",
+          "0",
+          "0",
+          "9",
+          "6",
+          "3",
+          "0",
+          "1",
+          "0",
+          "3",
+          "0",
+          "0",
+          "12",
+          "0"
+        ],
+        "weight_sum": "40"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 99458,
+      "ci_labels": [
+        "12|3",
+        "13|24",
+        "14|3",
+        "23|14",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 100480,
+      "ci_labels": [
+        "13|24",
+        "14|23",
+        "23|14",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "2",
+          "1",
+          "0",
+          "0",
+          "1",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 101504,
+      "ci_labels": [
+        "13|24",
+        "14|3",
+        "14|23",
+        "23|14",
+        "24|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 141440,
+      "ci_labels": [
+        "13|24",
+        "14|23",
+        "23|1",
+        "24|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "7"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 141448,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|23",
+        "23|1",
+        "24|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "7"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 209712,
+      "ci_labels": [
+        "13|",
+        "13|2",
+        "14|",
+        "14|2",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 209719,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "14|",
+        "14|2",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 209720,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "14|",
+        "14|2",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 210800,
+      "ci_labels": [
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 210807,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 211888,
+      "ci_labels": [
+        "13|",
+        "13|2",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|23",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 211896,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|23",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 212991,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|",
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 296065,
+      "ci_labels": [
+        "12|",
+        "13|24",
+        "14|3",
+        "23|14",
+        "24|3"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "12",
+          "0",
+          "0",
+          "18",
+          "12",
+          "6",
+          "0",
+          "1",
+          "0",
+          "3",
+          "0",
+          "0",
+          "12",
+          "0"
+        ],
+        "weight_sum": "64"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 296066,
+      "ci_labels": [
+        "12|3",
+        "13|24",
+        "14|3",
+        "23|14",
+        "24|3"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        "weight_sum": "9"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 349521,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "13|4",
+        "14|",
+        "14|3",
+        "23|",
+        "23|4",
+        "24|",
+        "24|3"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 357747,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|3",
+        "23|",
+        "23|1",
+        "23|4",
+        "24|",
+        "24|3"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 382417,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|3",
+        "23|",
+        "23|4",
+        "23|14",
+        "24|",
+        "24|3"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "2",
+          "1",
+          "0"
+        ],
+        "weight_sum": "9"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 489328,
+      "ci_labels": [
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|",
+        "23|1",
+        "23|4",
+        "24|",
+        "24|1",
+        "24|3"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 489335,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|",
+        "23|1",
+        "23|4",
+        "24|",
+        "24|1",
+        "24|3"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "2",
+          "1",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 699040,
+      "ci_labels": [
+        "13|2",
+        "13|24",
+        "14|2",
+        "14|23",
+        "23|1",
+        "23|14",
+        "24|1",
+        "24|13"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "4"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 699048,
+      "ci_labels": [
+        "12|34",
+        "13|2",
+        "13|24",
+        "14|2",
+        "14|23",
+        "23|1",
+        "23|14",
+        "24|1",
+        "24|13"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "3"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 703152,
+      "ci_labels": [
+        "13|",
+        "13|2",
+        "13|24",
+        "14|2",
+        "14|23",
+        "23|",
+        "23|1",
+        "23|14",
+        "24|1",
+        "24|13"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "4"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 703160,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "13|24",
+        "14|2",
+        "14|23",
+        "23|",
+        "23|1",
+        "23|14",
+        "24|1",
+        "24|13"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "4",
+          "0",
+          "1",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "9"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 715488,
+      "ci_labels": [
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|2",
+        "14|23",
+        "23|1",
+        "23|4",
+        "23|14",
+        "24|1",
+        "24|13"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "weight_sum": "4"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 768944,
+      "ci_labels": [
+        "13|",
+        "13|2",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|23",
+        "23|",
+        "23|1",
+        "23|14",
+        "24|",
+        "24|1",
+        "24|13"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 768952,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|23",
+        "23|",
+        "23|1",
+        "23|14",
+        "24|",
+        "24|1",
+        "24|13"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "2",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 838849,
+      "ci_labels": [
+        "12|",
+        "13|4",
+        "13|24",
+        "14|3",
+        "14|23",
+        "23|4",
+        "23|14",
+        "24|3",
+        "24|13"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 838862,
+      "ci_labels": [
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|4",
+        "13|24",
+        "14|3",
+        "14|23",
+        "23|4",
+        "23|14",
+        "24|3",
+        "24|13"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "4"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 839121,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|3",
+        "14|23",
+        "23|4",
+        "23|14",
+        "24|3",
+        "24|13"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 839679,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|",
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|4",
+        "23|14",
+        "24|3",
+        "24|13"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "3"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 908753,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|3",
+        "14|23",
+        "23|",
+        "23|4",
+        "23|14",
+        "24|",
+        "24|3",
+        "24|13"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 978656,
+      "ci_labels": [
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|1",
+        "23|4",
+        "23|14",
+        "24|1",
+        "24|3",
+        "24|13"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "3"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 1048560,
+      "ci_labels": [
+        "13|",
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|",
+        "23|1",
+        "23|4",
+        "23|14",
+        "24|",
+        "24|1",
+        "24|3",
+        "24|13"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "4"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 1048575,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|",
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|",
+        "23|1",
+        "23|4",
+        "23|14",
+        "24|",
+        "24|1",
+        "24|3",
+        "24|13"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "2"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 1118481,
+      "ci_labels": [
+        "12|",
+        "13|",
+        "14|",
+        "23|",
+        "24|",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "9"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 1118488,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "14|",
+        "23|",
+        "24|",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "2",
+          "1",
+          "0",
+          "2",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "weight_sum": "9"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 1118600,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|",
+        "23|",
+        "24|",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "2",
+          "2",
+          "1",
+          "2",
+          "1",
+          "0",
+          "2",
+          "0",
+          "2",
+          "0",
+          "1"
+        ],
+        "weight_sum": "16"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 1120392,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|23",
+        "23|",
+        "24|",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "4"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 1120393,
+      "ci_labels": [
+        "12|",
+        "12|34",
+        "13|24",
+        "14|23",
+        "23|",
+        "24|",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "1",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 1122696,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|",
+        "23|1",
+        "24|",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "2",
+          "0",
+          "2",
+          "0",
+          "1",
+          "3",
+          "1",
+          "3",
+          "2",
+          "0",
+          "2",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "18"
+      },
+      "source": "new support-stratified search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 1124488,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|23",
+        "23|1",
+        "24|",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "3",
+          "0",
+          "3",
+          "6",
+          "3",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "18"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 1124744,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|",
+        "14|23",
+        "23|1",
+        "24|",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "3",
+          "0",
+          "2",
+          "6",
+          "0",
+          "6",
+          "0",
+          "0",
+          "2",
+          "0",
+          "3",
+          "1",
+          "0"
+        ],
+        "weight_sum": "24"
+      },
+      "source": "new support-stratified search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 1126707,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "13|",
+        "13|2",
+        "14|",
+        "23|",
+        "23|1",
+        "24|",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 1126712,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "14|",
+        "23|",
+        "23|1",
+        "24|",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "3",
+          "1",
+          "0",
+          "4",
+          "0",
+          "2",
+          "0",
+          "2",
+          "0",
+          "2",
+          "0",
+          "2",
+          "0",
+          "4",
+          "3",
+          "1"
+        ],
+        "weight_sum": "24"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 1147272,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|",
+        "23|14",
+        "24|",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        "weight_sum": "10"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 1190024,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|23",
+        "23|1",
+        "24|1",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "2",
+          "0",
+          "0",
+          "3",
+          "0",
+          "6",
+          "6",
+          "3",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "24"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 1258295,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "14|",
+        "14|2",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "2",
+          "2",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 1258296,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "14|",
+        "14|2",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 1260472,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|23",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "2",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 1747624,
+      "ci_labels": [
+        "12|34",
+        "13|2",
+        "13|24",
+        "14|2",
+        "14|23",
+        "23|1",
+        "23|14",
+        "24|1",
+        "24|13",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "4"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 1751736,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "13|24",
+        "14|2",
+        "14|23",
+        "23|",
+        "23|1",
+        "23|14",
+        "24|1",
+        "24|13",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "6"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 1817528,
+      "ci_labels": [
+        "12|34",
+        "13|",
+        "13|2",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|23",
+        "23|",
+        "23|1",
+        "23|14",
+        "24|",
+        "24|1",
+        "24|13",
+        "34|"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "4"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 2238600,
+      "ci_labels": [
+        "12|34",
+        "13|24",
+        "14|23",
+        "23|1",
+        "24|1",
+        "34|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "5"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 3356535,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1",
+        "34|",
+        "34|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0"
+        ],
+        "weight_sum": "12"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 3358719,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|",
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|",
+        "23|1",
+        "24|",
+        "24|1",
+        "34|",
+        "34|1"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "4"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 7829367,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "13|",
+        "13|2",
+        "13|4",
+        "14|",
+        "14|2",
+        "14|3",
+        "23|",
+        "23|1",
+        "23|4",
+        "24|",
+        "24|1",
+        "24|3",
+        "34|",
+        "34|1",
+        "34|2"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0"
+        ],
+        "weight_sum": "8"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    },
+    {
+      "canonical_mask": 11463886,
+      "ci_labels": [
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|4",
+        "13|24",
+        "14|3",
+        "14|23",
+        "23|1",
+        "23|4",
+        "23|14",
+        "24|1",
+        "24|3",
+        "24|13",
+        "34|1",
+        "34|12"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "3"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 11533519,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|4",
+        "13|24",
+        "14|3",
+        "14|23",
+        "23|",
+        "23|1",
+        "23|4",
+        "23|14",
+        "24|",
+        "24|1",
+        "24|3",
+        "24|13",
+        "34|1",
+        "34|12"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "2"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 15658734,
+      "ci_labels": [
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|1",
+        "23|4",
+        "23|14",
+        "24|1",
+        "24|3",
+        "24|13",
+        "34|1",
+        "34|2",
+        "34|12"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "2"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": false
+    },
+    {
+      "canonical_mask": 16777215,
+      "ci_labels": [
+        "12|",
+        "12|3",
+        "12|4",
+        "12|34",
+        "13|",
+        "13|2",
+        "13|4",
+        "13|24",
+        "14|",
+        "14|2",
+        "14|3",
+        "14|23",
+        "23|",
+        "23|1",
+        "23|4",
+        "23|14",
+        "24|",
+        "24|1",
+        "24|3",
+        "24|13",
+        "34|",
+        "34|1",
+        "34|2",
+        "34|12"
+      ],
+      "representation": {
+        "encoding": "rational_weights",
+        "weights": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weight_sum": "1"
+      },
+      "source": "earlier exact general-binary search",
+      "has_strictly_positive_representation": true
+    }
+  ]
+}
